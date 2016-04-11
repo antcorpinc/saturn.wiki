@@ -9,7 +9,6 @@ and follow the steps under **Install ASP.NET 5 with Visual Studio**
 2. We will be using either Visual Studio  installed as part of  the previous step or Visual Studio Code 
 To install Code set up from the following link
  https://code.visualstudio.com/
-
 3. Repository
 Install git tools from the following link 
 https://git-scm.com/
@@ -23,3 +22,12 @@ git config user.name
 Clone the repository by running the below command
 git clone https://github.com/antcorpinc/saturn.git
 Now you can open the **saturn** folder in command and should be able to checkin/checkout
+
+**Build and Run the Application **
+In Visual Studio Code , Open cmd and go to the folder where the project.json location 
+To build the application run the command from that location
+dnu restore
+
+To run the application , execute the command
+dnx web 
+The above will let know the port the application is available , open the browser from that location to view the application
