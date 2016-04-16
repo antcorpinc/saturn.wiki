@@ -31,3 +31,24 @@ dnu restore
 To run the application , execute the command
 dnx web 
 The above will let know the port the application is available , open the browser from that location to view the application
+
+
+**SQl  Server 2014 Express with tools Installation instructions**
+Download Link
+https://msdn.microsoft.com/en-us/sqlserver2014express.aspx?f=255&MSPPError=-2147217396
+Download the SQLEXPRWT_x64_ENU  which is Sql server express 2014 with tools – This includes the management studio as well.
+I have downloaded the same and copoed to C:\usefulldownloads\sqlserver-2014-Express-WithTools
+Click the saved installable.
+In the first screen 
+Select the** New Sql Server Standalone option ....**
+In one of the screens(Instance Configuratio) make sure you select the Default Instance option , note by default it is not selected ..Othere screens select deffaults and proceed . Once the installation is complete ou can verify by going to 
+Start->Run -> Sql Management
+Select the sql server 2014 management studio
+It will open the sql server management studio , select defaults and click connect button#
+You are now connected to the local sql server.
+ 
+The process of creating database for the application  will be covered later 
+
+ 
+
+
