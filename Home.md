@@ -47,8 +47,18 @@ Select the sql server 2014 management studio
 It will open the sql server management studio , select defaults and click connect button#
 You are now connected to the local sql server.
  
-The process of creating database for the application  will be covered later 
+Enabling Migrations to create database
+Run cmd
+Go to the folder where the project.json file is for the web app Ex.
+D:\DEV\ANT\saturn\src\Saturn
+then execute the following command assuming there is no v1 
+D:\DEV\ANT\saturn\src\Saturn>dnx ef migrations add v1  
+and then
+D:\DEV\ANT\saturn\src\Saturn>dnx ef database update
+
+The above will create the database and the tables 
+Sometime the database is not updated then in that case delete the database and run the above update command and refresh the databases in sql management studio
+
 
  
-
 
