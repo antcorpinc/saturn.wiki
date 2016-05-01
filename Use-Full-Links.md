@@ -14,3 +14,5 @@ http://stackoverflow.com/questions/22516818/how-to-reset-password-with-usermanag
 **Task Runners using Gulp**
 
 http://docs.asp.net/en/latest/client-side/using-gulp.html
+
+https://github.com/spboyer/cleanshave
