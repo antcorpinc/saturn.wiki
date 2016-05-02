@@ -9,6 +9,9 @@ and follow the steps under **Install ASP.NET 5 with Visual Studio**
 2. We will be using either Visual Studio  installed as part of  the previous step or Visual Studio Code 
 To install Code set up from the following link
  https://code.visualstudio.com/
+3. npm install
+download npm from https://nodejs.org/en/
+SAmple video ->https://docs.npmjs.com/getting-started/installing-node
 3. Repository
 Install git tools from the following link 
 https://git-scm.com/
