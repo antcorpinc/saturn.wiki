@@ -9,6 +9,13 @@ https://www.youtube.com/watch?v=ufBbGMLgSj0
 
 http://www.mithunvp.com/angular-2-in-asp-net-5-typescript-visual-studio-2015/
 
+
+http://tattoocoder.azurewebsites.net/angular2-aspnet5-spa-template/
+The code on github is at https://github.com/aspnet/NodeServices/tree/master/samples/angular/MusicStore
+http://blog.stevensanderson.com/2016/05/02/angular2-react-knockout-apps-on-aspnet-core/
+https://www.youtube.com/watch?v=ZkYExd8ligQ&feature=youtu.be&a
+
+
 **ASp.Net Identity - Reset password**
 
 http://stackoverflow.com/questions/22516818/how-to-reset-password-with-usermanager-of-asp-net-mvc-5
@@ -18,3 +25,11 @@ http://stackoverflow.com/questions/22516818/how-to-reset-password-with-usermanag
 http://docs.asp.net/en/latest/client-side/using-gulp.html
 
 https://github.com/spboyer/cleanshave
+
+**Angular 2**
+
+Angular Style Guide
+https://angular.io/docs/ts/latest/guide/style-guide.html
+
+Angular conference video
+https://www.youtube.com/channel/UCm9iiIfgmVODUJxINecHQkA
