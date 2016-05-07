@@ -33,3 +33,7 @@ https://angular.io/docs/ts/latest/guide/style-guide.html
 
 Angular conference video
 https://www.youtube.com/channel/UCm9iiIfgmVODUJxINecHQkA
+
+Bootstrap multiple components
+
+https://www.mediacurrent.com/blog/building-wundergroundcom-drupal-angular-2-challenge-1-how-bootstrap
