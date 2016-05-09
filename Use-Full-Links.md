@@ -37,3 +37,5 @@ https://www.youtube.com/channel/UCm9iiIfgmVODUJxINecHQkA
 Bootstrap multiple components
 
 https://www.mediacurrent.com/blog/building-wundergroundcom-drupal-angular-2-challenge-1-how-bootstrap
+
+https://blog.sstorie.com/bootstrapping-multiple-angular-2-applications-on-the-same-page/
