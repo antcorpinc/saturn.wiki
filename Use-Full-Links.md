@@ -39,3 +39,10 @@ Bootstrap multiple components
 https://www.mediacurrent.com/blog/building-wundergroundcom-drupal-angular-2-challenge-1-how-bootstrap
 
 https://blog.sstorie.com/bootstrapping-multiple-angular-2-applications-on-the-same-page/
+
+Angular 2 - RC changes 
+https://github.com/DeborahK/Angular2-GettingStarted/tree/master/APM%20-%20Final%20Updated
+
+Problem Solver for ng-2
+http://blogs.msmvps.com/deborahk/angular-2-getting-started-problem-solver/
+
