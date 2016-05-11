@@ -36,6 +36,10 @@ https://www.youtube.com/channel/UCm9iiIfgmVODUJxINecHQkA
 
 Bootstrap multiple components
 
+ https://github.com/angular/angular.io/blob/master/public/docs/_examples/server-communication/ts/app/main.ts
+
+ https://angular.io/docs/ts/latest/api/platform/browser/bootstrap-function.html
+
 https://www.mediacurrent.com/blog/building-wundergroundcom-drupal-angular-2-challenge-1-how-bootstrap
 
 https://blog.sstorie.com/bootstrapping-multiple-angular-2-applications-on-the-same-page/
