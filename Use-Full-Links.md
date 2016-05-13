@@ -34,6 +34,8 @@ https://angular.io/docs/ts/latest/guide/style-guide.html
 Angular conference video
 https://www.youtube.com/channel/UCm9iiIfgmVODUJxINecHQkA
 
+https://github.com/johnpapa/angular2-force
+
 Bootstrap multiple components
 
  https://github.com/angular/angular.io/blob/master/public/docs/_examples/server-communication/ts/app/main.ts
@@ -49,4 +51,3 @@ https://github.com/DeborahK/Angular2-GettingStarted/tree/master/APM%20-%20Final%
 
 Problem Solver for ng-2
 http://blogs.msmvps.com/deborahk/angular-2-getting-started-problem-solver/
-
