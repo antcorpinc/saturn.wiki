@@ -38,6 +38,12 @@ The above will let know the port the application is available , open the browser
 To generate the .js file from the .ts file , execute the command 
 npm run tsc
 
+**Debugging  Tool**
+
+Install the Augury debugging tool from 
+
+https://augury.angular.io/
+
 **SQl  Server 2014 Express with tools Installation instructions**
 Download Link
 https://msdn.microsoft.com/en-us/sqlserver2014express.aspx?f=255&MSPPError=-2147217396
@@ -66,4 +72,3 @@ Sometime the database is not updated then in that case delete the database and r
 
 
  
-
