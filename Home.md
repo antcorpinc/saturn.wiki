@@ -35,6 +35,8 @@ To run the application , execute the command
 dnx web 
 The above will let know the port the application is available , open the browser from that location to view the application
 
+To generate the .js file from the .ts file , execute the command 
+npm run tsc
 
 **SQl  Server 2014 Express with tools Installation instructions**
 Download Link
