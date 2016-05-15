@@ -39,6 +39,10 @@ System COnfig Js details
 
 https://angular.io/docs/ts/latest/quickstart.html#!#systemjs
 
+Debugging
+
+Install Augury plugin from chrome  
+
 Angular conference video
 https://www.youtube.com/channel/UCm9iiIfgmVODUJxINecHQkA
 
