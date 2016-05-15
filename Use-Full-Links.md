@@ -31,6 +31,14 @@ https://github.com/spboyer/cleanshave
 Angular Style Guide
 https://angular.io/docs/ts/latest/guide/style-guide.html
 
+Angular2 - RC1 setup
+
+http://www.towfeek.se/2016/05/upgrading-to-angular-2-rc1-from-beta-lessons-learned/
+
+System COnfig Js details
+
+https://angular.io/docs/ts/latest/quickstart.html#!#systemjs
+
 Angular conference video
 https://www.youtube.com/channel/UCm9iiIfgmVODUJxINecHQkA
 
