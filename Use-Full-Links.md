@@ -63,3 +63,7 @@ https://github.com/DeborahK/Angular2-GettingStarted/tree/master/APM%20-%20Final%
 
 Problem Solver for ng-2
 http://blogs.msmvps.com/deborahk/angular-2-getting-started-problem-solver/
+
+**Upgrading Asp.Net Core RC1 to RC2**
+
+http://ardalis.com/upgrading-from-aspnet-core-rc1-to-rc2-guide
