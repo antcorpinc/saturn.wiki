@@ -84,3 +84,7 @@ https://github.com/aspnet/Identity
 https://github.com/aspnet/home
 
 https://www.microsoft.com/net/core#windows
+
+**migrating from asp.net core rc1 -> rc2**
+
+https://blogs.msdn.microsoft.com/webdev/2016/05/16/announcing-asp-net-core-rc2/
