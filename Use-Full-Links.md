@@ -76,3 +76,11 @@ https://blogs.msdn.microsoft.com/dotnet/2016/05/16/announcing-entity-framework-c
 **ng1 and ng 2 comparison**
 
 https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html
+
+**asp.net core - RC2 **
+
+https://github.com/aspnet/Identity
+
+https://github.com/aspnet/home
+
+https://www.microsoft.com/net/core#windows
