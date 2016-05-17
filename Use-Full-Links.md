@@ -67,3 +67,7 @@ http://blogs.msmvps.com/deborahk/angular-2-getting-started-problem-solver/
 **Upgrading Asp.Net Core RC1 to RC2**
 
 http://ardalis.com/upgrading-from-aspnet-core-rc1-to-rc2-guide
+
+Entity Frmeawork RC2
+
+https://blogs.msdn.microsoft.com/dotnet/2016/05/16/announcing-entity-framework-core-rc2/
