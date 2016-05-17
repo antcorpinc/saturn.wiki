@@ -71,3 +71,8 @@ http://ardalis.com/upgrading-from-aspnet-core-rc1-to-rc2-guide
 Entity Frmeawork RC2
 
 https://blogs.msdn.microsoft.com/dotnet/2016/05/16/announcing-entity-framework-core-rc2/
+
+
+**ng1 and ng 2 comparison**
+
+https://angular.io/docs/ts/latest/cookbook/a1-a2-quick-reference.html
