@@ -92,3 +92,7 @@ https://blogs.msdn.microsoft.com/webdev/2016/05/16/announcing-asp-net-core-rc2/
 **Visual Studio 2015 and ng-2**
 
 http://tattoocoder.com/how-to-vs2015-angular2/?utm_content=buffer53025&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
+**Entity Framework core and asp.net core**
+
+https://github.com/julielerman/EFCore-ASPNETCore-WebAPI-PostgreSQL-in-CoreCLR-RC2
