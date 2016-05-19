@@ -96,3 +96,7 @@ http://tattoocoder.com/how-to-vs2015-angular2/?utm_content=buffer53025&utm_mediu
 **Entity Framework core and asp.net core**
 
 https://github.com/julielerman/EFCore-ASPNETCore-WebAPI-PostgreSQL-in-CoreCLR-RC2
+
+**ng2 server side rendering with tree view**
+
+http://www.syntaxsuccess.com/viewarticle/server-side-rendering-in-angular-2.0
