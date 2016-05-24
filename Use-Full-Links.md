@@ -10,6 +10,10 @@ https://www.youtube.com/watch?v=ufBbGMLgSj0
 http://www.mithunvp.com/angular-2-in-asp-net-5-typescript-visual-studio-2015/
 
 
+Specifying the asp.net version
+
+http://ardalis.com/how-to-specify-framework-when-running-aspnet-core-apps
+
 http://tattoocoder.azurewebsites.net/angular2-aspnet5-spa-template/
 The code on github is at https://github.com/aspnet/NodeServices/tree/master/samples/angular/MusicStore
 http://blog.stevensanderson.com/2016/05/02/angular2-react-knockout-apps-on-aspnet-core/
@@ -38,6 +42,26 @@ http://www.towfeek.se/2016/05/upgrading-to-angular-2-rc1-from-beta-lessons-learn
 System COnfig Js details
 
 https://angular.io/docs/ts/latest/quickstart.html#!#systemjs
+
+Angular parent child communication
+
+http://mean.expert/2016/05/21/angular-2-component-communication/
+
+Angular immutable 
+
+http://victorsavkin.com/post/133936129316/angular-immutability-and-encapsulation
+
+Angular  Documentation
+
+http://angulardoc.cfapps.io/?platform=hootsuite
+
+Angular 2 - FOrce awakens - John Papa
+
+https://www.youtube.com/watch?v=1lBxgACVcrQ&feature=youtu.be&a
+
+Angular 2 universal
+
+https://www.youtube.com/watch?v=MtoHFDfi8FM
 
 Debugging
 
