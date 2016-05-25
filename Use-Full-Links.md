@@ -63,6 +63,10 @@ Angular 2 universal
 
 https://www.youtube.com/watch?v=MtoHFDfi8FM
 
+Angular 2 routing
+
+https://github.com/jlsuarezs/RoutingExample
+
 Debugging
 
 Install Augury plugin from chrome  
