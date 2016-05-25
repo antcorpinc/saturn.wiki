@@ -59,6 +59,10 @@ Angular 2 - FOrce awakens - John Papa
 
 https://www.youtube.com/watch?v=1lBxgACVcrQ&feature=youtu.be&a
 
+Angular 2 samples dfrom egghead
+
+https://github.com/eggheadio/angular2-examples/blob/master/README.md
+
 Angular 2 universal
 
 https://www.youtube.com/watch?v=MtoHFDfi8FM
