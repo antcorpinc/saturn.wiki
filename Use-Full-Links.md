@@ -9,7 +9,7 @@ https://www.youtube.com/watch?v=ufBbGMLgSj0
 
 http://www.mithunvp.com/angular-2-in-asp-net-5-typescript-visual-studio-2015/
 
-
+http://www.towfeek.se/2016/05/getting-started-with-angular2-rc1-and-aspnet-core-1-0-rc2-using-visualstudio-2015-and-gulp/
 Specifying the asp.net version
 
 http://ardalis.com/how-to-specify-framework-when-running-aspnet-core-apps
