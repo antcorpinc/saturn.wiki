@@ -51,6 +51,10 @@ Angular immutable
 
 http://victorsavkin.com/post/133936129316/angular-immutability-and-encapsulation
 
+Amgular marterial 2 
+
+https://github.com/kara/puppy-love-io
+
 Angular  Documentation
 
 http://angulardoc.cfapps.io/?platform=hootsuite
