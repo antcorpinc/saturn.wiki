@@ -20,6 +20,10 @@ http://blog.stevensanderson.com/2016/05/02/angular2-react-knockout-apps-on-aspne
 https://www.youtube.com/watch?v=ZkYExd8ligQ&feature=youtu.be&a
 
 
+**ASp.net and Docker**
+
+https://lostechies.com/gabrielschenker/2016/05/17/running-and-debugging-an-asp-net-core-rc2-application-running-in-docker/
+
 **ASp.Net Identity - Reset password**
 
 http://stackoverflow.com/questions/22516818/how-to-reset-password-with-usermanager-of-asp-net-mvc-5
