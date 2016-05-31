@@ -55,6 +55,10 @@ Angular immutable
 
 http://victorsavkin.com/post/133936129316/angular-immutability-and-encapsulation
 
+angular 2 and music player
+
+https://github.com/NathanWalker/ngTunes
+
 Amgular marterial 2 
 
 https://github.com/kara/puppy-love-io
