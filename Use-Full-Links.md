@@ -62,6 +62,7 @@ https://github.com/NathanWalker/ngTunes
 angular 2 and tree view
 
 http://www.syntaxsuccess.com/viewarticle/lazy-loaded-treeview-in-angular-2.0
+https://github.com/thelgevold/angular-2-samples/tree/master/components/lazy-loaded-tree-view
 
 Amgular marterial 2 
 
