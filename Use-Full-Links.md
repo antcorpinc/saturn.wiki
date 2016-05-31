@@ -59,6 +59,10 @@ angular 2 and music player
 
 https://github.com/NathanWalker/ngTunes
 
+angular 2 and tree view
+
+http://www.syntaxsuccess.com/viewarticle/lazy-loaded-treeview-in-angular-2.0
+
 Amgular marterial 2 
 
 https://github.com/kara/puppy-love-io
