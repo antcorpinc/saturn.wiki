@@ -34,6 +34,10 @@ http://docs.asp.net/en/latest/client-side/using-gulp.html
 
 https://github.com/spboyer/cleanshave
 
+asp.net core and WCF
+
+http://tattoocoder.com/asp-net-core-getting-clean-with-soap/
+
 **Angular 2**
 
 Angular Style Guide
