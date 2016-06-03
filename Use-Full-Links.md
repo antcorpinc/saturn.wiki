@@ -168,3 +168,7 @@ Readme.io
 Csv Reader and Writer
 
 http://tutorials.pluralsight.com/microsoft-net/building-a-generic-csv-writer-reader-using-reflection 
+
+Software Tools
+
+http://tattoocoder.com/whats-in-your-bag/?utm_content=buffer505cf&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
