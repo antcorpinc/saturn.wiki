@@ -38,6 +38,10 @@ asp.net core and WCF
 
 http://tattoocoder.com/asp-net-core-getting-clean-with-soap/
 
+asp.net core starter kit
+
+https://github.com/kriasoft/aspnet-starter-kit
+
 **Angular 2**
 
 Angular Style Guide
