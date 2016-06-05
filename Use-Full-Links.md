@@ -1,3 +1,12 @@
+asp.net core general
+
+http://donovanbrown.com/
+
+Clean code with DI in asp.net core
+
+http://ardalis.com/writing-clean-code-in-aspnet-core-with-di
+https://msdn.microsoft.com/en-us/magazine/mt703433
+
 **Upgrading from different version of asp.net core**
 
 http://weblog.west-wind.com/posts/2015/Aug/11/Upgrading-ASPNET-5-Projects-between-Beta-Versions
@@ -41,6 +50,7 @@ http://tattoocoder.com/asp-net-core-getting-clean-with-soap/
 asp.net core starter kit
 
 https://github.com/kriasoft/aspnet-starter-kit
+
 
 **Angular 2**
 
