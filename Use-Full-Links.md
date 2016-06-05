@@ -182,3 +182,9 @@ http://tutorials.pluralsight.com/microsoft-net/building-a-generic-csv-writer-rea
 Software Tools
 
 http://tattoocoder.com/whats-in-your-bag/?utm_content=buffer505cf&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
+CQRS and histrical crud
+https://msdn.microsoft.com/en-us/magazine/mt149362?author=dino+esposito
+
+code at https://t.co/kdpjGdANzW
+
