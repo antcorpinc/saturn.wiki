@@ -188,3 +188,7 @@ https://msdn.microsoft.com/en-us/magazine/mt149362?author=dino+esposito
 
 code at https://t.co/kdpjGdANzW
 
+
+Azure
+
+https://mva.microsoft.com/en-US/training-courses/microsoft-azure-fundamentals-8391?l=BfBcAzIz_504984382
