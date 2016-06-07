@@ -2,6 +2,8 @@ asp.net core general
 
 http://donovanbrown.com/
 
+http://tattoocoder.com/weekly-ink-06-06-2016/?utm_content=buffer7fc2c&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 Clean code with DI in asp.net core
 
 http://ardalis.com/writing-clean-code-in-aspnet-core-with-di
