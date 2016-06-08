@@ -108,6 +108,10 @@ Angular 2 universal
 
 https://www.youtube.com/watch?v=MtoHFDfi8FM
 
+angular and uifabric
+
+https://blog.mastykarz.nl/build-angular-applications-with-style-table-component-ngofficeuifabric/
+
 Angular 2 routing
 
 https://github.com/jlsuarezs/RoutingExample
