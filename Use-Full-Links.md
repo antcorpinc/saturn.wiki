@@ -198,3 +198,8 @@ code at https://t.co/kdpjGdANzW
 Azure
 
 https://mva.microsoft.com/en-US/training-courses/microsoft-azure-fundamentals-8391?l=BfBcAzIz_504984382
+
+
+Entity Framework - Performance Tips
+
+https://www.simple-talk.com/dotnet/.net-tools/entity-framework-performance-and-what-you-can-do-about-it/
