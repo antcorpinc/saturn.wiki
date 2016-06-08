@@ -56,6 +56,10 @@ https://github.com/kriasoft/aspnet-starter-kit
 
 **Angular 2**
 
+Excel and angukalar
+
+https://blogs.msdn.microsoft.com/richard_dizeregas_blog/2016/06/07/using-onedrive-and-excel-apis-in-the-microsoft-graph-for-app-storage/
+
 Angular Style Guide
 https://angular.io/docs/ts/latest/guide/style-guide.html
 
