@@ -13,6 +13,9 @@ https://msdn.microsoft.com/en-us/magazine/mt703433
 
 http://weblog.west-wind.com/posts/2015/Aug/11/Upgrading-ASPNET-5-Projects-between-Beta-Versions
 
+asp.net core and webapi security
+
+https://channel9.msdn.com/Events/dotnetConf/2016/Building-Secure-Web-APIs-with-ASPNET-Core
 
 **Asp.net core with Angular 2**
 
