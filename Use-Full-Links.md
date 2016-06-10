@@ -1,3 +1,7 @@
+.Net conf
+
+https://blogs.msdn.microsoft.com/dotnet/2016/06/09/thank-you-for-watching-dotnetconf-2016/
+
 asp.net core general
 
 http://donovanbrown.com/
