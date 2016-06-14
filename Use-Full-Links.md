@@ -25,6 +25,8 @@ https://channel9.msdn.com/Events/dotnetConf/2016/Building-Secure-Web-APIs-with-A
 
 **Asp.net core with Angular 2**
 
+https://github.com/aspnet/javascriptservices
+
 https://www.youtube.com/watch?v=ufBbGMLgSj0
 
 http://www.mithunvp.com/angular-2-in-asp-net-5-typescript-visual-studio-2015/
