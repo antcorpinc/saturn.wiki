@@ -6,6 +6,8 @@ asp.net core general
 
 http://donovanbrown.com/
 
+https://weblog.west-wind.com/posts/2016/Jun/13/ASPNET-Core-and-NET-Core-Overview
+
 http://tattoocoder.com/weekly-ink-06-06-2016/?utm_content=buffer7fc2c&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
 Clean code with DI in asp.net core
