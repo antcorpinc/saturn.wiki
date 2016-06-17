@@ -8,6 +8,8 @@ http://donovanbrown.com/
 
 https://weblog.west-wind.com/posts/2016/Jun/13/ASPNET-Core-and-NET-Core-Overview
 
+http://developer.telerik.com/featured/net-cli-decoded/
+
 https://blogs.msdn.microsoft.com/webdev/2016/06/08/notes-from-the-asp-net-community-standup-june-2-2016/
 
 http://tattoocoder.com/weekly-ink-06-06-2016/?utm_content=buffer7fc2c&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
