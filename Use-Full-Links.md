@@ -6,6 +6,8 @@ asp.net core general
 
 http://donovanbrown.com/
 
+https://www.youtube.com/watch?v=3AdRWtdQu0U
+
 https://weblog.west-wind.com/posts/2016/Jun/13/ASPNET-Core-and-NET-Core-Overview
 
 http://developer.telerik.com/featured/net-cli-decoded/
