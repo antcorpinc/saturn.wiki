@@ -4,6 +4,8 @@ https://blogs.msdn.microsoft.com/dotnet/2016/06/09/thank-you-for-watching-dotnet
 
 asp.net core general
 
+https://www.youtube.com/channel/UCV4_I8ZPuMlClu7GQXz0z6g
+
 http://donovanbrown.com/
 
 https://www.youtube.com/watch?v=3AdRWtdQu0U
