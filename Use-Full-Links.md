@@ -1,3 +1,7 @@
+Silos of SPA
+
+http://www.codemag.com/article/1605081 
+
 .Net conf
 
 https://blogs.msdn.microsoft.com/dotnet/2016/06/09/thank-you-for-watching-dotnetconf-2016/
