@@ -8,6 +8,11 @@ Removing Asp.net Core RC1 steps
 http://www.binaryintellect.net/articles/8d233bb2-e46f-49a7-9e25-9ea3804c9952.aspx
 
 
+Asp.net core -Yo Man templates for different application types
+
+http://blog.stevensanderson.com/
+
+
 https://www.youtube.com/channel/UCV4_I8ZPuMlClu7GQXz0z6g
 
 http://donovanbrown.com/
