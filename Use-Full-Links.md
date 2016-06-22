@@ -4,6 +4,10 @@ https://blogs.msdn.microsoft.com/dotnet/2016/06/09/thank-you-for-watching-dotnet
 
 asp.net core general
 
+Removing Asp.net Core RC1 steps
+http://www.binaryintellect.net/articles/8d233bb2-e46f-49a7-9e25-9ea3804c9952.aspx
+
+
 https://www.youtube.com/channel/UCV4_I8ZPuMlClu7GQXz0z6g
 
 http://donovanbrown.com/
