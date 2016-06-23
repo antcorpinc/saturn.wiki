@@ -1,3 +1,7 @@
+Cache repository
+
+http://ardalis.com/building-a-cachedrepository-via-strategy-pattern
+
 Silos of SPA
 
 http://www.codemag.com/article/1605081 
