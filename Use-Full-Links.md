@@ -2,6 +2,11 @@ Cache repository
 
 http://ardalis.com/building-a-cachedrepository-via-strategy-pattern
 
+aspnet core and angular
+
+http://www.fiyazhasan.me/configuring-typescript-for-asp-net-core-apps/
+
+
 Silos of SPA
 
 http://www.codemag.com/article/1605081 
