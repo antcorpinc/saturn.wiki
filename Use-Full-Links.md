@@ -21,6 +21,8 @@ Removing Asp.net Core RC1 steps
 http://www.binaryintellect.net/articles/8d233bb2-e46f-49a7-9e25-9ea3804c9952.aspx
 
 
+https://weblog.west-wind.com/posts/2016/Jun/29/First-Steps-Exploring-NET-Core-and-ASPNET-Core
+
 Asp.net core -Yo Man templates for different application types
 
 http://blog.stevensanderson.com/
