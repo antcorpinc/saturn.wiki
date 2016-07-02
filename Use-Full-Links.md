@@ -8,7 +8,8 @@ aspnet core and angular
 
 http://www.fiyazhasan.me/configuring-typescript-for-asp-net-core-apps/
 
-
+kestrel
+https://vimeo.com/172009499?utm_content=buffer8293c&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 Silos of SPA
 
 http://www.codemag.com/article/1605081 
