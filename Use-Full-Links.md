@@ -105,6 +105,10 @@ https://github.com/kriasoft/aspnet-starter-kit
 
 **Angular 2**
 
+
+angular and cli
+
+http://developer.telerik.com/featured/rapid-cross-platform-development-angular-2-cli/
 Excel and angukalar
 
 https://blogs.msdn.microsoft.com/richard_dizeregas_blog/2016/06/07/using-onedrive-and-excel-apis-in-the-microsoft-graph-for-app-storage/
