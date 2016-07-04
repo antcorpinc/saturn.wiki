@@ -33,6 +33,9 @@ Asp.net core -Yo Man templates for different application types
 
 http://blog.stevensanderson.com/
 
+identity and access mgmt
+
+http://www.addskills.se/kunskapsbanken/tidigare-webinars/devsum16-dominick-baier-whats-new-in-asp.net-core-1.0-security
 
 https://www.youtube.com/channel/UCV4_I8ZPuMlClu7GQXz0z6g
 
