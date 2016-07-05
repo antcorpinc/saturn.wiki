@@ -17,6 +17,10 @@ Silos of SPA
 
 http://www.codemag.com/article/1605081 
 
+Configure Url's for kestrel
+
+http://andrewlock.net/configuring-urls-with-kestrel-iis-and-iis-express-with-asp-net-core/?utm_content=buffer72abd&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 .Net conf
 
 https://blogs.msdn.microsoft.com/dotnet/2016/06/09/thank-you-for-watching-dotnetconf-2016/
