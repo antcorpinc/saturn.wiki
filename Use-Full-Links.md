@@ -37,6 +37,9 @@ identity and access mgmt
 
 http://www.addskills.se/kunskapsbanken/tidigare-webinars/devsum16-dominick-baier-whats-new-in-asp.net-core-1.0-security
 
+Some samples of identity
+https://github.com/aspnet-contrib/AspNet.Security.OAuth.Providers/tree/dev/src
+
 https://www.youtube.com/channel/UCV4_I8ZPuMlClu7GQXz0z6g
 
 http://donovanbrown.com/
