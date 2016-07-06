@@ -4,6 +4,10 @@ http://ardalis.com/building-a-cachedrepository-via-strategy-pattern
 
 http://ardalis.com/introducing-the-cachedrepository-pattern
 
+msdn aspnet community link
+
+https://blogs.msdn.microsoft.com/webdev/
+
 aspnet core and angular
 
 http://www.fiyazhasan.me/configuring-typescript-for-asp-net-core-apps/
