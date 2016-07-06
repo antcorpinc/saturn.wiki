@@ -21,6 +21,10 @@ Configure Url's for kestrel
 
 http://andrewlock.net/configuring-urls-with-kestrel-iis-and-iis-express-with-asp-net-core/?utm_content=buffer72abd&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
+Security in aspnet core
+
+github.com/leastprivilege/aspnetcoresecuritysamples
+
 .Net conf
 
 https://blogs.msdn.microsoft.com/dotnet/2016/06/09/thank-you-for-watching-dotnetconf-2016/
