@@ -1,6 +1,7 @@
 async in .net
 https://channel9.msdn.com/Events/aspConf/aspConf/Async-in-ASP-NET
 
+http://hanselminutes.com/327/everything-net-programmers-know-about-asynchronous-programming-is-wrong
 
 Cache repository
 
