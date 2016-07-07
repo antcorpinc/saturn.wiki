@@ -3,6 +3,10 @@ https://channel9.msdn.com/Events/aspConf/aspConf/Async-in-ASP-NET
 
 http://hanselminutes.com/327/everything-net-programmers-know-about-asynchronous-programming-is-wrong
 
+Async nice sample
+
+http://www.asp.net/mvc/overview/performance/using-asynchronous-methods-in-aspnet-mvc-4
+
 Cache repository
 
 http://ardalis.com/building-a-cachedrepository-via-strategy-pattern
