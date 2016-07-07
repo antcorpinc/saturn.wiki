@@ -223,6 +223,10 @@ https://blog.sstorie.com/bootstrapping-multiple-angular-2-applications-on-the-sa
 Angular 2 - RC changes 
 https://github.com/DeborahK/Angular2-GettingStarted/tree/master/APM%20-%20Final%20Updated
 
+Angular 2 - reducing size in production 
+
+http://blog.mgechev.com/2016/06/26/tree-shaking-angular2-production-build-rollup-javascript/
+
 Problem Solver for ng-2
 http://blogs.msmvps.com/deborahk/angular-2-getting-started-problem-solver/
 
