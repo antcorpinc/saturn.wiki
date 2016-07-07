@@ -38,6 +38,8 @@ Security in aspnet core
 
 github.com/leastprivilege/aspnetcoresecuritysamples
 
+https://github.com/blowdart/AspNetAuthorizationWorkshop
+
 aspnet spa
 
 https://github.com/txchen/dotnet-spa
