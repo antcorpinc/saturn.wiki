@@ -44,6 +44,11 @@ aspnet spa
 
 https://github.com/txchen/dotnet-spa
 
+asp.net core on azure without subscription
+
+https://tryappservice.azure.com/
+
+
 .Net conf
 
 https://blogs.msdn.microsoft.com/dotnet/2016/06/09/thank-you-for-watching-dotnetconf-2016/
