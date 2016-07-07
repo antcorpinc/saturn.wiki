@@ -203,6 +203,8 @@ Debugging
 
 Install Augury plugin from chrome  
 
+https://www.youtube.com/watch?v=u5uixFNEF3I&list=PLOa5YIicjJ-WDC7tEgD_krKalYWVnixXE&index=19&utm_content=buffer89a01&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 Angular conference video
 https://www.youtube.com/channel/UCm9iiIfgmVODUJxINecHQkA
 
