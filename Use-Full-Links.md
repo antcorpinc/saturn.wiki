@@ -1,3 +1,7 @@
+async in .net
+https://channel9.msdn.com/Events/aspConf/aspConf/Async-in-ASP-NET
+
+
 Cache repository
 
 http://ardalis.com/building-a-cachedrepository-via-strategy-pattern
