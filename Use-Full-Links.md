@@ -40,6 +40,8 @@ github.com/leastprivilege/aspnetcoresecuritysamples
 
 https://github.com/blowdart/AspNetAuthorizationWorkshop
 
+https://docs.asp.net/en/latest/security/authorization/index.html
+
 aspnet spa
 
 https://github.com/txchen/dotnet-spa
