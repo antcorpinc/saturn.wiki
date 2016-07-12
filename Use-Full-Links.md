@@ -45,6 +45,8 @@ https://github.com/blowdart/AspNetAuthorizationWorkshop
 
 https://docs.asp.net/en/latest/security/authorization/index.html
 
+http://www.jerriepelser.com/blog/adding-parameters-to-openid-connect-authorization-url
+
 aspnet spa
 
 https://github.com/txchen/dotnet-spa
