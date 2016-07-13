@@ -122,6 +122,7 @@ https://channel9.msdn.com/Events/dotnetConf/2016/Building-Secure-Web-APIs-with-A
 **Asp.net core with Angular 2**
 
 https://github.com/aspnet/javascriptservices
+https://github.com/aspnet/JavaScriptServices/tree/dev/src/Microsoft.AspNetCore.SpaServices
 
 https://www.youtube.com/watch?v=ufBbGMLgSj0
 
