@@ -10,6 +10,9 @@ Async nice sample
 
 http://www.asp.net/mvc/overview/performance/using-asynchronous-methods-in-aspnet-mvc-4
 
+asp.net core and docker
+https://katacoda.com/courses/dotnet-in-docker
+
 sql server migrations
 http://www.red-gate.com/library/readyroll-visual-studio-migrations-demo?utm_source=twitter&utm_medium=social&utm_campaign=ReadyRoll&utm_content=VS0616
 
