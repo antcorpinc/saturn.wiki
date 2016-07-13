@@ -30,6 +30,8 @@ https://blogs.msdn.microsoft.com/webdev/
 
 aspnet core and angular
 
+https://www.youtube.com/watch?v=HAjUJOc7yW4&feature=youtu.be&a
+
 http://www.fiyazhasan.me/configuring-typescript-for-asp-net-core-apps/
 
 net core libraries collections
