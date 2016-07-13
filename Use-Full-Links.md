@@ -10,6 +10,10 @@ Async nice sample
 
 http://www.asp.net/mvc/overview/performance/using-asynchronous-methods-in-aspnet-mvc-4
 
+aspnet core debugger extensions for Visual Studio Code
+https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp
+
+
 asp.net core and docker
 https://katacoda.com/courses/dotnet-in-docker
 
