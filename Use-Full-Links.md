@@ -28,6 +28,10 @@ msdn aspnet community link
 
 https://blogs.msdn.microsoft.com/webdev/
 
+http://docs.asp.net/en/latest/migration/identity.html?utm_source=twitterfeed&utm_medium=facebook
+Uploading and returning files in ASP.NET MVC
+http://www.prideparrot.com/blog/archive/2012/8/uploading_and_returning_files?utm_content=buffer4b271&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer
+
 aspnet core and angular
 
 https://www.youtube.com/watch?v=HAjUJOc7yW4&feature=youtu.be&a
@@ -42,6 +46,8 @@ https://vimeo.com/172009499?utm_content=buffer8293c&utm_medium=social&utm_source
 Silos of SPA
 
 http://www.codemag.com/article/1605081 
+
+https://github.com/kriasoft/aspnet-starter-kit
 
 Configure Url's for kestrel
 
@@ -82,6 +88,7 @@ Asp.net core -Yo Man templates for different application types
 
 http://blog.stevensanderson.com/
 
+http://www.asp.net/
 identity and access mgmt
 
 http://www.addskills.se/kunskapsbanken/tidigare-webinars/devsum16-dominick-baier-whats-new-in-asp.net-core-1.0-security
@@ -164,6 +171,7 @@ https://github.com/kriasoft/aspnet-starter-kit
 
 **Angular 2**
 
+https://vsavkin.com
 
 angular and cli
 
@@ -291,6 +299,8 @@ http://tattoocoder.com/how-to-vs2015-angular2/?utm_content=buffer53025&utm_mediu
 **Entity Framework core and asp.net core**
 
 https://github.com/julielerman/EFCore-ASPNETCore-WebAPI-PostgreSQL-in-CoreCLR-RC2
+
+https://carlos.mendible.com/2016/07/11/step-by-step-dotnet-core-and-entity-framework-core/?utm_source=dlvr.it&utm_medium=twitter
 
 **ng2 server side rendering with tree view**
 
