@@ -3,6 +3,10 @@ https://channel9.msdn.com/Events/aspConf/aspConf/Async-in-ASP-NET
 
 http://hanselminutes.com/327/everything-net-programmers-know-about-asynchronous-programming-is-wrong
 
+aspnet weekly meetings
+https://live.asp.net/
+
+
 GItHub and VSTS integration
 https://nkdagility.com/open-source-vsts-tfs-github-better-devops/?utm_source=ganshani.com&utm_medium=1gigtech
 
