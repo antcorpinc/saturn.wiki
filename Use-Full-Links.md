@@ -1,3 +1,6 @@
+Git videos
+https://blogs.msdn.microsoft.com/wriju/2016/07/12/git-extension-videos/
+
 async in .net
 https://channel9.msdn.com/Events/aspConf/aspConf/Async-in-ASP-NET
 
