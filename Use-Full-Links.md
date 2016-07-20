@@ -133,6 +133,9 @@ asp.net core and webapi security
 
 https://channel9.msdn.com/Events/dotnetConf/2016/Building-Secure-Web-APIs-with-ASPNET-Core
 
+aspnet core and dependency injection
+http://pakrym.com/aspnetcore-dependency-container/
+
 **Asp.net core with Angular 2**
 
 https://github.com/aspnet/javascriptservices
