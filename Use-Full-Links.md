@@ -282,6 +282,9 @@ Entity Frmeawork RC2
 
 https://blogs.msdn.microsoft.com/dotnet/2016/05/16/announcing-entity-framework-core-rc2/
 
+EF Core
+https://channel9.msdn.com/Series/aspnetmonsters/ASPNET-Monsters-Episode-48-Configuring-Entity-Framework
+
 
 **ng1 and ng 2 comparison**
 
