@@ -65,14 +65,20 @@ Configure Url's for kestrel
 http://andrewlock.net/configuring-urls-with-kestrel-iis-and-iis-express-with-asp-net-core/?utm_content=buffer72abd&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
 Security in aspnet core
+https://github.com/IdentityServer/IdentityServer4.Samples
 
 github.com/leastprivilege/aspnetcoresecuritysamples
 
 https://github.com/blowdart/AspNetAuthorizationWorkshop
 
 https://docs.asp.net/en/latest/security/authorization/index.html
+https://blog.mariusschulz.com/2016/07/19/securing-authentication-cookies-in-asp-net-core
+
 
 http://www.jerriepelser.com/blog/adding-parameters-to-openid-connect-authorization-url
+
+VS 2015 - 15 productivity improvements
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Developer-Productivity-in-VS-2015-and-VS-15
 
 aspnet spa
 
