@@ -358,3 +358,9 @@ https://mva.microsoft.com/en-US/training-courses/microsoft-azure-fundamentals-83
 Entity Framework - Performance Tips
 
 https://www.simple-talk.com/dotnet/.net-tools/entity-framework-performance-and-what-you-can-do-about-it/
+
+
+Free Agile Tools
+
+Customizing Your Team Workflow with the Best of Kanban and Scrum
+by Milena Pajic
