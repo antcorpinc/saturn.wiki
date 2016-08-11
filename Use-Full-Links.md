@@ -58,7 +58,7 @@ Silos of SPA
 
 http://www.codemag.com/article/1605081 
 
-https://github.com/kriasoft/aspnet-starter-kit
+
 
 Configure Url's for kestrel
 
