@@ -167,6 +167,9 @@ The code on github is at https://github.com/aspnet/NodeServices/tree/master/samp
 http://blog.stevensanderson.com/2016/05/02/angular2-react-knockout-apps-on-aspnet-core/
 https://www.youtube.com/watch?v=ZkYExd8ligQ&feature=youtu.be&a
 
+yeoman generator for asp.net core
+
+https://docs.asp.net/en/latest/client-side/yeoman.html#create-an-asp-net-app
 
 **ASp.net and Docker**
 
