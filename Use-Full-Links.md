@@ -84,6 +84,8 @@ aspnet spa
 
 https://github.com/txchen/dotnet-spa
 
+https://vimeo.com/113704451
+
 asp.net core on azure without subscription
 
 https://tryappservice.azure.com/
