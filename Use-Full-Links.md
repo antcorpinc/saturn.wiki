@@ -364,3 +364,6 @@ Free Agile Tools
 
 Customizing Your Team Workflow with the Best of Kanban and Scrum
 by Milena Pajic
+
+
+https://blogs.msdn.microsoft.com/webdev/2016/08/10/notes-from-the-asp-net-community-standup-august-9-2016/
