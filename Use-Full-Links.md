@@ -26,6 +26,10 @@ http://www.asp.net/mvc/overview/performance/using-asynchronous-methods-in-aspnet
 asp.net core and docker
 https://katacoda.com/courses/dotnet-in-docker
 
+asp.net core - what you need to know
+
+https://raygun.com/blog/2016/08/net-core-1-0-release-get-started/?utm_content=buffer9b64a&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 sql server migrations
 http://www.red-gate.com/library/readyroll-visual-studio-migrations-demo?utm_source=twitter&utm_medium=social&utm_campaign=ReadyRoll&utm_content=VS0616
 
