@@ -1,6 +1,8 @@
 npm install issue workaround
 https://github.com/npm/npm/issues/6841
 
+injecting dependencies in asp.net core using json file
+https://radu-matei.github.io/blog/aspnet-core-json-dependency-injection/
 
 Git videos
 https://blogs.msdn.microsoft.com/wriju/2016/07/12/git-extension-videos/
