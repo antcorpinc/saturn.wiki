@@ -4,6 +4,11 @@ https://github.com/npm/npm/issues/6841
 injecting dependencies in asp.net core using json file
 https://radu-matei.github.io/blog/aspnet-core-json-dependency-injection/
 
+
+angular 2 code snippets - john papa
+
+https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2
+
 Git videos
 https://blogs.msdn.microsoft.com/wriju/2016/07/12/git-extension-videos/
 
