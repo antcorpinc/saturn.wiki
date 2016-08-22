@@ -29,6 +29,9 @@ Async nice sample
 http://www.asp.net/mvc/overview/performance/using-asynchronous-methods-in-aspnet-mvc-4
 
 
+ setting env variable in asp.net core
+http://andrewlock.net/how-to-set-the-hosting-environment-in-asp-net-core/
+
 
 asp.net core and docker
 https://katacoda.com/courses/dotnet-in-docker
