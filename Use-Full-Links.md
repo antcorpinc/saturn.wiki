@@ -4,6 +4,8 @@ https://github.com/npm/npm/issues/6841
 injecting dependencies in asp.net core using json file
 https://radu-matei.github.io/blog/aspnet-core-json-dependency-injection/
 
+efcore modelling
+https://docs.efproject.net/en/latest/modeling/keys.html
 
 modelling many to many relationship
 
