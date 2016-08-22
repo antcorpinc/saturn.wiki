@@ -5,6 +5,11 @@ injecting dependencies in asp.net core using json file
 https://radu-matei.github.io/blog/aspnet-core-json-dependency-injection/
 
 
+modelling many to many relationship
+
+https://docs.efproject.net/en/latest/modeling/relationships.html#many-to-many
+
+
 angular 2 code snippets - john papa
 
 https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2
