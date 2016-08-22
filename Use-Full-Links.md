@@ -7,6 +7,9 @@ https://radu-matei.github.io/blog/aspnet-core-json-dependency-injection/
 efcore modelling
 https://docs.efproject.net/en/latest/modeling/keys.html
 
+efcore with julie lerman
+https://github.com/julielerman/EFCore-ASPNetCore-WebAPI-RTM
+
 modelling many to many relationship
 
 https://docs.efproject.net/en/latest/modeling/relationships.html#many-to-many
