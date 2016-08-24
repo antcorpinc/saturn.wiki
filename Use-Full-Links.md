@@ -4,6 +4,9 @@ https://github.com/npm/npm/issues/6841
 injecting dependencies in asp.net core using json file
 https://radu-matei.github.io/blog/aspnet-core-json-dependency-injection/
 
+preventing image hotlinking
+http://en.xn--mgbz4cf.com/post/secure-your-aspnet-core-application-from-image-hotlinking
+
 efcore modelling
 https://docs.efproject.net/en/latest/modeling/keys.html
 
