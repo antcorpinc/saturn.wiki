@@ -30,6 +30,7 @@ http://hanselminutes.com/327/everything-net-programmers-know-about-asynchronous-
 aspnet weekly meetings
 https://live.asp.net/
 https://blogs.msdn.microsoft.com/dotnet/2016/07/19/the-week-in-net-7192016/
+https://blogs.msdn.microsoft.com/dotnet/2016/08/23/the-week-in-net-8232016/
 
 GItHub and VSTS integration
 https://nkdagility.com/open-source-vsts-tfs-github-better-devops/?utm_source=ganshani.com&utm_medium=1gigtech
