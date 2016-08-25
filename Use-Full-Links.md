@@ -98,7 +98,8 @@ Silos of SPA
 
 http://www.codemag.com/article/1605081 
 
-
+angular 2 cli
+https://www.youtube.com/watch?v=obbdFFbjLIU&feature=youtu.be
 
 Configure Url's for kestrel
 
