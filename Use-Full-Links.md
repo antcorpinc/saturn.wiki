@@ -57,6 +57,11 @@ https://katacoda.com/courses/dotnet-in-docker
 asp.net core deep dive
 https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-Live-Redmond-2016/TH17?WT.mc_id=dlvr_twitter_ch9
 
+asp.net core docs
+https://docs.asp.net
+samples
+https://github.com/aspnet
+
 asp.net core - what you need to know
 
 https://raygun.com/blog/2016/08/net-core-1-0-release-get-started/?utm_content=buffer9b64a&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
