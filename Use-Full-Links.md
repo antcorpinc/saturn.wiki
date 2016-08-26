@@ -8,6 +8,9 @@ https://github.com/npm/npm/issues/6841
 injecting dependencies in asp.net core using json file
 https://radu-matei.github.io/blog/aspnet-core-json-dependency-injection/
 
+asp.net core and session management
+http://andrewlock.net/an-introduction-to-session-storage-in-asp-net-core/?utm_content=buffer3ae5e&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 preventing image hotlinking
 http://en.xn--mgbz4cf.com/post/secure-your-aspnet-core-application-from-image-hotlinking
 
