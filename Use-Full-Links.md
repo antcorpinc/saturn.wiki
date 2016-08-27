@@ -29,6 +29,9 @@ angular 2 code snippets - john papa
 
 https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2
 
+angular 2 tips
+http://developer.telerik.com/featured/19-tips-to-make-learning-angular-2-easier/
+
 Git videos
 https://blogs.msdn.microsoft.com/wriju/2016/07/12/git-extension-videos/
 
