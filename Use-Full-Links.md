@@ -6,6 +6,10 @@ iot
 https://t.co/OHRxu6aUzc
 windowsondevices.com
 
+
+protractor scripsts in visual studio
+https://blogs.msdn.microsoft.com/wushuai/2016/08/24/debug-protractor-script-in-visual-studio-code/
+
 npm install issue workaround
 https://github.com/npm/npm/issues/6841
 
