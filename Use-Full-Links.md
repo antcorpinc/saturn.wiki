@@ -7,6 +7,10 @@ https://t.co/OHRxu6aUzc
 windowsondevices.com
 
 
+Using JSON in SQL Server 2016 and Azure SQL Database
+https://channel9.msdn.com/Shows/Data-Exposed/Using-JSON-in-SQL-Server-2016-and-Azure-SQL-Database?WT.mc_id=dlvr_twitter_ch9
+
+
 protractor scripsts in visual studio
 https://blogs.msdn.microsoft.com/wushuai/2016/08/24/debug-protractor-script-in-visual-studio-code/
 
