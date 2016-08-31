@@ -140,6 +140,10 @@ https://blog.mariusschulz.com/2016/07/19/securing-authentication-cookies-in-asp-
 authnticating with linkedin
 https://auth0.com/blog/authenticating-a-user-with-linkedin-in-aspnet-core/
 
+authnevtication with facebook
+http://andrewlock.net/an-introduction-to-oauth-2-using-facebook-in-asp-net-core/?utm_content=bufferafb67&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
+
 http://andrewlock.net/a-look-behind-the-jwt-bearer-authentication-middleware-in-asp-net-core/?utm_content=buffere4f0a&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 http://www.jerriepelser.com/blog/adding-parameters-to-openid-connect-authorization-url
 
