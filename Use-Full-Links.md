@@ -10,6 +10,8 @@ windowsondevices.com
 Using JSON in SQL Server 2016 and Azure SQL Database
 https://channel9.msdn.com/Shows/Data-Exposed/Using-JSON-in-SQL-Server-2016-and-Azure-SQL-Database?WT.mc_id=dlvr_twitter_ch9
 
+opening command prompt from Visual Studio using extension
+https://visualstudiogallery.msdn.microsoft.com/4e84e2cf-2d6b-472a-b1e2-b84932511379
 
 protractor scripsts in visual studio
 https://blogs.msdn.microsoft.com/wushuai/2016/08/24/debug-protractor-script-in-visual-studio-code/
