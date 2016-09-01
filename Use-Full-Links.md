@@ -26,6 +26,9 @@ https://damienbod.com/2016/08/29/implementing-undo-redo-in-asp-net-core/
 asp.net core and session management
 http://andrewlock.net/an-introduction-to-session-storage-in-asp-net-core/?utm_content=buffer3ae5e&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
+asp.net core package search
+http://packagesearch-staging.azurewebsites.net/
+
 preventing image hotlinking
 http://en.xn--mgbz4cf.com/post/secure-your-aspnet-core-application-from-image-hotlinking
 
