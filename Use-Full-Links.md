@@ -1,3 +1,6 @@
+asp.net core and organizing folders in features
+https://msdn.microsoft.com/magazine/mt763233
+
 asp.net core github samples
 https://github.com/aspnet
 nginx and aspnert core
