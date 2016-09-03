@@ -1,3 +1,6 @@
+entrepreneur video
+http://www.forbes.com/sites/infiniti/2016/09/01/inside-a-venture-capitalists-mind-what-it-takes-to-be-a-successful-entrepreneur/#4407a88d3183
+
 asp.net core great videos
 https://vimeo.com/180155167?ref=tw-share
 
