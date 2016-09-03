@@ -1,3 +1,6 @@
+asp.net core great videos
+https://vimeo.com/180155167?ref=tw-share
+
 asp.net core and organizing folders in features
 https://msdn.microsoft.com/magazine/mt763233
 
