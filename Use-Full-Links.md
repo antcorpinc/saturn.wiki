@@ -1,3 +1,6 @@
+git for windows
+https://blogs.msdn.microsoft.com/visualstudioalm/2016/09/03/whats-new-in-git-for-windows-2-10/
+
 entrepreneur video
 http://www.forbes.com/sites/infiniti/2016/09/01/inside-a-venture-capitalists-mind-what-it-takes-to-be-a-successful-entrepreneur/#4407a88d3183
 
