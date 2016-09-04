@@ -1,6 +1,9 @@
 entrepreneur video
 http://www.forbes.com/sites/infiniti/2016/09/01/inside-a-venture-capitalists-mind-what-it-takes-to-be-a-successful-entrepreneur/#4407a88d3183
 
+
+asp.net core and angular 2
+https://damienbod.com/2016/06/12/asp-net-core-angular2-with-webpack-and-visual-studio/
 asp.net core great videos
 https://vimeo.com/180155167?ref=tw-share
 
