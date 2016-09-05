@@ -4,6 +4,8 @@ https://blogs.msdn.microsoft.com/visualstudioalm/2016/09/03/whats-new-in-git-for
 entrepreneur video
 http://www.forbes.com/sites/infiniti/2016/09/01/inside-a-venture-capitalists-mind-what-it-takes-to-be-a-successful-entrepreneur/#4407a88d3183
 
+visual studio useful tips
+http://www.hanselman.com/blog/VisualStudiosMostUsefulAndUnderusedTips.aspx
 
 asp.net core and angular 2
 https://damienbod.com/2016/06/12/asp-net-core-angular2-with-webpack-and-visual-studio/
