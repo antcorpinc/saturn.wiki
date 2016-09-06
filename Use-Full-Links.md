@@ -463,6 +463,7 @@ Customizing Your Team Workflow with the Best of Kanban and Scrum
 by Milena Pajic
 We'll use this free tool agilefant (soloplan) for SCRUM
 https://www.agilefant.com
-
+applealpha007@gmail.com
+DD
 
 https://blogs.msdn.microsoft.com/webdev/2016/08/10/notes-from-the-asp-net-community-standup-august-9-2016/
