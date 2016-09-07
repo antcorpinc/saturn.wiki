@@ -162,6 +162,9 @@ https://github.com/blowdart/AspNetAuthorizationWorkshop
 https://docs.asp.net/en/latest/security/authorization/index.html
 https://blog.mariusschulz.com/2016/07/19/securing-authentication-cookies-in-asp-net-core
 
+openid and oauth2 in asp.net core
+http://andrewlock.net/an-introduction-to-openid-connect-in-asp-net-core/?utm_content=buffer97768&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 authnticating with linkedin
 https://auth0.com/blog/authenticating-a-user-with-linkedin-in-aspnet-core/
 
