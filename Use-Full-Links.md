@@ -1,3 +1,6 @@
+asp.net core model binding
+https://channel9.msdn.com/Series/aspnetmonsters/ASPNET-Monsters-63-Model-Binding-in-ASPNET-Core?WT.mc_id=dlvr_twitter_ch9
+
 git for windows
 https://blogs.msdn.microsoft.com/visualstudioalm/2016/09/03/whats-new-in-git-for-windows-2-10/
 
