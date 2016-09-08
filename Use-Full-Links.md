@@ -1,3 +1,6 @@
+efcore missing features
+http://weblogs.asp.net/ricardoperes/missing-features-in-entity-framework-core-1
+
 asp.net core model binding
 https://channel9.msdn.com/Series/aspnetmonsters/ASPNET-Monsters-63-Model-Binding-in-ASPNET-Core?WT.mc_id=dlvr_twitter_ch9
 
