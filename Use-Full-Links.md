@@ -1,6 +1,8 @@
+Checking your grammar 
+Add https://www.grammarly.com/ add in for chrome
+
 Testing Tools
 Add Postman as Chrome Add in for testing Rest Services - Reference Wildermuth
-
 
 efcore missing features
 http://weblogs.asp.net/ricardoperes/missing-features-in-entity-framework-core-1
