@@ -1,3 +1,6 @@
+specifying api attributes in webapi
+http://ardalis.com/specifying-api-routes-in-aspnet-core
+
 Checking your grammar 
 Add https://www.grammarly.com/ add in for chrome
 
