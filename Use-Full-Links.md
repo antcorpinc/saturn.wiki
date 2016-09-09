@@ -1,4 +1,5 @@
-
+visio scale change
+http://ardalis.com/how-to-change-drawing-scale-in-visio-professional
 angular 2 charts
 http://valor-software.com/ng2-charts/
 
