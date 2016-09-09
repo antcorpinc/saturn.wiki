@@ -1,3 +1,6 @@
+Good blog for asp.net core and angular 
+https://damienbod.com/
+
 visio scale change
 http://ardalis.com/how-to-change-drawing-scale-in-visio-professional
 angular 2 charts
