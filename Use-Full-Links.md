@@ -1,3 +1,7 @@
+
+angular 2 charts
+http://valor-software.com/ng2-charts/
+
 specifying api attributes in webapi
 http://ardalis.com/specifying-api-routes-in-aspnet-core
 
