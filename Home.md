@@ -1,5 +1,8 @@
 Welcome to the saturn wiki!
 
+good blog
+https://weblog.west-wind.com
+
 asp.net core - running env specific services
 http://andrewlock.net/configuring-environment-specific-services-in-asp-net-core-part-2/?utm_content=buffer06ffa&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
