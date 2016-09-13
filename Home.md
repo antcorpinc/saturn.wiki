@@ -1,5 +1,7 @@
 Welcome to the saturn wiki!
 
+.net standard
+http://nicksnettravels.builttoroam.com/post/2016/09/11/NetStandard-what-is-it-and-why-do-I-care.aspx
 good blog
 https://weblog.west-wind.com
 
