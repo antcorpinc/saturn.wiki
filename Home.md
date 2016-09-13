@@ -1,5 +1,7 @@
 Welcome to the saturn wiki!
 
+https://blogs.msdn.microsoft.com/dotnet/2016/09/07/the-week-in-net-972016/
+
 .net standard
 http://nicksnettravels.builttoroam.com/post/2016/09/11/NetStandard-what-is-it-and-why-do-I-care.aspx
 good blog
