@@ -9,6 +9,9 @@ asp.net core security http://www.binaryintellect.net/articles/b957238b-e2dd-4401
 Good blog for asp.net core and angular 
 https://damienbod.com/
 
+font-awesome icons
+http://fontawesome.io/icons/
+
 visio scale change
 http://ardalis.com/how-to-change-drawing-scale-in-visio-professional
 angular 2 charts
