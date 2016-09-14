@@ -1,7 +1,8 @@
 Adding externla Javascript dependencies in angular 2 typescript
 https://weblog.west-wind.com/posts/2016/Sep/12/External-JavaScript-dependencies-in-Typescript-and-Angular-2
 
-
+asp,net core angular and identity server
+https://damienbod.com/2015/11/08/oauth2-implicit-flow-with-angular-and-asp-net-5-identity-server/
 
 asp.net core security http://www.binaryintellect.net/articles/b957238b-e2dd-4401-bfd7-f0b8d984786d.aspx?utm_source=twitterfeed&utm_medium=facebook
 
