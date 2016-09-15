@@ -1,3 +1,7 @@
+Adding BI into your app
+
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Integrating-Power-BI-Into-Your-Web-Applications?WT.mc_id=dlvr_twitter_ch9
+
 bootstrap modal dialogs
 https://weblog.west-wind.com/posts/2016/Sep/14/Bootstrap-Modal-Dialog-showing-under-Modal-Background
 
