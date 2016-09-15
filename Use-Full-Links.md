@@ -1,3 +1,6 @@
+tips for company
+http://happymanifesto.com/2016/09/06/next-jump-11-tips-creating-great-workplace/
+
 Github new features
 https://github.com/universe-2016
 
