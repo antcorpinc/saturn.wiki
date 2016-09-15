@@ -14,6 +14,9 @@ https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Integrating-Power-BI-Into-
 bootstrap modal dialogs
 https://weblog.west-wind.com/posts/2016/Sep/14/Bootstrap-Modal-Dialog-showing-under-Modal-Background
 
+javascript dependencies in angular 2
+https://weblog.west-wind.com/posts/2016/Sep/12/External-JavaScript-dependencies-in-Typescript-and-Angular-2#jQueryandPlugins
+
 Adding externla Javascript dependencies in angular 2 typescript
 https://weblog.west-wind.com/posts/2016/Sep/12/External-JavaScript-dependencies-in-Typescript-and-Angular-2
 
