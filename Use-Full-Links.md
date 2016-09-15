@@ -1,3 +1,6 @@
+bootstrap modal dialogs
+https://weblog.west-wind.com/posts/2016/Sep/14/Bootstrap-Modal-Dialog-showing-under-Modal-Background
+
 Adding externla Javascript dependencies in angular 2 typescript
 https://weblog.west-wind.com/posts/2016/Sep/12/External-JavaScript-dependencies-in-Typescript-and-Angular-2
 
