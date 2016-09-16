@@ -1,6 +1,9 @@
 angular 2 samples website
 http://www.syntaxsuccess.com/angular-2-articles
 
+angular 2 routing
+https://vsavkin.com/the-powerful-url-matching-engine-of-angular-router-775dad593b03#.8kq413wuo
+
 tips for company
 http://happymanifesto.com/2016/09/06/next-jump-11-tips-creating-great-workplace/
 
