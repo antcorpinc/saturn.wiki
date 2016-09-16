@@ -1,6 +1,8 @@
 angular 2 samples website
 http://www.syntaxsuccess.com/angular-2-articles
 
+nicce web
+http://ardalis.com/configuring-aspnet-core-apps-with-webhostbuilder
 angular 2 routing
 https://vsavkin.com/the-powerful-url-matching-engine-of-angular-router-775dad593b03#.8kq413wuo
 
