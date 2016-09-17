@@ -1,3 +1,7 @@
+.net core with docker
+https://docs.microsoft.com/en-us/dotnet/articles/core/docker/building-net-docker-images
+
+
 google clasroom reference
 
 https://www.youtube.com/watch?v=tr_xjmlJZUM&list=PLyxgC4h9t-x-STj7W9PzfOVdsHt013IYK
