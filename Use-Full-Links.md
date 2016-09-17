@@ -1,6 +1,10 @@
 angular 2 samples website
 http://www.syntaxsuccess.com/angular-2-articles
 
+
+asp.net core routing
+https://docs.asp.net/en/latest/mvc/controllers/routing.html
+
 nicce web
 http://ardalis.com/configuring-aspnet-core-apps-with-webhostbuilder
 angular 2 routing
