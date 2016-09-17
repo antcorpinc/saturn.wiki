@@ -2,6 +2,10 @@ angular 2 samples website
 http://www.syntaxsuccess.com/angular-2-articles
 
 
+editing markdown
+
+http://blog.devmatter.com/editing-markdown-in-visual-studio-2015/
+
 asp.net core routing
 https://docs.asp.net/en/latest/mvc/controllers/routing.html
 
