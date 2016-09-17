@@ -1,3 +1,8 @@
+google clasroom reference
+
+https://www.youtube.com/watch?v=tr_xjmlJZUM&list=PLyxgC4h9t-x-STj7W9PzfOVdsHt013IYK
+
+
 nice ng2 aspnet github
 https://github.com/chsakell
 
