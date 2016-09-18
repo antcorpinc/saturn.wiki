@@ -1,3 +1,7 @@
+introducing ng2 module features
+https://johnpapa.net/introducing-angular-modules-feature-modules-2/?utm_source=twitter.com&utm_medium=social&utm_campaign=buffer&utm_content=buffer477e9
+
+
 .net core with docker
 https://docs.microsoft.com/en-us/dotnet/articles/core/docker/building-net-docker-images
 
