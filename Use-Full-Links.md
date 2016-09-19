@@ -1,3 +1,6 @@
+DEvice testing 
+Tactics and Tools for Troubleshooting Front-end Web Development - Pluralsight
+
 self contained .net core
 http://www.hanselman.com/blog/SelfcontainedNETCoreApplications.aspx
 
