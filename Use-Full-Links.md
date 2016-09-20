@@ -1,3 +1,7 @@
+Identity Server 4 in asp.net core
+https://blogs.msdn.microsoft.com/webdev/2016/09/19/introducing-identityserver4-for-authentication-and-access-control-in-asp-net-core/
+
+
 DEvice testing 
 Tactics and Tools for Troubleshooting Front-end Web Development - Pluralsight
 
