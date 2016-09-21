@@ -1,3 +1,6 @@
+docker and asp.net core
+https://docs.microsoft.com/en-us/dotnet/articles/core/docker/visual-studio-tools-for-docker
+
 gulp in asp.net core
 
 http://www.elanderson.net/2016/09/change-from-bundle-minifier-to-gulp-in-visual-studio/
