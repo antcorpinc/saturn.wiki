@@ -1,3 +1,6 @@
+localization in asp.net core
+https://t.co/5vhgUQIjxn
+
 docker and asp.net core
 https://docs.microsoft.com/en-us/dotnet/articles/core/docker/visual-studio-tools-for-docker
 
