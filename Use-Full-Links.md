@@ -1,3 +1,6 @@
+asp.net core , angular 2 and angular cli
+http://asp.net-hacker.rocks/2016/09/19/aspnetcore-and-angular2-using-dotnetcli-and-vscode.html
+
 localization in asp.net core
 https://t.co/5vhgUQIjxn
 
