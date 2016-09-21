@@ -1,3 +1,5 @@
+Building Docker Images for .NET Core Applications
+https://docs.microsoft.com/en-us/dotnet/articles/core/docker/building-net-docker-images
 VSTS continuous integration and deployment
 https://t.co/9mrdUpIQ4u
 
