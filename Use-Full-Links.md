@@ -1,3 +1,16 @@
+localization in asp.net core
+
+http://andrewlock.net/adding-localisation-to-an-asp-net-core-application/
+
+Databse migrations and seeds
+http://odetocode.com/blogs/scott/archive/2016/09/20/database-migrations-and-seeding-in-asp-net-core.aspx
+
+Keeping clean startup
+http://odetocode.com/blogs/scott/archive/2016/08/30/keeping-a-clean-startup-cs-in-asp-net-core.aspx?utm_source=twitterfeed&utm_medium=facebook
+
+Reusing Configuration in asp.net core
+https://blogs.msdn.microsoft.com/dotnet/2016/09/21/reusing-configuration-files-in-asp-net-core/?utm_source=dlvr.it&utm_medium=twitter
+
 Building Docker Images for .NET Core Applications
 https://docs.microsoft.com/en-us/dotnet/articles/core/docker/building-net-docker-images
 VSTS continuous integration and deployment
