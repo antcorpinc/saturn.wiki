@@ -1,3 +1,6 @@
+Deploy an ASP.NET container to a remote Docker host
+https://azure.microsoft.com/en-gb/documentation/articles/vs-azure-tools-docker-hosting-web-apps-in-docker/
+
 MIgration asp.net to asp.net core
 https://docs.asp.net/en/latest/migration/index.html
 
