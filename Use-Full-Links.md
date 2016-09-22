@@ -1,3 +1,6 @@
+MIgration asp.net to asp.net core
+https://docs.asp.net/en/latest/migration/index.html
+
 localization in asp.net core
 
 http://andrewlock.net/adding-localisation-to-an-asp-net-core-application/
