@@ -1,3 +1,6 @@
+How To Specify Framework When Running ASPNET Core Apps
+http://ardalis.com/how-to-specify-framework-when-running-aspnet-core-apps
+
 SETTING THE NLOG DATABASE CONNECTION STRING IN THE ASP.NET CORE APPSETTINGS.JSON
 https://damienbod.com/2016/09/22/setting-the-nlog-database-connection-string-in-the-asp-net-core-appsettings-json/
 
