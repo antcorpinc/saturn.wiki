@@ -8,6 +8,10 @@ https://damienbod.com/2016/09/22/setting-the-nlog-database-connection-string-in-
 Secure Your ASP.NET Core Application From Image Hotlinking
 http://en.xn--mgbz4cf.com/post/secure-your-aspnet-core-application-from-image-hotlinking?utm_source=twitterfeed&utm_medium=twitter
 
+
+Debug Dockerized .NET Core Apps with VS Code
+http://www.bloggedbychris.com/2016/08/03/debug-dockerized-net-core-apps-code/
+
 Deploy an ASP.NET container to a remote Docker host
 https://azure.microsoft.com/en-gb/documentation/articles/vs-azure-tools-docker-hosting-web-apps-in-docker/
 
