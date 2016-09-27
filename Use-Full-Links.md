@@ -1,3 +1,6 @@
+angular 2 start tutorial - tour of heroes
+https://angular.io/docs/ts/latest/tutorial/
+
 How To Specify Framework When Running ASPNET Core Apps
 http://ardalis.com/how-to-specify-framework-when-running-aspnet-core-apps
 
