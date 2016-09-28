@@ -1,3 +1,6 @@
+Sample docker in aspnet core
+https://wannabeegeek.com/2016/09/26/running-your-first-dotnet-core-app-in-a-docker-container/
+
 LOcalization in core
 http://andrewlock.net/localising-the-displayattribute-and-avoiding-magic-strings-in-asp-net-core/?utm_content=bufferdb67d&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
