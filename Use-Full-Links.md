@@ -1,3 +1,6 @@
+LOcalization in core
+http://andrewlock.net/localising-the-displayattribute-and-avoiding-magic-strings-in-asp-net-core/?utm_content=bufferdb67d&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 Adding caching to webapi
 https://github.com/filipw/Strathweb.CacheOutput?utm_content=buffer59f0f&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer
 
