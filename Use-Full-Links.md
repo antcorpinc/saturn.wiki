@@ -1,3 +1,6 @@
+Adding caching to webapi
+https://github.com/filipw/Strathweb.CacheOutput?utm_content=buffer59f0f&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer
+
 angular 2 start tutorial - tour of heroes
 https://angular.io/docs/ts/latest/tutorial/
 
