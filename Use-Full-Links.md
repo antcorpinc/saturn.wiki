@@ -1,3 +1,5 @@
+this week 
+https://blogs.msdn.microsoft.com/dotnet/2016/09/27/the-week-in-net-on-net-on-orchard-2-mocking-on-core-storyteller-armello/
 Sample docker in aspnet core
 https://wannabeegeek.com/2016/09/26/running-your-first-dotnet-core-app-in-a-docker-container/
 
