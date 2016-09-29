@@ -1,3 +1,5 @@
+aspnet core + angular 2 template
+https://visualstudiogallery.msdn.microsoft.com/31a3eab5-e62b-4030-9226-b5e4c9e1ffb5
 John Papa - Angular 2 sample app
 https://github.com/johnpapa/event-view
 
