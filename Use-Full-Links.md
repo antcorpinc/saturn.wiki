@@ -1,5 +1,9 @@
 aspnet core + angular 2 template
 https://visualstudiogallery.msdn.microsoft.com/31a3eab5-e62b-4030-9226-b5e4c9e1ffb5
+
+setting anglar 2 in asp.net core
+http://www.chanderdhall.com/posts/setup-angular2-0-with-typescript-in-aspnet-core1-0-using-visual-studio-code
+
 John Papa - Angular 2 sample app
 https://github.com/johnpapa/event-view
 
