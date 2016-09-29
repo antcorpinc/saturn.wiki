@@ -1,3 +1,6 @@
+angular 2 material - Kara
+https://www.youtube.com/watch?v=0q9FOeEELPY
+
 this week 
 https://blogs.msdn.microsoft.com/dotnet/2016/09/27/the-week-in-net-on-net-on-orchard-2-mocking-on-core-storyteller-armello/
 Sample docker in aspnet core
