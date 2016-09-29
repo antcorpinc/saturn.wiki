@@ -1,3 +1,6 @@
+John Papa - Angular 2 sample app
+https://github.com/johnpapa/event-view
+
 identity server 4
 https://www.scottbrady91.com/Identity-Server/Getting-Started-with-IdentityServer-4
 
