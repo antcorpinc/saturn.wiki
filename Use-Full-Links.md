@@ -1,3 +1,5 @@
+Javascript services
+http://blog.nbellocam.me/2016/08/24/javascriptservices-asp-net-core/?utm_source=twitterfeed&utm_medium=facebook
 aspnet core + angular 2 template
 https://visualstudiogallery.msdn.microsoft.com/31a3eab5-e62b-4030-9226-b5e4c9e1ffb5
 
