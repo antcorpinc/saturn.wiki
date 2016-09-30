@@ -1,3 +1,7 @@
+Rick Starul ng2 and aspnet core
+https://weblog.west-wind.com/posts/2016/Sep/28/External-Network-Access-to-Kestrel-and-IIS-Express-in-ASPNET-Core
+https://github.com/RickStrahl/AlbumViewerVNext
+
 Javascript services
 http://blog.nbellocam.me/2016/08/24/javascriptservices-asp-net-core/?utm_source=twitterfeed&utm_medium=facebook
 aspnet core + angular 2 template
