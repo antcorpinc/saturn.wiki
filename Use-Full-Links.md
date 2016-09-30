@@ -1,3 +1,6 @@
+angular 2 and aspnet core
+https://devblog.dymel.pl/2016/09/08/aspnet-core-with-angular2-tutorial/
+
 Debugging azure apps
 https://t.co/jkakJ0h9El
 
