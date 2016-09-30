@@ -1,3 +1,6 @@
+Debugging azure apps
+https://t.co/jkakJ0h9El
+
 Rick Starul ng2 and aspnet core
 https://weblog.west-wind.com/posts/2016/Sep/28/External-Network-Access-to-Kestrel-and-IIS-Express-in-ASPNET-Core
 https://github.com/RickStrahl/AlbumViewerVNext
