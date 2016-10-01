@@ -1,3 +1,8 @@
+Docker for windows https://blogs.msdn.microsoft.com/monub/2016/09/20/145/ Welcome to the saturn wiki!
+
+angular 2 linting
+https://github.com/mgechev/codelyzer
+
 angular 2 and aspnet core
 https://devblog.dymel.pl/2016/09/08/aspnet-core-with-angular2-tutorial/
 
