@@ -1,3 +1,6 @@
+identity server and aspnet core
+https://damienbod.com/2016/10/01/identityserver4-webapi-and-angular2-in-a-single-asp-net-core-project/
+
 Docker for windows https://blogs.msdn.microsoft.com/monub/2016/09/20/145/ Welcome to the saturn wiki!
 
 angular 2 linting
