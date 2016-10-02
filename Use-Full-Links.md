@@ -1,3 +1,6 @@
+angular router and lazy loading
+https://www.youtube.com/watch?v=QLns6s02O48
+
 identity server and aspnet core
 https://damienbod.com/2016/10/01/identityserver4-webapi-and-angular2-in-a-single-asp-net-core-project/
 
