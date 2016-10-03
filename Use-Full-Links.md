@@ -1,3 +1,5 @@
+building docker for aspnet core
+https://blogs.msdn.microsoft.com/stevelasker/2016/09/29/building-optimized-docker-images-with-asp-net-core/
 angular router and lazy loading
 https://www.youtube.com/watch?v=QLns6s02O48
 
