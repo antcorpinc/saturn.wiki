@@ -1,3 +1,5 @@
+Sharing authorization asnet and asnet core
+https://t.co/2Fuvv85Xbn
 ms ignite
 https://www.youtube.com/channel/UCrhJmfAGQ5K81XQ8_od1iTg
 
