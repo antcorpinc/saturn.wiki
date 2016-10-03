@@ -1,3 +1,6 @@
+ms ignite
+https://www.youtube.com/channel/UCrhJmfAGQ5K81XQ8_od1iTg
+
 refactoring aspnet core
 http://ardalis.com/refactoring-static-config-access
 
