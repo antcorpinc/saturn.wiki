@@ -1,3 +1,6 @@
+refactoring aspnet core
+http://ardalis.com/refactoring-static-config-access
+
 building docker for aspnet core
 https://blogs.msdn.microsoft.com/stevelasker/2016/09/29/building-optimized-docker-images-with-asp-net-core/
 angular router and lazy loading
