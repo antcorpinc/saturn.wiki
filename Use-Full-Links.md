@@ -1,3 +1,7 @@
+angular 2 links
+http://blog.thoughtram.io/angular/2016/09/15/angular-2-final-is-out.html
+
+
 Sharing authorization asnet and asnet core
 https://t.co/2Fuvv85Xbn
 ms ignite
