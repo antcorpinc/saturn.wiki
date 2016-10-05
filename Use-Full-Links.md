@@ -1,3 +1,5 @@
+angular 2 and asp.net core - SPA
+http://blog.stevensanderson.com/2016/10/04/angular2-template-for-visual-studio/
 authorization in asp.net core
 http://andrewlock.net/introduction-to-authorisation-in-asp-net-core/
 
