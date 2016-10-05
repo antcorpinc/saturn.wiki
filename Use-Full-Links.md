@@ -1,3 +1,7 @@
+DTO's
+http://us13.campaign-archive1.com/?u=ddf5f72371bc4c837a6667f27&id=3d17adc309 
+
+
 spa fallback route in asp.net core
 https://github.com/aspnet/JavaScriptServices/tree/dev/src/Microsoft.AspNetCore.SpaServices#routing-helper-mapspafallbackroute
 
