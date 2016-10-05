@@ -1,3 +1,7 @@
+spa fallback route in asp.net core
+https://github.com/aspnet/JavaScriptServices/tree/dev/src/Microsoft.AspNetCore.SpaServices#routing-helper-mapspafallbackroute
+
+
 angular 2 and asp.net core - SPA
 http://blog.stevensanderson.com/2016/10/04/angular2-template-for-visual-studio/
 authorization in asp.net core
