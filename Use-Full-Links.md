@@ -1,3 +1,6 @@
+some hints on changes from ng1->2 and how to approach it
+https://angular.io/docs/ts/latest/guide/upgrade.html#!#bootstrapping-a-hybrid-1-2-phonecat
+
 DTO's
 http://us13.campaign-archive1.com/?u=ddf5f72371bc4c837a6667f27&id=3d17adc309 
 
