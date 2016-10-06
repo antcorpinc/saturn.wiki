@@ -1,3 +1,6 @@
+Setup Angular2 & TypeScript in a ASP.​NET Core project using Visual Studio
+http://asp.net-hacker.rocks/2016/08/08/setup-angular2-typescript-aspnetcore-in-visualstudio.html
+
 some hints on changes from ng1->2 and how to approach it
 https://angular.io/docs/ts/latest/guide/upgrade.html#!#bootstrapping-a-hybrid-1-2-phonecat
 
