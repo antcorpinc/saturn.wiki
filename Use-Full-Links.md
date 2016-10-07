@@ -1,3 +1,5 @@
+asp.net core and ng2 
+https://github.com/FabianGosebrink/ASPNET-Core-Angular2-Webpack-StarterTemplate
 UPdated DAL - Miguel Castro
 https://github.com/miguelcastro67/DAL
 
