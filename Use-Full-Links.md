@@ -1,3 +1,6 @@
+How to Experiment With Core Debugging in VS Code
+https://revdebug.com/how-to-experiment-with-code-debugging-in-vs-code.html?utm_content=bufferdef97&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 https://channel9.msdn.com/Blogs/Seth-Juarez/What-is-NET-Standard
 
 Setup Angular2 & TypeScript in a ASP.​NET Core project using Visual Studio
