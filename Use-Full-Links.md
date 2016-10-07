@@ -1,3 +1,5 @@
+https://channel9.msdn.com/Blogs/Seth-Juarez/What-is-NET-Standard
+
 Setup Angular2 & TypeScript in a ASP.​NET Core project using Visual Studio
 http://asp.net-hacker.rocks/2016/08/08/setup-angular2-typescript-aspnetcore-in-visualstudio.html
 
