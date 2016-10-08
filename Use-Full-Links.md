@@ -1,3 +1,5 @@
+centralised logging in .net
+http://blog.getseq.net/centralized-asp-net-core-logging-in-one-line-of-code/
 open Id
 http://andrewlock.net/an-introduction-to-openid-connect-in-asp-net-core/?utm_source=twitterfeed&utm_medium=facebook
 View Component
