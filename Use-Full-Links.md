@@ -1,3 +1,5 @@
+open Id
+http://andrewlock.net/an-introduction-to-openid-connect-in-asp-net-core/?utm_source=twitterfeed&utm_medium=facebook
 View Component
 https://blogs.msdn.microsoft.com/laurieatkinson/2016/10/01/build-a-reusable-view-component-in-asp-net-core/
 
