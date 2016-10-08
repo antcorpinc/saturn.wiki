@@ -1,3 +1,5 @@
+this week in ,net
+https://blogs.msdn.microsoft.com/dotnet/2016/10/04/the-week-in-net-on-net-on-cecil-naudio-speechcentral-hand-of-fate/
 centralised logging in .net
 http://blog.getseq.net/centralized-asp-net-core-logging-in-one-line-of-code/
 open Id
