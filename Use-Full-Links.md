@@ -1,3 +1,6 @@
+View Component
+https://blogs.msdn.microsoft.com/laurieatkinson/2016/10/01/build-a-reusable-view-component-in-asp-net-core/
+
 asp.net core and ng2 
 https://github.com/FabianGosebrink/ASPNET-Core-Angular2-Webpack-StarterTemplate
 UPdated DAL - Miguel Castro
