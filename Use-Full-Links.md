@@ -1,3 +1,6 @@
+popular dev sites 
+http://www.lyalin.com/2016/10/10/top-ten-most-popular-developer-links-for-the-week-of-10316/
+
 INternet Speed Test
 https://fast.com/
 http://www.speedtest.net/?a=1
