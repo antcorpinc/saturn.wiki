@@ -1,3 +1,6 @@
+Using GIT repositories
+https://www.visualstudio.com/en-us/articles/news/2016/sep-21-team-services#import-repository
+
 this week in ,net
 https://blogs.msdn.microsoft.com/dotnet/2016/10/04/the-week-in-net-on-net-on-cecil-naudio-speechcentral-hand-of-fate/
 centralised logging in .net
