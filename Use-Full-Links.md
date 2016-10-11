@@ -1,3 +1,6 @@
+asp.net core in enterprise
+http://odetocode.com/blogs/scott/archive/2016/10/11/asp-net-core-and-the-enterprise-part-1ndashframeworks.aspx
+
 popular dev sites 
 http://www.lyalin.com/2016/10/10/top-ten-most-popular-developer-links-for-the-week-of-10316/
 
