@@ -1,3 +1,5 @@
+INternet Speed Test
+https://fast.com/
 Software craftmanship with Steve Smith
 https://soundcloud.com/esc-podcast/talking-software-craftmanship-with-steve-smith
 angular 2 material
