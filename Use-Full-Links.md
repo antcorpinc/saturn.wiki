@@ -1,3 +1,5 @@
+Software craftmanship with Steve Smith
+https://soundcloud.com/esc-podcast/talking-software-craftmanship-with-steve-smith
 angular 2 material
 https://www.youtube.com/watch?v=E4g1hdk9oW0
 POST-REDIRECT-GET using TempData in ASP.NET Core
