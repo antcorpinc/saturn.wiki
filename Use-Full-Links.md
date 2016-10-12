@@ -1,3 +1,6 @@
+angulat cli- generate componenets
+https://egghead.io/lessons/angular-2-how-do-i-generate-components-with-the-angular-cli?utm_content=buffer79293&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 asp.net core in enterprise
 http://odetocode.com/blogs/scott/archive/2016/10/11/asp-net-core-and-the-enterprise-part-1ndashframeworks.aspx
 
