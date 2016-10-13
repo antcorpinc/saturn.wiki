@@ -1,3 +1,6 @@
+AntiForgery 
+https://github.com/aspnet/Antiforgery/blob/dev/samples/AntiforgerySample/Startup.cs
+
 angulat cli- generate componenets
 https://egghead.io/lessons/angular-2-how-do-i-generate-components-with-the-angular-cli?utm_content=buffer79293&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
