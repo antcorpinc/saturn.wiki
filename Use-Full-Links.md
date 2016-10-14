@@ -1,3 +1,6 @@
+Material Icons
+https://design.google.com/icons/
+
 Custom Authorization
 http://andrewlock.net/custom-authorisation-policies-and-requirements-in-asp-net-core/?utm_content=buffer14b0c&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
