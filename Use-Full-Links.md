@@ -1,3 +1,6 @@
+asp.net core and docker
+http://www.hanselman.com/blog/ExploringASPNETCoreWithDockerInBothLinuxAndWindowsContainers.aspx?utm_content=buffer084d2&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 html css plugin for Code
 This may be my favorite plugin for @code. It's called HTML CSS Support, & autofills available classes based on linked CSS. 
 
