@@ -1,3 +1,6 @@
+How to reference an existing .NET Framework Project in an ASP.NET Core 1.0 Web App
+http://www.hanselman.com/blog/HowToReferenceAnExistingNETFrameworkProjectInAnASPNETCore10WebApp.aspx
+
 building intelligence using data in core
 http://www.hanselman.com/blog/ExploringASPNETCoreWithDockerInBothLinuxAndWindowsContainers.aspx?utm_content=buffer084d2&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
