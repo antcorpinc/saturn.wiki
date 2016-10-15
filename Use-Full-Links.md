@@ -1,3 +1,6 @@
+html css plugin for Code
+This may be my favorite plugin for @code. It's called HTML CSS Support, & autofills available classes based on linked CSS. 
+
 Material Icons
 https://design.google.com/icons/
 
