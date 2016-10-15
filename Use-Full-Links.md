@@ -1,3 +1,6 @@
+windows service from .net core
+https://github.com/dasMulli/dotnet-win32-service
+
 How to reference an existing .NET Framework Project in an ASP.NET Core 1.0 Web App
 http://www.hanselman.com/blog/HowToReferenceAnExistingNETFrameworkProjectInAnASPNETCore10WebApp.aspx
 
