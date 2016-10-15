@@ -1,3 +1,6 @@
+building intelligence using data in core
+http://www.hanselman.com/blog/ExploringASPNETCoreWithDockerInBothLinuxAndWindowsContainers.aspx?utm_content=buffer084d2&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 asp.net core and docker
 http://www.hanselman.com/blog/ExploringASPNETCoreWithDockerInBothLinuxAndWindowsContainers.aspx?utm_content=buffer084d2&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
