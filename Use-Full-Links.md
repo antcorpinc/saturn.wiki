@@ -1,3 +1,7 @@
+Angular 2 autocomplete with aspnet core
+https://github.com/damienbod/Angular2AutoCompleteAspNetCoreElasticsearch
+
+
 Exception hnadling in Core
 https://weblog.west-wind.com/posts/2016/Oct/16/Error-Handling-and-ExceptionFilter-Dependency-Injection-for-ASPNET-Core-APIs
 
