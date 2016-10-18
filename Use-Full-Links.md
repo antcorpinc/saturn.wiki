@@ -1,3 +1,6 @@
+Exception hnadling in Core
+https://weblog.west-wind.com/posts/2016/Oct/16/Error-Handling-and-ExceptionFilter-Dependency-Injection-for-ASPNET-Core-APIs
+
 angular material 2
 https://www.youtube.com/watch?list=PLqpqdyTTQTuGjMe156rBiu_I3HDR4K_BP&v=_ThyihCWWmU
 
