@@ -1,3 +1,9 @@
+useful .net links
+https://github.com/quozd/awesome-dotnet
+
+ui based authorization in core
+http://andrewlock.net/modifying-the-ui-based-on-user-authorisation-in-asp-net-core/?utm_content=buffer1044a&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 Angular 2 autocomplete with aspnet core
 https://github.com/damienbod/Angular2AutoCompleteAspNetCoreElasticsearch
 
