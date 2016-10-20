@@ -1,3 +1,5 @@
+hot module in angular 2
+https://teropa.info/blog/2016/08/08/angular-2-hot-loading-with-ngrx-store-and-webpack.html
 aspnet core in apache and nginx
 http://tattoocoder.com/using-apache-web-server-as-reverse-proxy-for-aspnetcore/?utm_content=buffer74c4b&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
