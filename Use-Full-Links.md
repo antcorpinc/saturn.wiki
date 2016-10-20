@@ -1,3 +1,6 @@
+Complete list of DOm events
+https://developer.mozilla.org/en-US/docs/web/events
+
 hot module in angular 2
 https://teropa.info/blog/2016/08/08/angular-2-hot-loading-with-ngrx-store-and-webpack.html
 aspnet core in apache and nginx
