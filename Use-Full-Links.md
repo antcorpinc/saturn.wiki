@@ -1,3 +1,6 @@
+aspnet core in apache and nginx
+http://tattoocoder.com/using-apache-web-server-as-reverse-proxy-for-aspnetcore/?utm_content=buffer74c4b&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 useful .net links
 https://github.com/quozd/awesome-dotnet
 
