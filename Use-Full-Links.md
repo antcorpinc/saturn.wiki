@@ -1,3 +1,6 @@
+Shane Boyer - Service Stack
+http://docs.servicestack.net/releases/v4.5.2.html
+
 BuiltWith Web Analytics
 http://ardalis.com/builtwith-web-analytics
 Complete list of DOm events
