@@ -1,3 +1,5 @@
+angular 2 - getting started  - Deborah kurata - SLide 75 for ng guard and how to handle long running async operations
+
 Shane Boyer - Service Stack
 http://docs.servicestack.net/releases/v4.5.2.html
 
