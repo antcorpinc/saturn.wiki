@@ -21,3 +21,13 @@ Add  MVC middleware
 
 Add the controllers and Views Home  & shared (Layout/Imports & Start)
 Get the initial home page working
+
+## Client Side Config Files ##
+Add the following files in order
+typings.json (root)
+package.json(root)
+tsconfig.json(ClientApp)
+
+The initial content for the above files can be got from Steve Sanderson's default app
+
+Run npm install to install the libraries mentioned in the package.json
