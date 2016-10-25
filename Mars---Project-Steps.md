@@ -39,3 +39,9 @@ webpack.config.js
 webpack.config.vendor.js
 The contents of the above files can be got from Steve Sanderson's default spa app
 Update the project.json for the webpack details including the 'scripts' section
+
+## Initial Angular App and use that directive in cshtml ##
+Add the initial angular app and components
+Generate the vendor files in the dist folders using the webpack  --config webpack.config.vendor.js
+Generate the app files using webpack
+Add the file references in index.html
