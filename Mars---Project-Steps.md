@@ -28,6 +28,13 @@ typings.json (root)
 package.json(root)
 tsconfig.json(ClientApp)
 
-The initial content for the above files can be got from Steve Sanderson's default app
+The initial content for the above files can be got from Steve Sanderson's default spa app
 
 Run npm install to install the libraries mentioned in the package.json
+
+## Client Side Webpack Build Config Files ##
+
+Add the 
+webpack.config.js
+webpack.config.vendor.js
+The contents of the above files can be got from Steve Sanderson's default spa app
