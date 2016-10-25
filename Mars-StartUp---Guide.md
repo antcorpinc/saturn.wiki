@@ -5,6 +5,10 @@ Restore packages
 Refer Steve Ardalis link
 asp.net core and organizing folders in features https://msdn.microsoft.com/magazine/mt763233
 
+May be there is no need for feature based application and the empty template can be created using Yeoman template as well
+-refer https://docs.asp.net/en/latest/client-side/yeoman.html
+
+
 Configure Services
 Configure the middleware pipeline
 
