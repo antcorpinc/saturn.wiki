@@ -19,4 +19,5 @@ Add the packages & dotnet restore
 
 Add  MVC middleware 
 
+Add the controllers and Views Home  & shared (Layout/Imports & Start)
 Get the initial home page working
