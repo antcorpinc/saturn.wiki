@@ -1,1 +1,2 @@
-1. Whenever you add  any packages in the project.json , make sure to add dotnet restore before running dotnet run
+1. Whenever you add  any packages in the project.json , make sure to run dotnet restore before running dotnet run
+2. Whenever you add  any packages in the package.json , make sure to run npm install before running the application.
