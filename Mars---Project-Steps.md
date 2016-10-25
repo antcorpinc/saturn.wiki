@@ -15,4 +15,6 @@ Run the application to see whether the initial application works
 
 ##Add MVC to the application##
 
- Add the packages &  MVC middleware and the initial home page working
+ Add the packages & dotnet restore
+Add  MVC middleware 
+Get the initial home page working
