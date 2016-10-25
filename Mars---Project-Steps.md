@@ -1,8 +1,10 @@
 This document lists the step by step guide for the Mars Setup Guide
 
 **Initial Project Setup**
+
 1. Create an empty aspnet core project using the Yeoman generator
 Details in the link https://docs.asp.net/en/latest/client-side/yeoman.html
 Restore and Run the Application using the below commands
+
 **dotnet restore** 
 **dotnet watch run**
