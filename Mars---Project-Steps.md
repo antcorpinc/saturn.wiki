@@ -9,3 +9,5 @@ Restore and Run the Application using the below commands
 **dotnet restore** 
 
 **dotnet watch run**
+
+Run the application to see whether the initial application works
