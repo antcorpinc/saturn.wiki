@@ -13,5 +13,6 @@ Restore and Run the Application using the below commands
 
 Run the application to see whether the initial application works
 
-2. Add MVC to the application
+2.** Add MVC to the application**
+
  Add the MVC middleware and the initial home page working
