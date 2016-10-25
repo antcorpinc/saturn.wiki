@@ -1,3 +1,5 @@
+debugging .net core
+https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger.md
 angular 2 cli
 https://t.co/BpGnng4HM0
 
