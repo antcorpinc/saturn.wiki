@@ -1,3 +1,6 @@
+angular 2 cli
+https://t.co/BpGnng4HM0
+
 angular 2 - getting started  - Deborah kurata - SLide 75 for ng guard and how to handle long running async operations
 
 Shane Boyer - Service Stack
