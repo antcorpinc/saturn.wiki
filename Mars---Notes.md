@@ -1,0 +1,1 @@
+1. Whenever you add  any packages in the project.json , make sure to add dotnet restore before running dotnet run
