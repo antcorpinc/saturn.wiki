@@ -38,3 +38,4 @@ Add the
 webpack.config.js
 webpack.config.vendor.js
 The contents of the above files can be got from Steve Sanderson's default spa app
+Update the project.json for the webpack details including the 'scripts' section
