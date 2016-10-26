@@ -24,7 +24,7 @@ Get the initial home page working
 
 ## Client Side Config Files ##
 Add the following files in order
-typings.json (root)
+typings.json (root) -- This is no longer needed
 package.json(root)
 tsconfig.json(ClientApp)
 
@@ -45,3 +45,26 @@ Add the initial angular app and components
 Generate the vendor files in the dist folders using the webpack  --config webpack.config.vendor.js
 Generate the app files using webpack
 Add the file references in index.html
+
+NOte: The webpack.config is having issues with creating the styles.css file -- Which needs to be looked into
+
+## Add Angular Material and associated HammerJs files
+
+Add reference in package.json
+ "@angular/material": "^2.0.0-alpha.9-3",
+    "hammerjs": "^2.0.8"
+
+and in the webpack.config.vendor.js in the entry section
+'@angular/material',
+            'hammerjs/hammer.min.js'
+
+Regenerate the webpack --config webpack.config.vendor.js and
+webpack
+Add reference in the styles.css
+@import '~https://fonts.googleapis.com/icon?family=Material+Icons';
+@import '~@angular/material/core/theming/prebuilt/deeppurple-amber.css';
+
+include in the app.module
+ MaterialModule.forRoot() in the imports and import the same
+In the _Layout make sure to add <link rel="stylesheet" href="~/dist/styles.css" />
+Reference Mars6
