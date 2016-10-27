@@ -35,10 +35,21 @@ In the app.component.html -- add a sample tag for angular materail
         </span>
     </md-toolbar>
 
-In the styles.css add following imports
+In the site.css add following imports
 @import '~https://fonts.googleapis.com/icon?family=Material+Icons';
 @import '~@angular/material/core/theming/prebuilt/deeppurple-amber.css';
 
 ##Webpack changes for css ##
+In the webpack.config - had to make the following changes to generate the styles.css
+var ExtractTextPlugin = require('extract-text-webpack-plugin');
+var extractCSS = new ExtractTextPlugin('styles.css');
+Commented out the existing loader and used the new one
+// { test: /\.css$/, loader: 'to-string!css' },
+  { test: /\.css/, loader: extractCSS.extract(['css']) },
 
+Added the extractCSS to the plugins array
+
+In the bootclient.ts added the following import for the css 
+import'./styles/site.css';
+The above was added since the main entry point for webpack in bootclient and there are no other entry points so...
 ## Updates in views for to  reference the generated Webpack files ##
