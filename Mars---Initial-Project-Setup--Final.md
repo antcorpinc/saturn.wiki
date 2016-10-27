@@ -52,4 +52,11 @@ Added the extractCSS to the plugins array
 In the bootclient.ts added the following import for the css 
 import'./styles/site.css';
 The above was added since the main entry point for webpack in bootclient and there are no other entry points so...
-## Updates in views for to  reference the generated Webpack files ##
+Regenerate the webpack.config.vendor and webpack -- Make sure the following files are created under wwwroot/dist
+main-client.js
+styles.css
+vendor.css
+vendor.js
+vendor-manifest.json
+
+## Updates in views for to  reference the generated files from Webpack  ##
