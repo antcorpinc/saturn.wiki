@@ -68,3 +68,7 @@ In the index.cshtml add the following references
 "~/dist/vendor.js"
 "~/dist/main-client.js"
 
+##Enabling Debug in VS Code##
+Add the following option in project.json to enable debug 
+
+"debugType": "portable" in the buildOptions
