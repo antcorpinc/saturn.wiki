@@ -18,5 +18,27 @@ Update the app.component and app.module accordingly
 Run the webpack and test the application if OK
 
 ##Angular Material Changes##
+Add in package.json
+@angular/material and hammerjs
+Add in webpack.config.vendor 
+'@angular/material',
+'hammerjs/hammer.min.js'
+Regenerate the webpack --config webpack.config.vendor.js .. Note this command is project.json file
+Add in the reference for angular material in the app.module
+import { MaterialModule } from '@angular/material';
+MaterialModule.forRoot()
+In the app.component.html -- add a sample tag for angular materail
+<md-toolbar color="primary">
+        <span>
+            <md-icon class="icon-20">pets</md-icon>
+            LeashedIn
+        </span>
+    </md-toolbar>
 
-##Webpack changes ##
+In the styles.css add following imports
+@import '~https://fonts.googleapis.com/icon?family=Material+Icons';
+@import '~@angular/material/core/theming/prebuilt/deeppurple-amber.css';
+
+##Webpack changes for css ##
+
+## Updates in views for to  reference the generated Webpack files ##
