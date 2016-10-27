@@ -1,3 +1,6 @@
+NET Core – Getting started with GIT and VSCode via Visual Studio Team Services
+https://blogs.msdn.microsoft.com/luisdem/2016/10/18/net-core-git-vsts-vscode/
+
 Docker for windows
 https://blogs.msdn.microsoft.com/monub/2016/09/20/145/
 Welcome to the saturn wiki!
