@@ -1,0 +1,1 @@
+#Below list the set of steps to get the initial Setup for the MARS project#
