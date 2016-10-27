@@ -61,13 +61,10 @@ vendor-manifest.json
 
 ## Updates in views for to  reference the generated files from Webpack  ##
 In the _layout.cshtml add the following references
- to "~/dist/vendor.css" />
- and "~/dist/styles.css" />
+ to "~/dist/vendor.css"
+ and "~/dist/styles.css"
 
-In the index.cshtml add the following to bootstrap angular and references
-<app >Loading...</app>
+In the index.cshtml add the following references
+"~/dist/vendor.js"
+"~/dist/main-client.js"
 
-<script src="~/dist/vendor.js" ></script>
-@section scripts {
-    <script src="~/dist/main-client.js" ></script>
-}
