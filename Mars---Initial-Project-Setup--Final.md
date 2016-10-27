@@ -8,5 +8,10 @@ Run the application to make sure it works
 ## Remove unwanted parts of the generated application ##
 Remove BootServer file.
 Remove the corresponding serverBundleConfig from the webpack.config
-Remove asp-prerender-module and asp-append-version attributes from the index.cshtml and _layout.cshtml
+Remove the main-server.js file from the dist folder of the Client App folder.
+Remove asp-prerender-module and asp-append-version attributes from the index.cshtml and _layout.cshtml.
+Run the webpack.config and test the application if OK
+
+##Remove the parts of the  generated angular 2 application##
+
 
