@@ -1,3 +1,5 @@
+angular 2 in 60 moins- dan wahlin
+https://docs.google.com/presentation/d/1GRvZUVk9p5N9QCBUJxUpka9yGqNh6S7C7C3gWsYA_4w/edit#slide=id.g1827794c4a_0_25
 debugging .net core
 https://github.com/OmniSharp/omnisharp-vscode/blob/master/debugger.md
 angular 2 cli
