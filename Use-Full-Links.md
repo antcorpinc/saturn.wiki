@@ -1,3 +1,6 @@
+EF Core tips - julie lerman
+http://thedatafarm.com/data-access/ef-core-lets-us-finally-define-notracking-dbcontexts/
+
 Changing sclaes in visio
 http://ardalis.com/how-to-change-drawing-scale-in-visio-professional
 angular 2 in 60 moins- dan wahlin
