@@ -1,3 +1,6 @@
+Helpful Visual Studio Code Extensions
+http://code.visualstudio.com/blogs
+
 EF Core tips - julie lerman
 http://thedatafarm.com/data-access/ef-core-lets-us-finally-define-notracking-dbcontexts/
 
