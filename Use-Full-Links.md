@@ -1,3 +1,7 @@
+Angular 2 with CLI video http://juristr.com/blog/2016/10/lets-create-ur-first-ng2-app/
+
+*Auto Import * extension for Visual Studio code for angular 2 intellisense
+
 Helpful Visual Studio Code Extensions
 http://code.visualstudio.com/blogs
 
@@ -7,7 +11,6 @@ http://thedatafarm.com/data-access/ef-core-lets-us-finally-define-notracking-dbc
 Changing sclaes in visio
 http://ardalis.com/how-to-change-drawing-scale-in-visio-professional
 angular 2 in 60 moins- dan wahlin
-
 
 https://docs.google.com/presentation/d/1GRvZUVk9p5N9QCBUJxUpka9yGqNh6S7C7C3gWsYA_4w/edit#slide=id.g1827794c4a_0_25
 debugging .net core
