@@ -1,3 +1,5 @@
+**Auto Import ** extension for Visual Studio code for angular 2 intellisense
+
 NET Core – Getting started with GIT and VSCode via Visual Studio Team Services
 https://blogs.msdn.microsoft.com/luisdem/2016/10/18/net-core-git-vsts-vscode/
 
