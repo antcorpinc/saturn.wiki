@@ -1,3 +1,7 @@
+Angular 2 with CLI video
+http://juristr.com/blog/2016/10/lets-create-ur-first-ng2-app/
+
+
 **Auto Import ** extension for Visual Studio code for angular 2 intellisense
 
 NET Core – Getting started with GIT and VSCode via Visual Studio Team Services
