@@ -1,3 +1,6 @@
+Running Unit Tests for your .NET Core projects in Visual Studio Team Services (VSTS)
+https://zimmergren.net/running-unit-tests-for-your-net-core-projects-in-visual-studio-team-services-vsts/
+
 Angular 2 with CLI video http://juristr.com/blog/2016/10/lets-create-ur-first-ng2-app/
 
 *Auto Import * extension for Visual Studio code for angular 2 intellisense
