@@ -1,3 +1,7 @@
+Education.com
+Uid - mickelled@cybage.com
+Pwd - cybage@123
+
 Angular authentication with JSon Web Tokens
 http://angularjs.blogspot.in/2016/11/easy-angular-authentication-with-json.html
 
