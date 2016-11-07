@@ -1,3 +1,6 @@
+Angular authentication with JSon Web Tokens
+http://angularjs.blogspot.in/2016/11/easy-angular-authentication-with-json.html
+
 Angular 2 testing guide 
 https://angular.io/docs/ts/latest/guide/testing.html
 
