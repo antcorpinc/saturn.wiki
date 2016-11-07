@@ -1,3 +1,6 @@
+Angular 2 testing guide 
+https://angular.io/docs/ts/latest/guide/testing.html
+
 Sample Demos using angular material 2 components
 https://github.com/angular/material2/tree/master/src/demo-app
 
