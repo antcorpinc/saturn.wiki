@@ -2,7 +2,7 @@ Configure a proxy for your API calls with Angular CLI
 http://juristr.com/blog/2016/11/configure-proxy-api-angular-cli/
 Education.com
  - mickelled@cybage.com
- - cybage@123
+ - Cybage@123
 
 Angular authentication with JSon Web Tokens
 http://angularjs.blogspot.in/2016/11/easy-angular-authentication-with-json.html
