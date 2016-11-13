@@ -1,3 +1,5 @@
+DEV intesection 2016 - Las vegas Videos
+https://channel9.msdn.com/Events/DEVintersection/DEVintersection-Las-Vegas-2016?sort=status&direction=desc
 Configure a proxy for your API calls with Angular CLI
 http://juristr.com/blog/2016/11/configure-proxy-api-angular-cli/
 Education.com
