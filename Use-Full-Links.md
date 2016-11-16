@@ -1,3 +1,5 @@
+asp.net angular 2 - Steve SAnderson
+http://dotnetrocks.com/?show=1374
 DEV intesection 2016 - Las vegas Videos
 https://channel9.msdn.com/Events/DEVintersection/DEVintersection-Las-Vegas-2016?sort=status&direction=desc
 Configure a proxy for your API calls with Angular CLI
