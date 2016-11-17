@@ -1,3 +1,5 @@
+Samples of asp.net core
+https://channel9.msdn.com/coding4fun/blog/45-and-counting-ASPNET-Core-Samples?WT.mc_id=dlvr_twitter_ch9
 localization in angular 2
 https://github.com/ocombe/ng2-translate
 
