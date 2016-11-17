@@ -1,3 +1,6 @@
+localization in angular 2
+https://github.com/ocombe/ng2-translate
+
 angular 2 snippets in visual studio
 https://marketplace.visualstudio.com/items?itemName=MadsKristensen.Angular2SnippetPack
 angular 2 with asp.net core = deborah
