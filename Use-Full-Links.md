@@ -1,3 +1,5 @@
+Avoiding dependencies in c# - steve smith
+http://ardalis.com/avoiding-dependencies
 Choosong between .net core and .net framework
 https://docs.microsoft.com/en-us/dotnet/articles/standard/choosing-core-framework-server
 
