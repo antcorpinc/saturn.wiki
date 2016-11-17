@@ -1,3 +1,8 @@
+angular 2 snippets in visual studio
+https://marketplace.visualstudio.com/items?itemName=MadsKristensen.Angular2SnippetPack
+angular 2 with asp.net core = deborah
+https://github.com/DeborahK/angular2-aspnetcore
+
 asp.net angular 2 - Steve SAnderson
 http://dotnetrocks.com/?show=1374
 DEV intesection 2016 - Las vegas Videos
