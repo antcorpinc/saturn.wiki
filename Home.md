@@ -1,3 +1,8 @@
+Inastall this for easy git management.Soecially useful when there are git issues from VSCode -- You just have to stage
+and then commit for below ..You can set the configure Git with uid/pwd from the settings->option and add the appropriate repository
+https://desktop.github.com/
+
+
 Angular 2 with CLI video
 http://juristr.com/blog/2016/10/lets-create-ur-first-ng2-app/
 
