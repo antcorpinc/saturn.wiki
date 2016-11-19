@@ -1,3 +1,5 @@
+angular 2 - jules kremer
+https://www.youtube.com/watch?v=VVnLYsKZseY
 angular 2 and asp.net core
 http://www.telerik.com/blogs/cooking-with-aspnet-core-and-angular-2
 https://www.youtube.com/watch?v=1Fe-L6pd3gw
