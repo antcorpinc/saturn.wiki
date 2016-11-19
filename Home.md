@@ -1,3 +1,6 @@
+angular 2 and asp.net core
+http://www.telerik.com/blogs/cooking-with-aspnet-core-and-angular-2
+https://www.youtube.com/watch?v=1Fe-L6pd3gw
 Inastall this for easy git management.Soecially useful when there are git issues from VSCode -- You just have to stage
 and then commit for below ..You can set the configure Git with uid/pwd from the settings->option and add the appropriate repository
 https://desktop.github.com/
