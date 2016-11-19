@@ -1,3 +1,5 @@
+angular 2 cli
+https://www.youtube.com/watch?v=uBRK6cTr4Vk
 Avoiding dependencies in c# - steve smith
 http://ardalis.com/avoiding-dependencies
 Choosong between .net core and .net framework
