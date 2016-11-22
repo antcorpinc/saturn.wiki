@@ -1,3 +1,6 @@
+CLIENT SIDE debugging in VS 2017
+https://blogs.msdn.microsoft.com/webdev/2016/11/21/client-side-debugging-of-asp-net-projects-in-google-chrome/
+
 angular 2 - jules kremer
 https://www.youtube.com/watch?v=VVnLYsKZseY
 angular 2 and asp.net core
