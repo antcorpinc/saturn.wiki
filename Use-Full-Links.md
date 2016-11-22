@@ -1,3 +1,5 @@
+useful visual studio code extensions
+http://www.hanselman.com/blog/VisualStudioCodeJustKeepsGettingBetterWithExtensions.aspx
 angular 2 cli
 https://www.youtube.com/watch?v=uBRK6cTr4Vk
 Avoiding dependencies in c# - steve smith
