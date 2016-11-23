@@ -1,3 +1,5 @@
+angular 2 and charts
+https://github.com/swimlane/ng2d3
 angular 2 air
 https://www.youtube.com/watch?v=cNre9NQ24y4
 MIcrosoft life cycle management
