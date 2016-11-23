@@ -1,3 +1,9 @@
+Entity Framework 1.1
+https://blogs.msdn.microsoft.com/mvpawardprogram/2016/11/22/entity-framework-core/
+
+ASpnet lozalization
+https://github.com/damienbod/AspNet5Localization
+
 useful visual studio code extensions
 http://www.hanselman.com/blog/VisualStudioCodeJustKeepsGettingBetterWithExtensions.aspx
 angular 2 cli
