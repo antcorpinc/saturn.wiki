@@ -1,3 +1,5 @@
+MIcrosoft life cycle management
+Microsoft Application Lifecycle Management
 Entity Framework 1.1
 https://blogs.msdn.microsoft.com/mvpawardprogram/2016/11/22/entity-framework-core/
 
