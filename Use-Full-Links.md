@@ -1,3 +1,5 @@
+angular 2 air
+https://www.youtube.com/watch?v=cNre9NQ24y4
 MIcrosoft life cycle management
 Microsoft Application Lifecycle Management
 Entity Framework 1.1
