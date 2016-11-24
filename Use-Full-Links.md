@@ -1,3 +1,8 @@
+.net standard
+https://weblog.west-wind.com/posts/2016/Nov/23/NET-Standard-20-Making-Sense-of-NET-Again
+Real World ASPNET Core MVC Filters - ardalis
+http://ardalis.com/real-world-aspnet-core-mvc-filters
+
 angular 2 and charts
 https://github.com/swimlane/ng2d3
 angular 2 air
@@ -6,6 +11,7 @@ MIcrosoft life cycle management
 Microsoft Application Lifecycle Management
 Entity Framework 1.1
 https://blogs.msdn.microsoft.com/mvpawardprogram/2016/11/22/entity-framework-core/
+
 
 ASpnet lozalization
 https://github.com/damienbod/AspNet5Localization
