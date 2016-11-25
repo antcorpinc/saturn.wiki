@@ -1,3 +1,5 @@
+angular 2 or react
+https://medium.com/@nmamikonyan/when-choose-react-or-angular-2-d4006cd6617c#.jn7tmaoxq
 .net standard
 https://weblog.west-wind.com/posts/2016/Nov/23/NET-Standard-20-Making-Sense-of-NET-Again
 Real World ASPNET Core MVC Filters - ardalis
