@@ -1,3 +1,5 @@
+.net tooling in visual studio 2017
+https://channel9.msdn.com/Events/Connect/2016/149
 angular 2 or react
 https://medium.com/@nmamikonyan/when-choose-react-or-angular-2-d4006cd6617c#.jn7tmaoxq
 .net standard
