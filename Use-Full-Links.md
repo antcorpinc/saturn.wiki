@@ -1,3 +1,5 @@
+Api routing in .net core - ardalis
+http://ardalis.com/specifying-api-routes-in-aspnet-core
 .net tooling in visual studio 2017
 https://channel9.msdn.com/Events/Connect/2016/149
 angular 2 or react
