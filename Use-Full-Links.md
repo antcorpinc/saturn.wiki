@@ -1,3 +1,6 @@
+Angular 2 JWT authentication
+http://jasonwatmore.com/post/2016/09/29/angular-2-user-registration-and-login-example-tutorial
+
 Api routing in .net core - ardalis
 http://ardalis.com/specifying-api-routes-in-aspnet-core
 .net tooling in visual studio 2017
