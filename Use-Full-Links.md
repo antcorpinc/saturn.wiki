@@ -1,3 +1,7 @@
+OAuth0 authentication
+https://toddmotto.com/angular-2-authentication 
+by Todd Motto
+
 OAhuth0 Issue resolution
 If you get the error from the chrome browser console when making call to oauth0
 No 'Access-Control-Allow-Origin' header is present on the requested resource
