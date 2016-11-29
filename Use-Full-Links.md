@@ -1,3 +1,11 @@
+OAhuth0 Issue resolution
+If you get the error from the chrome browser console when making call to oauth0
+No 'Access-Control-Allow-Origin' header is present on the requested resource
+then make the following changes in the client settings of oauth set the 
+Allowed Callback URLs   to the list of call back url's that are allowed
+Ex. in Dev I had to add http://localhost:3000/
+
+
 Angular 2 JWT authentication
 http://jasonwatmore.com/post/2016/09/29/angular-2-user-registration-and-login-example-tutorial
 
