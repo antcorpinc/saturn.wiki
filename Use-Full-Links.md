@@ -1,3 +1,5 @@
+angular 2 animations
+https://medium.com/google-developer-experts/angular-2-animate-router-transitions-6de179e00204#.a2z4s8x1e
 OAuth0 authentication
 https://toddmotto.com/angular-2-authentication 
 by Todd Motto
