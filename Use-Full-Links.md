@@ -1,6 +1,16 @@
+Free Tools
 Free Conferencing
 https://www.uberconference.com/
+Free Document sharing
+Google Drive
+Free Source Code Repository
+Git /Github
 
+Free Continuous integration
+VSTS /Circle CI
+
+Free Cloud Deployment
+Azure/Heroku
 
 angular 2 animations
 https://medium.com/google-developer-experts/angular-2-animate-router-transitions-6de179e00204#.a2z4s8x1e
