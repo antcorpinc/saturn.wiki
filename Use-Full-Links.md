@@ -1,3 +1,6 @@
+choosing asp.net tech stack
+Choosing the Right Tech Stack for Your ASP.NET App
+
 Deploying .net applications on HEROKU
 https://zimmergren.net/building-an-asp-net-5-web-application-net-core-and-host-it-in-the-heroku-cloud/
 
