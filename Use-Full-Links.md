@@ -1,3 +1,6 @@
+Deploying .net applications on HEROKU
+https://zimmergren.net/building-an-asp-net-5-web-application-net-core-and-host-it-in-the-heroku-cloud/
+
 Free Tools
 Free Conferencing
 https://www.uberconference.com/
