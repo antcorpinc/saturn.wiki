@@ -1,3 +1,6 @@
+D3 and angular 2 charting
+https://github.com/swimlane/ng2d3
+
 choosing asp.net tech stack
 Choosing the Right Tech Stack for Your ASP.NET App
 
