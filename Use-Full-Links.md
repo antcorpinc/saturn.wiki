@@ -1,3 +1,5 @@
+using vsts with github for continuos integration
+https://blogs.msdn.microsoft.com/mvpawardprogram/2016/11/29/visual-studio-team-services/
 D3 and angular 2 charting
 https://github.com/swimlane/ng2d3
 https://www.youtube.com/watch?v=FlpxvsJsIpk&feature=youtu.be
