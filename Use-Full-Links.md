@@ -1,3 +1,6 @@
+angular 2 testing
+https://medium.com/google-developer-experts/angular-2-testing-guide-a485b6cb1ef0#.knv05uee8
+
 using vsts with github for continuos integration
 https://blogs.msdn.microsoft.com/mvpawardprogram/2016/11/29/visual-studio-team-services/
 D3 and angular 2 charting
