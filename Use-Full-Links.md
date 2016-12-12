@@ -1,3 +1,6 @@
+Svg and canvas in angular 2 - teropa
+http://teropa.info/blog/2016/12/12/graphics-in-angular-2.html
+
 Lazy Loading in ng2
 https://softwarearchitekt.at/post/2016/12/09/lazy-loading-with-angular-material-from-talk-at-ng-be-belgium-december-20161.aspx
 
