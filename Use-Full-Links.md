@@ -1,3 +1,6 @@
+Lazy Loading in ng2
+https://softwarearchitekt.at/post/2016/12/09/lazy-loading-with-angular-material-from-talk-at-ng-be-belgium-december-20161.aspx
+
 angular 2 testing
 https://medium.com/google-developer-experts/angular-2-testing-guide-a485b6cb1ef0#.knv05uee8
 
