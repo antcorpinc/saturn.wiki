@@ -1,3 +1,6 @@
+john papa angular 2
+https://www.pluralsight.com/blog/software-development/john-papa-angular2
+
 Svg and canvas in angular 2 - teropa
 http://teropa.info/blog/2016/12/12/graphics-in-angular-2.html
 
