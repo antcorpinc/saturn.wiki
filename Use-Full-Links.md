@@ -1,3 +1,5 @@
+organizing angular 2 modules
+http://www.slideshare.net/ChristofferNoring/angular-modules-in-depth
 .net core blog
 https://blogs.msdn.microsoft.com/dotnet/2016/12/13/the-year-in-net-visual-studio-2017-rc-and-net-core-updated-on-net-with-stephen-cleary-and-luis-valencia-ulterius-inferno-bastion-logeek-night/?utm_source=dlvr.it&utm_medium=twitter
 
