@@ -1,3 +1,6 @@
+.net core blog
+https://blogs.msdn.microsoft.com/dotnet/2016/12/13/the-year-in-net-visual-studio-2017-rc-and-net-core-updated-on-net-with-stephen-cleary-and-luis-valencia-ulterius-inferno-bastion-logeek-night/?utm_source=dlvr.it&utm_medium=twitter
+
 john papa angular 2
 https://www.pluralsight.com/blog/software-development/john-papa-angular2
 
