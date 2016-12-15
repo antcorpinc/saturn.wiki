@@ -1,3 +1,5 @@
+asp.net core week - telerik
+http://www.telerik.com/blogs/announcing-a-week-of-aspnet-core?utm_source=Twitter&utm_medium=social-owned&linkId=32344861
 visual studio toolbox
 https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Mads-Kristensen-Extensions
 angular 2 authentication using behaviours
