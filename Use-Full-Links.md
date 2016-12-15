@@ -1,3 +1,6 @@
+angular 2 testing link
+https://angular.io/resources/live-examples/testing/ts/app-specs.eplnkr.html
+https://angular.io/docs/ts/latest/guide/testing.html#
 asp.net core week - telerik
 http://www.telerik.com/blogs/announcing-a-week-of-aspnet-core?utm_source=Twitter&utm_medium=social-owned&linkId=32344861
 visual studio toolbox
