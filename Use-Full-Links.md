@@ -1,3 +1,6 @@
+angular 2 - tesla implementation
+https://toddmotto.com/building-tesla-range-calculator-angular-2-reactive-forms
+
 organizing angular 2 modules
 http://www.slideshare.net/ChristofferNoring/angular-modules-in-depth
 .net core blog
