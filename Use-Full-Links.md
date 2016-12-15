@@ -1,3 +1,5 @@
+visual studio toolbox
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Mads-Kristensen-Extensions
 angular 2 authentication using behaviours
 https://netbasal.com/angular-2-persist-your-login-status-with-behaviorsubject-45da9ec43243#.ltxtpef85
 angular 2 - tesla implementation
