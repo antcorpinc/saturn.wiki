@@ -1,3 +1,6 @@
+Testing angular 2 
+https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0ahUKEwiM9ZnanfjQAhUDTY8KHV2mC5oQtwIIKzAD&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Df493Xf0F2yU&usg=AFQjCNHYNAojWn8VnE1EEtC6ppM6mIK2tA&sig2=HL_rTOzt1WKJinvk_vh5Fg&bvm=bv.142059868,d.c2I
+
 .net core and .net standard
 https://toddmotto.com/angular-2-forms-template-driven
 angular 2 forms - todd motto
