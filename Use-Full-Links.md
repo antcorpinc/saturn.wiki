@@ -1,3 +1,5 @@
+.net core and .net standard
+https://toddmotto.com/angular-2-forms-template-driven
 angular 2 forms - todd motto
 https://toddmotto.com/angular-2-forms-template-driven
 angular 2 testing guide
