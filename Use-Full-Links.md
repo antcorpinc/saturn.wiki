@@ -1,3 +1,6 @@
+visual studio code
+https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
+
 angular 2 pizza code - todd motto 
 https://github.com/toddmotto/angular-pizza-creator
 angular 2 testing link
