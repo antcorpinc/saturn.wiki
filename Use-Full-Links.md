@@ -1,3 +1,5 @@
+angular 2 testing guide
+https://medium.com/google-developer-experts/angular-2-testing-guide-a485b6cb1ef0#.5m3eod3o5
 visual studio code
 https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
 
