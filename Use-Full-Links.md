@@ -1,3 +1,5 @@
+angular 2 , asp.net core --
+ http://angularfirst.com/your-first-angular-2-asp-net-core-project-in-visual-studio-code-part-4/
 einsteing riddle q
 http://qz.com/863349/the-single-best-interview-question-for-pretty-much-any-job-in-tech/
 
