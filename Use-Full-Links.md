@@ -1,3 +1,5 @@
+Security in asp.net core
+http://www.dotnetrocks.com/default.aspx?ShowNum=1384
 angular 2 , asp.net core --
  http://angularfirst.com/your-first-angular-2-asp-net-core-project-in-visual-studio-code-part-4/
 einsteing riddle q
