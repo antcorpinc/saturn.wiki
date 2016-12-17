@@ -1,3 +1,6 @@
+Identity and authorization - Dominic
+https://leastprivilege.com/2016/12/16/identity-vs-permissions/
+
 Security in asp.net core
 http://www.dotnetrocks.com/default.aspx?ShowNum=1384
 angular 2 , asp.net core --
