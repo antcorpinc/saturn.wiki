@@ -1,3 +1,6 @@
+einsteing riddle q
+http://qz.com/863349/the-single-best-interview-question-for-pretty-much-any-job-in-tech/
+
 angular 2 with angular material
 https://github.com/manekinekko/pichat
 
