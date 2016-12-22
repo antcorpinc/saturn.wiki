@@ -17,8 +17,10 @@ https://www.google.co.in/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8
 
 .net core and .net standard
 https://toddmotto.com/angular-2-forms-template-driven
+
 angular 2 forms - todd motto
 https://toddmotto.com/angular-2-forms-template-driven
+https://www.youtube.com/watch?v=8CbZCmAwBCc
 angular 2 testing guide
 https://medium.com/google-developer-experts/angular-2-testing-guide-a485b6cb1ef0#.5m3eod3o5
 visual studio code
