@@ -1,3 +1,5 @@
+angular 2 ui library - https://www.youtube.com/watch?v=6_i2Xi7Dluc
+
 angular 2 testing - Julie - https://github.com/juliemr/angularconnect-2016
 Identity and authorization - Dominic
 https://leastprivilege.com/2016/12/16/identity-vs-permissions/
