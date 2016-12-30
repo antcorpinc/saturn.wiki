@@ -1,3 +1,6 @@
+Exposing Private Collection Properties to Entity Framework
+http://ardalis.com/exposing-private-collection-properties-to-entity-framework
+
 CREATING AN ASP.NET CORE 1.1 VS2017 DOCKER APPLICATION
 https://damienbod.com/2016/12/24/creating-an-asp-net-core-1-1-vs2017-docker-application/
 
