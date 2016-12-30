@@ -1,3 +1,5 @@
+database continuos deployment
+https://t.co/VyUeRL2Pfm
 Continuos integration
 https://blogs.msdn.microsoft.com/allthingscontainer/2016/12/17/my-take-on-an-azure-open-source-cross-platform-devops-toolkit/
 
