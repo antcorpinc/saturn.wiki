@@ -1,3 +1,6 @@
+Continuos integration
+https://blogs.msdn.microsoft.com/allthingscontainer/2016/12/17/my-take-on-an-azure-open-source-cross-platform-devops-toolkit/
+
 angular 2 ui library - https://www.youtube.com/watch?v=6_i2Xi7Dluc
 
 angular 2 testing - Julie - https://github.com/juliemr/angularconnect-2016
