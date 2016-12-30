@@ -1,3 +1,6 @@
+CREATING AN ASP.NET CORE 1.1 VS2017 DOCKER APPLICATION
+https://damienbod.com/2016/12/24/creating-an-asp-net-core-1-1-vs2017-docker-application/
+
 database continuos deployment
 https://t.co/VyUeRL2Pfm
 Continuos integration
