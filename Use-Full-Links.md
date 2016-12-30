@@ -1,3 +1,5 @@
+ASP.Net Core 1.1 - Getting Started Tutorial
+http://www.dotnetcurry.com/aspnet/1329/aspnet-core-11-what-is-new
 Exposing Private Collection Properties to Entity Framework
 http://ardalis.com/exposing-private-collection-properties-to-entity-framework
 
