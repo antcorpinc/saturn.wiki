@@ -1,3 +1,7 @@
+ng 2 asp.net core - ed
+http://edcharbeneau.com/
+
+
 angular 2 with yeoman
 https://channel9.msdn.com/Blogs/MVP-VisualStudio-Dev/yeoman-generator-start-angular?wt.mc_id=DX_877210&utm_source=t.co&utm_medium=referral
 ASP.Net Core 1.1 - Getting Started Tutorial
