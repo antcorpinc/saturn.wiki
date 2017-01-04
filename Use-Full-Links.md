@@ -1,3 +1,6 @@
+angular .net rocks
+http://www.dotnetrocks.com/default.aspx?ShowNum=1391
+
 ng 2 asp.net core - ed
 http://edcharbeneau.com/
 
