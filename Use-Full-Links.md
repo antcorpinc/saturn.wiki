@@ -1,3 +1,6 @@
+Use the mssql extension for Visual Studio Code
+https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-develop-use-vscode
+
 angular .net rocks
 http://www.dotnetrocks.com/default.aspx?ShowNum=1391
 
