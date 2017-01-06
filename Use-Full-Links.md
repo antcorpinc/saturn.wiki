@@ -1,3 +1,5 @@
+aspnet core and ng2
+http://developer.telerik.com/products/kendo-ui/single-project-full-stack-angular/
 Use the mssql extension for Visual Studio Code
 https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-develop-use-vscode
 
