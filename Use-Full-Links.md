@@ -1,3 +1,4 @@
+.net core https://channel9.msdn.com/Shows/On-NET/Steve-Smith   - ardalis
 aspnet core and ng2
 http://developer.telerik.com/products/kendo-ui/single-project-full-stack-angular/
 Use the mssql extension for Visual Studio Code
