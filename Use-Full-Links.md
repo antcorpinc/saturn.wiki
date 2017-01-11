@@ -1,3 +1,6 @@
+view components
+http://andrewlock.net/an-introduction-to-viewcomponents-a-login-status-view-component/?utm_content=bufferadd38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 .net core and vs 2017
 .net core magazine - rick stral
 http://www.codemag.com/Magazine/Issue/5ea99ef6-fff5-49cc-98d3-8c63942c4a27
