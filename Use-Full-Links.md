@@ -1,3 +1,6 @@
+.net core magazine - rick stral
+http://www.codemag.com/Magazine/Issue/5ea99ef6-fff5-49cc-98d3-8c63942c4a27
+
 .net core https://channel9.msdn.com/Shows/On-NET/Steve-Smith   - ardalis
 aspnet core and ng2
 http://developer.telerik.com/products/kendo-ui/single-project-full-stack-angular/
