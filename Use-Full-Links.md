@@ -1,3 +1,6 @@
+angular testing
+https://blog.nrwl.io/essential-angular-testing-192315f8be9b#.p90rvrbkr
+
 updating to core 1,1
 http://wildermuth.com/2017/01/11/Updating-WilderBlog-to-ASPNETCore-1-1?utm_content=bufferee2b5&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
