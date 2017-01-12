@@ -1,3 +1,6 @@
+updating to core 1,1
+http://wildermuth.com/2017/01/11/Updating-WilderBlog-to-ASPNETCore-1-1?utm_content=bufferee2b5&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 view components
 http://andrewlock.net/an-introduction-to-viewcomponents-a-login-status-view-component/?utm_content=bufferadd38&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
