@@ -1,3 +1,6 @@
+asp.net core series - scott hanselman
+http://www.hanselman.com/blog/ThreeFREETrainingCoursesOnASPNETCoreFromMicrosoftVirtualAcademy.aspx
+
 angular testing
 https://blog.nrwl.io/essential-angular-testing-192315f8be9b#.p90rvrbkr
 
