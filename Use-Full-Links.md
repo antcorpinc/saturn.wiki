@@ -1,3 +1,6 @@
+logging in asp.net core
+https://andrewlock.net/logging-using-diagnosticsource-in-asp-net-core/?utm_content=buffer6d33c&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 microservices in .net core http://www.strathweb.com/2017/01/building-microservices-with-asp-net-core-without-mvc/ 
 asp.net core series - scott hanselman
 http://www.hanselman.com/blog/ThreeFREETrainingCoursesOnASPNETCoreFromMicrosoftVirtualAcademy.aspx
