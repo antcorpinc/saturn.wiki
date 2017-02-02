@@ -1,3 +1,6 @@
+The .NET Language Strategy
+https://blogs.msdn.microsoft.com/dotnet/2017/02/01/the-net-language-strategy/
+
 logging in asp.net core
 https://andrewlock.net/logging-using-diagnosticsource-in-asp-net-core/?utm_content=buffer6d33c&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
