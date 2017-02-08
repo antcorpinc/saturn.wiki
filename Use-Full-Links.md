@@ -1,3 +1,6 @@
+Testing SSL in ASP.NET Core
+https://wildermuth.com/2016/10/26/Testing-SSL-in-ASP-NET-Core
+
 The .NET Language Strategy
 https://blogs.msdn.microsoft.com/dotnet/2017/02/01/the-net-language-strategy/
 
