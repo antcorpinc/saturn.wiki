@@ -1,3 +1,6 @@
+Scalable Angular 2 Application Architecture
+https://www.youtube.com/watch?v=r9D5JeVClBs
+
 10 angular and typescript projects - Dan Wahlin
 https://blog.codewithdan.com/2017/02/08/10-angular-and-typescript-projects-to-take-you-from-zero-to-hero/
 
