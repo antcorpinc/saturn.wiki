@@ -1,3 +1,6 @@
+Microsoft Visual Studio 2017 Installer Projects
+https://marketplace.visualstudio.com/items?itemName=VisualStudioProductTeam.MicrosoftVisualStudio2017InstallerProjects
+
 2017 - most innovative companies - education
 https://www.fastcompany.com/most-innovative-companies/2017/sectors/education
 
