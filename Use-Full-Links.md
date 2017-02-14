@@ -1,3 +1,6 @@
+Printing pdf from asp.net - Dino
+https://www.simple-talk.com/dotnet/asp-net/printing-asp-net-mvc/
+
 Microsoft Visual Studio 2017 Installer Projects
 https://marketplace.visualstudio.com/items?itemName=VisualStudioProductTeam.MicrosoftVisualStudio2017InstallerProjects
 
