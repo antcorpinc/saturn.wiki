@@ -1,3 +1,6 @@
+2017 - most innovative companies - education
+https://www.fastcompany.com/most-innovative-companies/2017/sectors/education
+
 Scalable Angular 2 Application Architecture
 https://www.youtube.com/watch?v=r9D5JeVClBs
 
