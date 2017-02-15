@@ -1,3 +1,6 @@
+Angular 2 testing guide
+https://medium.com/google-developer-experts/angular-2-testing-guide-a485b6cb1ef0#.bu1nhxiyo
+
 Angular 2 and asp.net core - Rick Strahl
 https://github.com/RickStrahl/AlbumViewerVNext
 
