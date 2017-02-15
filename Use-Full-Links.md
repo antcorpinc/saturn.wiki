@@ -1,3 +1,5 @@
+Identity server 4 and asp.net core
+https://vimeo.com/204141878
 Angular 2 testing guide
 https://medium.com/google-developer-experts/angular-2-testing-guide-a485b6cb1ef0#.bu1nhxiyo
 
