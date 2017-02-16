@@ -1,3 +1,5 @@
+Steps to use hammerjs in angular 2 with material
+https://material.angular.io/guide/getting-started
 Identity server 4 and asp.net core
 https://vimeo.com/204141878
 Angular 2 testing guide
