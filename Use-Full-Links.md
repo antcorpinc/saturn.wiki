@@ -1,3 +1,5 @@
+angular and security
+https://devchat.tv/adv-in-angular/aia-131-security-and-angular-with-brian-clark
 Steps to use hammerjs in angular 2 with material
 https://material.angular.io/guide/getting-started
 Identity server 4 and asp.net core
