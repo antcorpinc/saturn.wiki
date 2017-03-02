@@ -1,3 +1,6 @@
+Bundling & Minification in .net core
+https://tattoocoder.com/simplifying-bundling-and-minification-asp-net-core/
+
 Twilio in .net core
 https://carlos.mendible.com/2017/03/02/twilio-with-net-core/
 
