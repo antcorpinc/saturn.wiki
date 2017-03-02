@@ -1,3 +1,6 @@
+Twilio in .net core
+https://carlos.mendible.com/2017/03/02/twilio-with-net-core/
+
 Angular 2 and Http
 http://www.syntaxsuccess.com/viewarticle/angular-2.0-and-http
 
