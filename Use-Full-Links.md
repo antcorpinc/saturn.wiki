@@ -1,3 +1,7 @@
+Using latest Visual Studio 2017 for .net core and angular 2 using the links mentioned 
+https://mva.microsoft.com/liveevents/visual-studio-2017-launch-and-20th-anniversary-event-web-development
+
+
 School App reference
 http://in.bettermarks.com/
 
