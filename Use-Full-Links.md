@@ -1,6 +1,9 @@
 Using latest Visual Studio 2017 for .net core and angular 2 using the links mentioned 
 https://mva.microsoft.com/liveevents/visual-studio-2017-launch-and-20th-anniversary-event-web-development
 
+https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/WEB-101
+https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/WEB-103
+https://channel9.msdn.com/Events/Visual-Studio/Visual-Studio-2017-Launch/WEB-106
 
 School App reference
 http://in.bettermarks.com/
