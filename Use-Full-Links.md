@@ -1,3 +1,6 @@
+SPA TEmplate - Steve Sanderson
+https://blogs.msdn.microsoft.com/webdev/2017/02/14/building-single-page-applications-on-asp-net-core-with-javascriptservices/
+
 Using latest Visual Studio 2017 for .net core and angular 2 using the links mentioned 
 https://mva.microsoft.com/liveevents/visual-studio-2017-launch-and-20th-anniversary-event-web-development
 
