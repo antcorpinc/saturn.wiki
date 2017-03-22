@@ -1,3 +1,7 @@
+Debugging a asp.net core SPA application from VS 2017 editor
+Click the IIS Express > on the editor as mentioned in the below link
+https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/start-mvc
+
 SPA TEmplate - Steve Sanderson
 https://blogs.msdn.microsoft.com/webdev/2017/02/14/building-single-page-applications-on-asp-net-core-with-javascriptservices/
 
