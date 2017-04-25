@@ -1,3 +1,8 @@
+Free Weather info 
+http://openweathermap.org
+
+Sample in  PS - Modern Asynchronous JavaScript - ES2018 Async/Await and Other Generator Control Flow Libraries
+
 Debugging a asp.net core SPA application from VS 2017 editor
 Click the IIS Express > on the editor as mentioned in the below link
 https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/start-mvc
