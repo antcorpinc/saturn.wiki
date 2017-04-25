@@ -1,3 +1,6 @@
+Enable Enitity Framework Core migrations from separate assembly
+http://fiyazhasan.me/enable-entity-framework-core-migrations-from-separate-assembly/
+
 Free Weather info 
 http://openweathermap.org
 
