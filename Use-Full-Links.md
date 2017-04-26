@@ -1,3 +1,7 @@
+Browser compatibility features check 
+http://kangax.github.io/compat-table/
+
+
 Enable Enitity Framework Core migrations from separate assembly
 http://fiyazhasan.me/enable-entity-framework-core-migrations-from-separate-assembly/
 
