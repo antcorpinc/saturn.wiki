@@ -1,3 +1,7 @@
+async await in Js
+https://egghead.io/lessons/javascript-call-an-asynchronous-function-in-a-promise-chain
+
+
 Browser compatibility features check 
 http://kangax.github.io/compat-table/
 
