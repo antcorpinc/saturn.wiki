@@ -7,6 +7,8 @@ Sample of how to write async tests in Jasmine sample code here
                 done();
             });
         });
+and for the above the reference is
+http://stackoverflow.com/questions/34469116/expect-was-used-when-there-was-no-current-spec-this-could-be-because-an-async
 
 Debugging in Karma
 debugging the spec files in karma
