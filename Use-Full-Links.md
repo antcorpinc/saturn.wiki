@@ -1,3 +1,13 @@
+Sample of how to write async tests in Jasmine sample code here
+  it('It should return async city weather',done=>{
+            userService.getCityWeather().then(r=>{
+                console.log(r);
+                expect(r).toBeDefined();
+                expect(r.name).toBe('Hyderabad');
+                done();
+            });
+        });
+
 Debugging in Karma
 debugging the spec files in karma
 when the karma browser is up -- click the Debug button and then whe it opens in the new window clik ctrl+ P to open
