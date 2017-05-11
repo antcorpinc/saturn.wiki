@@ -1,3 +1,7 @@
+Debugging in Karma
+debugging the spec files in karma
+when the karma browser is up -- click the Debug button and then whe it opens in the new window clik ctrl+ P to open
+the file to debug.
 
 async await in Js
 https://egghead.io/lessons/javascript-call-an-asynchronous-function-in-a-promise-chain
