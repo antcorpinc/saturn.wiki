@@ -1,3 +1,24 @@
+Sample of how to write async tests in Jasmine sample code using Spies here 
+// UserService Dep
+    let userServiceDep:UserServiceWithDep,mockUserRepository;
+ beforeEach(()=>{
+ mockUserRepository = jasmine.createSpyObj('mockUserRepository',['getCityForcastAsync']);
+
+    userServiceDep = new UserServiceWithDep(mockUserRepository);
+}
+ it('It should return async city weather by using mock respository',
+        done =>{
+             mockUserRepository.getCityForcastAsync.and.returnValue(Promise.resolve({"name":"Pune"}));
+            userServiceDep.getCityWeather().then(r=>{
+            console.log(r);
+            expect(mockUserRepository.getCityForcastAsync).toHaveBeenCalled();
+            //expect(mockUserRepository.getCityForcastAsync).not.toHaveBeenCalled();
+            expect(r.name).toBe('Pune');
+            done();
+            });
+            
+        });
+
 Sample of how to write async tests in Jasmine sample code here
   it('It should return async city weather',done=>{
             userService.getCityWeather().then(r=>{
