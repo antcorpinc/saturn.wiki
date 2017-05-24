@@ -1,3 +1,7 @@
+Essential Angular - VS Code extensions
+https://johnpapa.net/essential-angular-vs-code-extensions/
+
+
 Sample of how to write async tests in Jasmine sample code using Spies here 
 // UserService Dep
     let userServiceDep:UserServiceWithDep,mockUserRepository;
