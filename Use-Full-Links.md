@@ -1,5 +1,7 @@
 Essential Angular - VS Code extensions
 https://johnpapa.net/essential-angular-vs-code-extensions/
+In the above it also installs the JSON to TS extension . Copy your json response to a ts file .Select all and then do a 
+Ctrl + Alt + S to generate the correspoding interface.
 
 
 Sample of how to write async tests in Jasmine sample code using Spies here 
