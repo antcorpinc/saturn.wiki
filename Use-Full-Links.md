@@ -1,5 +1,6 @@
-.Net core 2.0 
+.Net core 2.0 & Angular 4  
 https://weblog.west-wind.com/posts/2017/May/15/Upgrading-to-NET-Core-20-Preview
+The above is example of using Silos of SPA. 
 https://channel9.msdn.com/Events/Build/2017/B8048
 Angular unit testing - Ward Bell
 https://www.youtube.com/watch?v=kx8U7Pl41lw
