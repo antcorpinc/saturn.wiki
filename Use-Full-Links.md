@@ -1,3 +1,10 @@
+Usefull tool for checking the app size of angular application - Reference PS - Angular CLi by John Papa
+npm install source-map-explorer --save -dev
+and use it as below example for the build files generated in the dist folder
+D:\MyProjects\clitest\node_modules\.bin>source-map-explorer ../../dist/VENDOR.bundle.js
+
+
+
 .Net core 2.0 & Angular 4  
 https://weblog.west-wind.com/posts/2017/May/15/Upgrading-to-NET-Core-20-Preview
 The above is example of using Silos of SPA. 
