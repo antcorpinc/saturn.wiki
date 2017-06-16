@@ -1,3 +1,6 @@
+sql express and sql management studio download link
+https://www.hanselman.com/blog/DownloadSQLServerExpress.aspx
+
 Usefull tool for checking the app size of angular application - Reference PS - Angular CLi by John Papa
 npm install source-map-explorer --save -dev
 and use it as below example for the build files generated in the dist folder
