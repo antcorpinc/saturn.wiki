@@ -1,3 +1,5 @@
+7 tools to consider for angular 
+http://blog.mgechev.com/2017/04/23/angular-tooling-codelyzer-angular-cli-ngrev/
 sql express and sql management studio download link
 https://www.hanselman.com/blog/DownloadSQLServerExpress.aspx
 
