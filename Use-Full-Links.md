@@ -1,3 +1,6 @@
+angular material 2 demo by google
+https://github.com/EladBezalel/material2-start
+
 7 tools to consider for angular 
 http://blog.mgechev.com/2017/04/23/angular-tooling-codelyzer-angular-cli-ngrev/
 sql express and sql management studio download link
