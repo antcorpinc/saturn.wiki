@@ -1,3 +1,6 @@
+Future of .net core
+https://channel9.msdn.com/events/NDC/NDC-Oslo-2017/BRK06
+
 angular videos
 https://www.youtube.com/user/ngconfvideos/videos
 angular material 2 demo by google
