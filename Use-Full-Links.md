@@ -1,3 +1,5 @@
+Create a private repo using git and VSTS
+https://java.visualstudio.com/Docs/gettingstarted/creategitrepo
 Future of .net core
 https://channel9.msdn.com/events/NDC/NDC-Oslo-2017/BRK06
 
