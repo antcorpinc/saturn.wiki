@@ -125,6 +125,9 @@ https://medium.com/google-developer-experts/angular-2-testing-guide-a485b6cb1ef0
 Angular 2 and asp.net core - Rick Strahl
 https://weblog.west-wind.com/posts/2017/May/15/Upgrading-to-NET-Core-20-Preview
 https://github.com/RickStrahl/AlbumViewerVNext
+https://weblog.west-wind.com/posts/2017/Mar/31/Updating-my-AlbumViewer-Sample-to-ASPNET-Core-11-and-Angular-4
+See the last para in the above for having a single website with both Client and Server
+
 
 SPA in angular - Steve Sanderson
 https://blogs.msdn.microsoft.com/webdev/2017/02/14/building-single-page-applications-on-asp-net-core-with-javascriptservices/
