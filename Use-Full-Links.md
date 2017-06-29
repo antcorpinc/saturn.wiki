@@ -1,3 +1,6 @@
+Microsoft Architecture Guide
+https://www.microsoft.com/net/learn/architecture
+
 Create a private repo using git and VSTS
 https://java.visualstudio.com/Docs/gettingstarted/creategitrepo
 Future of .net core
