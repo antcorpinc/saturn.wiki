@@ -1,3 +1,6 @@
+PWA
+https://medium.com/@amcdnl/service-worker-pwas-with-the-angular-cli-98a8f16d62d6
+
 Cloud deployment platform - https://zeit.co
 Guide to Progressive Web Apps
 https://medium.com/samsung-internet-dev/a-beginners-guide-to-making-progressive-web-apps-beb56224948e
