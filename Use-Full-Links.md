@@ -1,3 +1,6 @@
+Lazy loading angular modules in asp.net core
+http://fiyazhasan.me/lazy-loading-ngmodules-in-asp-net-core-angularspa/
+
 PWA
 https://medium.com/@amcdnl/service-worker-pwas-with-the-angular-cli-98a8f16d62d6
 The code link for the above is at https://github.com/alxhub/io17
