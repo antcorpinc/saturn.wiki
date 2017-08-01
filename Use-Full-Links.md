@@ -1,5 +1,6 @@
 Free Pictures/images
 https://pixabay.com/
+https://www.fotolia.com
 
 
 Lazy loading angular modules in asp.net core
