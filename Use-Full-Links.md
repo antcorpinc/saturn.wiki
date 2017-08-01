@@ -1,3 +1,7 @@
+Free Pictures/images
+https://pixabay.com/
+
+
 Lazy loading angular modules in asp.net core
 http://fiyazhasan.me/lazy-loading-ngmodules-in-asp-net-core-angularspa/
 
