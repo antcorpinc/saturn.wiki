@@ -1,3 +1,6 @@
+Bootstrap Glyph icons
+https://www.w3schools.com/icons/bootstrap_icons_glyphicons.asp
+
 Getting started with Angular Material 2
 https://loiane.com/2017/07/getting-started-with-angular-material-2
 
