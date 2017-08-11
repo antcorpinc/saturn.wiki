@@ -1,3 +1,6 @@
+Create icons https://thenounproject.com/ -- Details in 
+https://medium.com/samsung-internet-dev/a-beginners-guide-to-making-progressive-web-apps-beb56224948e
+
 How to get over Stage Fright
 https://channel9.msdn.com/Shows/Answers-from-James/How-to-Control-Stage-Fright
 
