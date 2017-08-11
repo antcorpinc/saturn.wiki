@@ -1,3 +1,9 @@
+How to get over Stage Fright
+https://channel9.msdn.com/Shows/Answers-from-James/How-to-Control-Stage-Fright
+
+Use Class Library in .net core 
+https://docs.microsoft.com/en-us/dotnet/csharp/getting-started/library-with-visual-studio
+
 Bootstrap Glyph icons
 https://www.w3schools.com/icons/bootstrap_icons_glyphicons.asp
 
