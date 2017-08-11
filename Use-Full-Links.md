@@ -1,3 +1,6 @@
+PWAs with the Angular CLI
+https://medium.com/@amcdnl/service-worker-pwas-with-the-angular-cli-98a8f16d62d6
+
 Create icons https://thenounproject.com/ -- Details in 
 https://medium.com/samsung-internet-dev/a-beginners-guide-to-making-progressive-web-apps-beb56224948e
 
