@@ -1,3 +1,5 @@
+Migrating .Net core 1.x to .net core 2.0
+
 PWAs with the Angular CLI
 https://medium.com/@amcdnl/service-worker-pwas-with-the-angular-cli-98a8f16d62d6
 
