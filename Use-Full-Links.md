@@ -1,4 +1,11 @@
+.net core 2.0
+https://blogs.msdn.microsoft.com/dotnet/2017/08/14/announcing-net-core-2-0/
+
+Using .NET Core 2.0 in Visual Studio Code
+https://code.visualstudio.com/docs/other/dotnet
+
 Migrating .Net core 1.x to .net core 2.0
+https://docs.microsoft.com/en-us/aspnet/core/migration/1x-to-2x/
 
 PWAs with the Angular CLI
 https://medium.com/@amcdnl/service-worker-pwas-with-the-angular-cli-98a8f16d62d6
