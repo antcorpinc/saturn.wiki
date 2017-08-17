@@ -1,3 +1,8 @@
+Good Site on azure
+https://www.azurebarry.com/
+Latest Azure services details
+http://www.azure-overview.com/
+
 .net core 2.0
 https://blogs.msdn.microsoft.com/dotnet/2017/08/14/announcing-net-core-2-0/
 
