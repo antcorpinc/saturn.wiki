@@ -1,3 +1,6 @@
+Usefull link for angular and .net core 
+https://damienbod.com/
+
 asp.net core 2.0 docs and samples
 https://docs.microsoft.com/en-us/aspnet/core/
 Good Site on azure
