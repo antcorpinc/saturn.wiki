@@ -1,3 +1,5 @@
+asp.net core 2.0 docs and samples
+https://docs.microsoft.com/en-us/aspnet/core/
 Good Site on azure
 https://www.azurebarry.com/
 Latest Azure services details
