@@ -1,3 +1,6 @@
+angular 2 security  with .net core 2.0
+http://lightswitchhelpwebsite.com/Blog/tabid/61/EntryId/4312/An-Angular-4-DotNetCore-2-0-Example-With-Application-Shell-and-Authentication.aspx
+
 Usefull link for angular and .net core 
 https://damienbod.com/
 
