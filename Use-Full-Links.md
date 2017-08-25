@@ -1,3 +1,5 @@
+education reference
+https://medium.com/@SamLee_509/how-to-learn-without-a-teacher-a5c5caedc05f
 azure deployment of asp.net core webapp with Sql Server
 https://docs.microsoft.com/en-us/azure/app-service-web/app-service-web-tutorial-dotnet-sqldatabase
  
