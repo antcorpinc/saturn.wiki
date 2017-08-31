@@ -1,3 +1,7 @@
+Photo Gallery using asp.net core
+https://github.com/madskristensen/PhotoGallery
+
+
 education reference
 https://medium.com/@SamLee_509/how-to-learn-without-a-teacher-a5c5caedc05f
 azure deployment of asp.net core webapp with Sql Server
