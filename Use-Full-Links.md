@@ -1,3 +1,6 @@
+DAn wahlin website
+https://flipboard.com/@dwahlin
+
 Creating Progressive Web Apps Using Angular
 http://moduscreate.com/creating-progressive-web-apps-using-angular/
 
