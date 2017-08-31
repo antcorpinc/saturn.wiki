@@ -1,3 +1,6 @@
+Creating Progressive Web Apps Using Angular
+http://moduscreate.com/creating-progressive-web-apps-using-angular/
+
 Photo Gallery using asp.net core
 https://github.com/madskristensen/PhotoGallery
 
