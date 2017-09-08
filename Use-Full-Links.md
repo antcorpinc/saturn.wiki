@@ -1,3 +1,7 @@
+Identity Server + angular + asp.net core
+https://www.youtube.com/watch?v=3rtq8M1s95c
+
+
 DAn wahlin website
 https://flipboard.com/@dwahlin
 
