@@ -1,6 +1,7 @@
 Identity Server + angular + asp.net core
 https://www.youtube.com/watch?v=3rtq8M1s95c
 
+Debugging .net core - at tie 52 mins
 https://www.youtube.com/watch?v=yt8lqei9xyg
 
 https://www.youtube.com/watch?v=vjf93dITIjw
