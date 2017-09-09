@@ -1,5 +1,7 @@
 Identity Server + angular + asp.net core
 https://www.youtube.com/watch?v=3rtq8M1s95c
+
+https://www.youtube.com/watch?v=yt8lqei9xyg
 Identity Samples
 https://github.com/IdentityServer/IdentityServer4.Samples
 
