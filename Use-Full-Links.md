@@ -1,3 +1,6 @@
+asp.net core 2
+https://www.kevindockx.com/asp-net-core-2-0-update-building-your-first-api-with-asp-net-core/
+
 Identity Server + angular + asp.net core
 https://www.youtube.com/watch?v=3rtq8M1s95c
 https://www.youtube.com/watch?v=5OUQZAvxZuA&t=408s
