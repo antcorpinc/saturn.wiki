@@ -3,6 +3,7 @@ https://www.youtube.com/watch?v=3rtq8M1s95c
 https://www.youtube.com/watch?v=5OUQZAvxZuA&t=408s
 https://www.youtube.com/watch?v=eF2myGRT8bo
 https://www.youtube.com/watch?v=YXdJ2HLAOdE
+https://damienbod.com/2016/10/01/identityserver4-webapi-and-angular2-in-a-single-asp-net-core-project/
 Debugging .net core - at tie 52 mins
 https://www.youtube.com/watch?v=yt8lqei9xyg
 
