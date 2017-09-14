@@ -1,3 +1,15 @@
+Git plugin in VS code -- Scott Hanselman
+https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens
+
+PWA slides
+http://slides.com/webmax/serviceworker-javazone
+
+Guide to flexbox
+https://medium.freecodecamp.org/the-ultimate-guide-to-flexbox-learning-through-examples-8c90248d4676
+
+ef core 2.0 and DDD
+https://msdn.microsoft.com/en-us/magazine/mt842503?utm_source=t.co&utm_medium=referral
+
 asp.net core 2
 https://www.kevindockx.com/asp-net-core-2-0-update-building-your-first-api-with-asp-net-core/
 
