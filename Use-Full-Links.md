@@ -1,3 +1,10 @@
+asp.net core production debugging
+https://msdn.microsoft.com/en-us/magazine/mt842510
+
+
+styling angular components
+https://egghead.io/courses/understand-how-to-style-angular-components?utm_content=buffer6c1ed&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 Git plugin in VS code -- Scott Hanselman
 https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens
 
@@ -16,6 +23,7 @@ https://www.kevindockx.com/asp-net-core-2-0-update-building-your-first-api-with-
 Identity Server + angular + asp.net core
 https://www.youtube.com/watch?v=3rtq8M1s95c
 https://www.youtube.com/watch?v=5OUQZAvxZuA&t=408s
+https://mva.microsoft.com/en-US/training-courses/introduction-to-identityserver-for-aspnet-core-17945?l=oygMZtBPE_5806218965
 https://www.youtube.com/watch?v=eF2myGRT8bo
 https://www.youtube.com/watch?v=YXdJ2HLAOdE
 https://damienbod.com/2016/10/01/identityserver4-webapi-and-angular2-in-a-single-asp-net-core-project/
