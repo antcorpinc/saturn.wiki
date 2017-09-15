@@ -1,3 +1,6 @@
+identity 4 templates for .net core
+https://leastprivilege.com/2017/04/12/dotnet-new-templates-for-identityserver4/
+
 asp.net core production debugging
 https://msdn.microsoft.com/en-us/magazine/mt842510
 
