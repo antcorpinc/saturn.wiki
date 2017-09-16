@@ -1,3 +1,6 @@
+Angular Connect
+https://www.youtube.com/channel/UCzrskTiT_ObAk3xBkVxMz5g/feed
+
 identity 4 templates for .net core
 https://leastprivilege.com/2017/04/12/dotnet-new-templates-for-identityserver4/
 
