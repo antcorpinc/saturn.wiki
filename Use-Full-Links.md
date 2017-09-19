@@ -7,6 +7,9 @@ https://www.youtube.com/channel/UCzrskTiT_ObAk3xBkVxMz5g/feed
 identity 4 templates for .net core
 https://leastprivilege.com/2017/04/12/dotnet-new-templates-for-identityserver4/
 
+identity server 4 samples
+https://github.com/IdentityServer/IdentityServer4.Samples
+
 asp.net core production debugging
 https://msdn.microsoft.com/en-us/magazine/mt842510
 
