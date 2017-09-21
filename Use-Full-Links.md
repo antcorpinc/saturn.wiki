@@ -1,3 +1,5 @@
+Css Grid - MS
+https://channel9.msdn.com/Events/WebPlatformSummit/Microsoft-Edge-Web-Summit-2017/ES08
 Markdown MOnster - Rick Strawl
 https://github.com/RickStrahl/MarkdownMonster/blob/master/Changelog.md
 Angular Cli 
