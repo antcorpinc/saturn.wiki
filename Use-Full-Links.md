@@ -1,3 +1,5 @@
+Markdown MOnster - Rick Strawl
+https://github.com/RickStrahl/MarkdownMonster/blob/master/Changelog.md
 Angular Cli 
 https://blog.angular.io/the-past-present-and-future-of-the-angular-cli-13cf55e455f8
 
