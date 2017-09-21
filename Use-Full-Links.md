@@ -1,3 +1,7 @@
+Angular Cli 
+https://blog.angular.io/the-past-present-and-future-of-the-angular-cli-13cf55e455f8
+
+
 Signal R in asp.net core 2 by ajden towfeek
 https://www.youtube.com/watch?v=R3UJjSAH6bM&feature=youtu.be
 
