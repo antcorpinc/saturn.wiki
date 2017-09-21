@@ -40,6 +40,7 @@ Identity Server + angular + asp.net core
 https://www.youtube.com/watch?v=3rtq8M1s95c
 https://www.youtube.com/watch?v=5OUQZAvxZuA&t=408s
 https://mva.microsoft.com/en-US/training-courses/introduction-to-identityserver-for-aspnet-core-17945?l=oygMZtBPE_5806218965
+https://www.slideshare.net/ScottBrady44/modern-authentication-for-aspnet-core-with-identity-server-4-progressive-net-tutorials-2017-79990998
 https://github.com/damienbod/AspNet5IdentityServerAngularImplicitFlow
 https://www.youtube.com/watch?v=eF2myGRT8bo
 https://www.youtube.com/watch?v=YXdJ2HLAOdE
