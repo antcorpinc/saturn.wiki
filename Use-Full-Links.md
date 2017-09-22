@@ -1,3 +1,5 @@
+Security in  asp.net core 2 
+https://channel9.msdn.com/Events/NDC/NDC-Oslo-2017/BRK08
 Css Grid - MS
 https://channel9.msdn.com/Events/WebPlatformSummit/Microsoft-Edge-Web-Summit-2017/ES08
 Markdown MOnster - Rick Strawl
