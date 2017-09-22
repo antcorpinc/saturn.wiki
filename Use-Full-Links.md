@@ -1,3 +1,6 @@
+EF core performance with queries
+https://cmatskas.com/improve-ef-core-performance-with-compiled-queries/
+
 Security in  asp.net core 2 
 https://channel9.msdn.com/Events/NDC/NDC-Oslo-2017/BRK08
 Css Grid - MS
