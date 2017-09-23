@@ -1,3 +1,6 @@
+asp.net core 2 great speakers dotnet conf
+https://channel9.msdn.com/Events/dotnetConf/2017?sort=status&direction=desc
+
 Asp.net Core 2 Security
 https://channel9.msdn.com/Events/dotnetConf/2017/T324
 EF core performance with queries
