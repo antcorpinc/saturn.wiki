@@ -23,6 +23,9 @@ https://leastprivilege.com/2017/04/12/dotnet-new-templates-for-identityserver4/
 identity server 4 samples
 https://github.com/IdentityServer/IdentityServer4.Samples
 
+Identity Server 4 with asp.net core 2 sample
+https://github.com/damienbod/AspNetCoreMvcAngular
+
 asp.net core production debugging
 https://msdn.microsoft.com/en-us/magazine/mt842510
 
