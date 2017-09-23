@@ -1,3 +1,5 @@
+Asp.net Core 2 Security
+https://channel9.msdn.com/Events/dotnetConf/2017/T324
 EF core performance with queries
 https://cmatskas.com/improve-ef-core-performance-with-compiled-queries/
 
