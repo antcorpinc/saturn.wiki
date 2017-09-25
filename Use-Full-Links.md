@@ -1,3 +1,7 @@
+angular 5 and angular 2. sample
+https://github.com/tomastrajan/angular-ngrx-material-starter
+
+
 asp.net core 2 great speakers dotnet conf
 https://channel9.msdn.com/Events/dotnetConf/2017?sort=status&direction=desc
 
