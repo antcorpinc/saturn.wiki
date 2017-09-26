@@ -1,3 +1,6 @@
+EF core power tools
+https://github.com/ErikEJ/SqlCeToolbox/wiki/EF-Core-Power-Tools
+
 angular 5 and angular 2. sample
 https://github.com/tomastrajan/angular-ngrx-material-starter
 
