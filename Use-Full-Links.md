@@ -45,6 +45,7 @@ https://github.com/IdentityServer/IdentityServer4.Samples
 Identity Server 4 with asp.net core 2 sample
 https://github.com/damienbod/AspNetCoreMvcAngular
 https://elanderson.net/2017/09/identity-server-api-migration-to-asp-net-core-2/
+https://github.com/BenjaminAbt/Samples.AspNetCore-IdentityServer4
 
 
 asp.net core production debugging
