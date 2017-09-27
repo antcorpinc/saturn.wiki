@@ -1,3 +1,6 @@
+asp.net core class libraries
+https://weblog.west-wind.com/posts/2017/Sep/26/A-few-notes-on-creating-Class-Libraries-for-ASPNET-Core
+
 EF core power tools
 https://github.com/ErikEJ/SqlCeToolbox/wiki/EF-Core-Power-Tools
 
