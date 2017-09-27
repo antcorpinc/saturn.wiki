@@ -1,3 +1,6 @@
+AUTO REDIRECT TO AN STS SERVER IN AN ANGULAR APP USING OIDC IMPLICIT FLOW
+https://damienbod.com/2017/09/26/auto-redirect-to-an-sts-server-in-an-angular-app-using-oidc-implicit-flow/
+
 Adding Skype to your web sites
 https://devblog.skype.com/blogs/2017/09/18/skype-web-control-2/
 
