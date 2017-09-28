@@ -1,3 +1,6 @@
+Entity Framework core 2.0
+https://channel9.msdn.com/Events/dotnetConf/2017/T221
+https://github.com/anpete/efdemos/
 AUTO REDIRECT TO AN STS SERVER IN AN ANGULAR APP USING OIDC IMPLICIT FLOW
 https://damienbod.com/2017/09/26/auto-redirect-to-an-sts-server-in-an-angular-app-using-oidc-implicit-flow/
 
