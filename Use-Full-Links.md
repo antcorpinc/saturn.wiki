@@ -1,3 +1,6 @@
+angular 4 with .net core 2
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Angular-and-NET-Core?WT.mc_id=dlvr_twitter_ch9
+
 Entity Framework core 2.0
 https://channel9.msdn.com/Events/dotnetConf/2017/T221
 https://github.com/anpete/efdemos/
