@@ -1,3 +1,8 @@
+How to List All Services Available to an ASP.NET Core App
+https://ardalis.com/how-to-list-all-services-available-to-an-asp-net-core-app
+Devops quickly
+https://www.youtube.com/watch?v=Y2QeKXQ9hao&feature=youtu.be&list=PLqp1ZOYYUSd8-cLwZrfdGtkSgVVJLhRra
+
 angular 4 with .net core 2
 https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Angular-and-NET-Core?WT.mc_id=dlvr_twitter_ch9
 
