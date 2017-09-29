@@ -1,3 +1,7 @@
+
+EntityFramework Core – Add an implementation of IDesignTimeDbContextFactory - Multiple Db Contexts
+https://codingblast.com/entityframework-core-add-implementation-idesigntimedbcontextfactory-multiple-dbcontexts/
+
 How to List All Services Available to an ASP.NET Core App
 https://ardalis.com/how-to-list-all-services-available-to-an-asp-net-core-app
 Devops quickly
