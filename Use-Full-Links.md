@@ -1,3 +1,5 @@
+Unit Testing in asp.net core 2.0
+http://asp.net-hacker.rocks/2017/09/27/testing-aspnetcore.html?utm_source=feedburner&utm_medium=twitter&utm_campaign=Feed%3A+jgutsch+%28ASP.NET+Hacker%29
 
 EntityFramework Core – Add an implementation of IDesignTimeDbContextFactory - Multiple Db Contexts
 https://codingblast.com/entityframework-core-add-implementation-idesigntimedbcontextfactory-multiple-dbcontexts/
