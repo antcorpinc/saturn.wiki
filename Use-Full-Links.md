@@ -1,3 +1,7 @@
+Education Apps
+https://techcrunch.com/2017/09/30/apps-for-helping-with-homework/
+
+
 Building Scheduled task in .net core 2.0
 https://blog.maartenballiauw.be/post/2017/08/01/building-a-scheduled-cache-updater-in-aspnet-core-2.html
 Unit Testing in asp.net core 2.0
