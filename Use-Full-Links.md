@@ -1,3 +1,5 @@
+Building Scheduled task in .net core 2.0
+https://blog.maartenballiauw.be/post/2017/08/01/building-a-scheduled-cache-updater-in-aspnet-core-2.html
 Unit Testing in asp.net core 2.0
 http://asp.net-hacker.rocks/2017/09/27/testing-aspnetcore.html?utm_source=feedburner&utm_medium=twitter&utm_campaign=Feed%3A+jgutsch+%28ASP.NET+Hacker%29
 
