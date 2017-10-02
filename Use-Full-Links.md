@@ -1,3 +1,6 @@
+Complete EF core documentation
+https://docs.microsoft.com/en-us/dotnet/api/?view=efcore-2.0&utm_source=t.co&utm_medium=referral
+
 Swagger and Swashbuckle with asp.net core 2
 https://elanderson.net/2017/10/swagger-and-swashbuckle-with-asp-net-core-2/
 
