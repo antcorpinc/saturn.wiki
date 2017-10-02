@@ -1,3 +1,18 @@
+Swagger and Swashbuckle with asp.net core 2
+https://elanderson.net/2017/10/swagger-and-swashbuckle-with-asp-net-core-2/
+
+
+Entity Framework Core power tools 
+https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
+
+Angular and .net core -- Ed Char
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Angular-and-NET-Core?WT.mc_id=dlvr_twitter_ch9
+
+
+Trackable entities for EF core
+https://blog.tonysneed.com/2017/10/01/trackable-entities-for-ef-core/
+
+
 Education Apps
 https://techcrunch.com/2017/09/30/apps-for-helping-with-homework/
 
