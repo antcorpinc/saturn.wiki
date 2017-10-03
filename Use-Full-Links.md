@@ -1,3 +1,7 @@
+Creating self signed certificate in linux
+https://andrewlock.net/creating-and-trusting-a-self-signed-certificate-on-linux-for-use-in-kestrel-and-asp-net-core/?utm_content=buffer8f2fb&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
+
 Complete EF core documentation
 https://docs.microsoft.com/en-us/dotnet/api/?view=efcore-2.0&utm_source=t.co&utm_medium=referral
 
