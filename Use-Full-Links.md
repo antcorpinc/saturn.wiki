@@ -1,3 +1,6 @@
+json to typescript -useful
+http://json2ts.com/
+
 Creating self signed certificate in linux
 https://andrewlock.net/creating-and-trusting-a-self-signed-certificate-on-linux-for-use-in-kestrel-and-asp-net-core/?utm_content=buffer8f2fb&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
