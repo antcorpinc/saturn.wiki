@@ -101,6 +101,7 @@ https://github.com/damienbod/AspNetCoreMvcAngular
 https://elanderson.net/2017/09/identity-server-api-migration-to-asp-net-core-2/
 https://github.com/BenjaminAbt/Samples.AspNetCore-IdentityServer4
 https://speakerdeck.com/leastprivilege/asp-dot-net-core-2-security-overview
+https://github.com/BenjaminAbt/Samples.AspNetCore-IdentityServer4
 
 asp.net core production debugging
 https://msdn.microsoft.com/en-us/magazine/mt842510
