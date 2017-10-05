@@ -1,3 +1,6 @@
+Plural Sight code for upgraded to asp.net core 2.0 for  Building an Enterprise Application with ASP.NET Core MVC 
+https://github.com/GillCleeren/BethanysPieShop
+
 json to typescript -useful
 http://json2ts.com/
 
