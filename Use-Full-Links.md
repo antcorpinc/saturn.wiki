@@ -154,6 +154,9 @@ https://github.com/damienbod/AspNet5IdentityServerAngularImplicitFlow
 https://www.youtube.com/watch?v=eF2myGRT8bo
 https://www.youtube.com/watch?v=YXdJ2HLAOdE
 https://damienbod.com/2016/10/01/identityserver4-webapi-and-angular2-in-a-single-asp-net-core-project/
+
+https://github.com/scottbrady91/Talks ***Scott Brady
+https://github.com/scottbrady91/Angular4-OidcClientJs-Example ** Scott Brady
 Debugging .net core - at tie 52 mins
 https://www.youtube.com/watch?v=yt8lqei9xyg
 
