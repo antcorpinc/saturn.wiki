@@ -1,3 +1,10 @@
+Encapsulated Collections in Entity Framework Core - Steve Ardalis
+https://ardalis.com/encapsulated-collections-in-entity-framework-core
+
+EF Core logging
+https://blogs.msdn.microsoft.com/dbrowne/2017/09/22/simple-logging-for-ef-core/
+
+
 Plural Sight code for upgraded to asp.net core 2.0 for  Building an Enterprise Application with ASP.NET Core MVC 
 https://github.com/GillCleeren/BethanysPieShop
 
