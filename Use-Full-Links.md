@@ -1,3 +1,6 @@
+Code command cheat sheet
+https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
+
 Free VSTS Git Repositories
 https://www.visualstudio.com/team-services/git/free-private-git-repo/
 VSTS in microsoft
