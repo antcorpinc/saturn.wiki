@@ -1,3 +1,6 @@
+Free public apis for web development - TOdd MOtto
+https://github.com/toddmotto/public-apis
+
 Dynamic forms in angular
 https://juristr.com/blog/2017/10/demystify-dynamic-angular-forms/
 
