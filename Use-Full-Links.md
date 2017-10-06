@@ -1,3 +1,6 @@
+Dynamic forms in angular
+https://juristr.com/blog/2017/10/demystify-dynamic-angular-forms/
+
 Encapsulated Collections in Entity Framework Core - Steve Ardalis
 https://ardalis.com/encapsulated-collections-in-entity-framework-core
 
