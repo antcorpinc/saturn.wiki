@@ -1,3 +1,5 @@
+Using Git repository with VSTS
+https://blogs.msdn.microsoft.com/kenakamu/2017/09/28/git-and-visual-studio-2017-part-1/
 Code command cheat sheet
 https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
 
