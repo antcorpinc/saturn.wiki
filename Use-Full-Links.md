@@ -1,3 +1,5 @@
+unit test ways
+https://ardalis.com/unit-test-naming-convention
 .Net core and .Net standard
 https://t.co/0sfu8Li1Ph
 Using Git repository with VSTS
