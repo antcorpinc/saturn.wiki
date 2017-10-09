@@ -1,3 +1,5 @@
+Identity Server configruation
+https://leastprivilege.com/2017/10/09/new-in-identityserver4-v2-simplified-configuration-behind-load-balancers-or-reverse-proxies/
 unit test ways
 https://ardalis.com/unit-test-naming-convention
 .Net core and .Net standard
