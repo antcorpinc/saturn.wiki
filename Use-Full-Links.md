@@ -1,3 +1,5 @@
+Token based authentication in asp.net core 
+https://dotnetthoughts.net/token-based-authentication-in-aspnet-core/?utm_content=buffer776a1&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 Identity Server configruation
 https://leastprivilege.com/2017/10/09/new-in-identityserver4-v2-simplified-configuration-behind-load-balancers-or-reverse-proxies/
 unit test ways
