@@ -1,3 +1,5 @@
+Sql server and json data
+https://msdn.microsoft.com/en-us/magazine/mt797647.aspx
 SQl Management Studio Version 17.3
 https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms
 
