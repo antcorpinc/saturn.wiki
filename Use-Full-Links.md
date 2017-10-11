@@ -1,3 +1,6 @@
+Self-issuing an IdentityServer4 token in an IdentityServer4 service
+https://www.strathweb.com/2017/10/self-issuing-an-identityserver4-token-in-an-identityserver4-service/
+
 Token based authentication in asp.net core 
 https://dotnetthoughts.net/token-based-authentication-in-aspnet-core/?utm_content=buffer776a1&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 Identity Server configruation
