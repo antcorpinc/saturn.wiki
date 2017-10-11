@@ -1,3 +1,5 @@
+Json and EfCore
+https://www.codeproject.com/Articles/1166099/Entity-Framework-Storing-complex-properties-as-JSO
 Sql server and json data
 https://msdn.microsoft.com/en-us/magazine/mt797647.aspx
 SQl Management Studio Version 17.3
