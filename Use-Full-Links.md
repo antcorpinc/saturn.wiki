@@ -1,3 +1,7 @@
+SQl Management Studio Version 17.3
+https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms
+
+
 Angular Material 
 https://github.com/jelbourn/mix17-cdk-demo
 Git and Visual Studio 2017 
