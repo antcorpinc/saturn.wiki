@@ -1,3 +1,6 @@
+Git and Visual Studio 2017 
+https://blogs.msdn.microsoft.com/kenakamu/2017/09/29/git-and-visual-studio-2017-part-3/
+
 Self-issuing an IdentityServer4 token in an IdentityServer4 service
 https://www.strathweb.com/2017/10/self-issuing-an-identityserver4-token-in-an-identityserver4-service/
 
