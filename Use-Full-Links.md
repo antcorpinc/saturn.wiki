@@ -1,3 +1,9 @@
+Angular Mix ***
+https://www.youtube.com/channel/UCnUpEUN4V3iJxoUximdr6Nw
+
+Angular CDK
+https://www.youtube.com/watch?v=kYDLlfpTLEA
+
 Angular PWA
 http://slides.com/webmax/pwa-angularmix#/
 https://github.com/webmaxru/pwatter/
