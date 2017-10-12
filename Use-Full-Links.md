@@ -1,3 +1,6 @@
+EF Core Power Tools
+https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
+
 Making Payments on the Web
 https://channel9.msdn.com/Events/WebPlatformSummit/Microsoft-Edge-Web-Summit-2017/ES09
 
