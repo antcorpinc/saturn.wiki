@@ -1,3 +1,5 @@
+.Net core continuous integration on Linux
+http://www.codewrecks.com/blog/index.php/2017/09/30/dotnetcore-ci-linux-and-vsts/
 How to Manage Solution Projects using dotnet CLI
 https://ardalis.com/how-to-manage-solution-projects-using-dotnet-cli
 
