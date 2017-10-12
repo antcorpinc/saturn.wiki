@@ -1,3 +1,6 @@
+Making Payments on the Web
+https://channel9.msdn.com/Events/WebPlatformSummit/Microsoft-Edge-Web-Summit-2017/ES09
+
 .Net core continuous integration on Linux
 http://www.codewrecks.com/blog/index.php/2017/09/30/dotnetcore-ci-linux-and-vsts/
 How to Manage Solution Projects using dotnet CLI
