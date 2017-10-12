@@ -1,3 +1,7 @@
+Angular PWA
+http://slides.com/webmax/pwa-angularmix#/
+https://github.com/webmaxru/pwatter/
+
 Json and EfCore
 https://www.codeproject.com/Articles/1166099/Entity-Framework-Storing-complex-properties-as-JSO
 Sql server and json data
