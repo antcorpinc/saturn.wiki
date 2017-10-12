@@ -1,3 +1,6 @@
+How to Manage Solution Projects using dotnet CLI
+https://ardalis.com/how-to-manage-solution-projects-using-dotnet-cli
+
 Angular Mix ***
 https://www.youtube.com/channel/UCnUpEUN4V3iJxoUximdr6Nw
 
