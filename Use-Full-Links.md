@@ -1,3 +1,6 @@
+.Net Architecture
+https://www.microsoft.com/net/learn/architecture
+
 EF Core Power Tools
 https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
 
