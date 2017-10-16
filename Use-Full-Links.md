@@ -1,3 +1,6 @@
+Pass ASP.NET Core Appsettings Values to Angular
+https://elanderson.net/2017/10/pass-asp-net-core-appsettings-values-to-angular/
+
 .Net Architecture
 https://www.microsoft.com/net/learn/architecture
 
@@ -173,6 +176,7 @@ identity server 4 samples
 https://github.com/IdentityServer/IdentityServer4.Samples
 
 Identity Server 4 with asp.net core 2 sample
+https://github.com/elanderson/Angular-Core-IdentityServer
 https://github.com/damienbod/AspNetCoreMvcAngular
 https://elanderson.net/2017/09/identity-server-api-migration-to-asp-net-core-2/
 https://github.com/BenjaminAbt/Samples.AspNetCore-IdentityServer4
