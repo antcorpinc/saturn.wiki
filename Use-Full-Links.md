@@ -1,3 +1,6 @@
+Css tools for VS 2017 Update 5
+http://vsixgallery.com/extension/0020efc9-e999-4e6f-a2b6-604127f480bc/
+
 Automate Testing and Running Apps with dotnet watch
 https://ardalis.com/automate-testing-and-running-apps-with-dotnet-watch
 
