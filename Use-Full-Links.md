@@ -1,3 +1,9 @@
+SECURING AN ANGULAR SIGNALR CLIENT USING JWT TOKENS WITH ASP.NET CORE AND IDENTITYSERVER4
+https://damienbod.com/2017/10/16/securing-an-angular-signalr-client-using-jwt-tokens-with-asp-net-core-and-identityserver4/
+
+Angular Mix Videos
+https://blog.angular.io/the-angular-team-at-angularmix-2d56fd7fde65
+
 Pass ASP.NET Core Appsettings Values to Angular
 https://elanderson.net/2017/10/pass-asp-net-core-appsettings-values-to-angular/
 
