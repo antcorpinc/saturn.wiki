@@ -1,3 +1,6 @@
+Automate Testing and Running Apps with dotnet watch
+https://ardalis.com/automate-testing-and-running-apps-with-dotnet-watch
+
 Installing Additional App Templates for dotnet new
 https://ardalis.com/installing-additional-app-templates-for-dotnet-new
 
