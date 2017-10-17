@@ -1,3 +1,6 @@
+Installing Additional App Templates for dotnet new
+https://ardalis.com/installing-additional-app-templates-for-dotnet-new
+
 SECURING AN ANGULAR SIGNALR CLIENT USING JWT TOKENS WITH ASP.NET CORE AND IDENTITYSERVER4
 https://damienbod.com/2017/10/16/securing-an-angular-signalr-client-using-jwt-tokens-with-asp-net-core-and-identityserver4/
 
