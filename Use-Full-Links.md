@@ -1,3 +1,6 @@
+IdentityServer 4 Architecture
+http://benjii.me/2017/10/identity-server-4-solution-architecture/
+
 Css tools for VS 2017 Update 5
 http://vsixgallery.com/extension/0020efc9-e999-4e6f-a2b6-604127f480bc/
 
