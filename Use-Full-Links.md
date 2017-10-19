@@ -1,7 +1,7 @@
 EFCore documentation ****
 https://docs.microsoft.com/en-us/ef/#pivot=efcore
 https://github.com/aspnet/EntityFramework.Docs/tree/master/samples/core
-
+https://github.com/julielerman/AngularMix2017
 
 Basic authentication in asp.net core 2
 https://github.com/blowdart/idunno.Authentication
