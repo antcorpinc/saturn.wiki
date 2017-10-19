@@ -1,5 +1,6 @@
 EFCore documentation ****
 https://docs.microsoft.com/en-us/ef/#pivot=efcore
+https://github.com/aspnet/EntityFramework.Docs/tree/master/samples/core
 
 
 Basic authentication in asp.net core 2
