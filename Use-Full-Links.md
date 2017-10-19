@@ -1,3 +1,5 @@
+Basic authentication in asp.net core 2
+https://github.com/blowdart/idunno.Authentication
 IdentityServer 4 Architecture
 http://benjii.me/2017/10/identity-server-4-solution-architecture/
 
