@@ -1,3 +1,7 @@
+EFCore documentation ****
+https://docs.microsoft.com/en-us/ef/#pivot=efcore
+
+
 Basic authentication in asp.net core 2
 https://github.com/blowdart/idunno.Authentication
 IdentityServer 4 Architecture
