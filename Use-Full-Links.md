@@ -1,3 +1,6 @@
+Querying JSON Data in SQL Server 2016
+https://visualstudiomagazine.com/articles/2017/10/01/querying-json.aspx
+
 HTML Editor * Scott Hanselman
 https://docs.ckeditor.com/ckeditor5/latest/examples/builds/classic-editor.html
 
