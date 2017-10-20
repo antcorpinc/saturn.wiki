@@ -1,3 +1,6 @@
+Entity Framework Power Tools
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools
+
 Azure for free
 https://blogs.msdn.microsoft.com/dotnet/2017/10/19/experiment-with-azure-for-free/
 EFCore documentation ****
