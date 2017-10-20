@@ -1,3 +1,6 @@
+HTML Editor * Scott Hanselman
+https://docs.ckeditor.com/ckeditor5/latest/examples/builds/classic-editor.html
+
 Entity Framework Power Tools
 https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Power-Tools
 
