@@ -1,3 +1,6 @@
+Referencing Common Values Between Apps/Projects
+https://ardalis.com/referencing-common-values-between-appsprojects
+
 Querying JSON Data in SQL Server 2016
 https://visualstudiomagazine.com/articles/2017/10/01/querying-json.aspx
 
