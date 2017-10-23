@@ -22,6 +22,7 @@ Azure for free
 https://blogs.msdn.microsoft.com/dotnet/2017/10/19/experiment-with-azure-for-free/
 EFCore documentation ****
 https://docs.microsoft.com/en-us/ef/#pivot=efcore
+https://msdn.microsoft.com/en-us/data/jj591583#relationships
 https://github.com/aspnet/EntityFramework.Docs/tree/master/samples/core
 https://github.com/julielerman/AngularMix2017
 
