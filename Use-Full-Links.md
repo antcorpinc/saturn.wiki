@@ -1,3 +1,5 @@
+Usefull Design Patterns
+https://app.pluralsight.com/library/courses/patterns-library/table-of-contents?utm_medium=affiliate&utm_source=1018224
 asp.net core caching
 https://rehansaeed.com/asp-net-core-caching-in-practice/
 
