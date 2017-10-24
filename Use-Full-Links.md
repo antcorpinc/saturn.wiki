@@ -1,3 +1,6 @@
+.NET Core Performance Profiling with Intel® VTune™ Amplifier 2018
+https://blogs.msdn.microsoft.com/dotnet/2017/10/23/net-core-performance-profiling-with-intel-vtune-amplifier-2018/
+
 Implementing Custom Policies in asp.net core
 https://damienbod.com/2017/10/23/implementing-custom-policies-in-asp-net-core-using-the-httpcontext/
 
