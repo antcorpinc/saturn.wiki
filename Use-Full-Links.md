@@ -1,3 +1,6 @@
+Testing Logging in ASPNET Core
+https://ardalis.com/testing-logging-in-aspnet-core
+
 .NET Core Performance Profiling with Intel® VTune™ Amplifier 2018
 https://blogs.msdn.microsoft.com/dotnet/2017/10/23/net-core-performance-profiling-with-intel-vtune-amplifier-2018/
 
