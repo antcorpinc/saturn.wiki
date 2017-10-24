@@ -1,3 +1,7 @@
+Implementing Custom Policies in asp.net core
+https://damienbod.com/2017/10/23/implementing-custom-policies-in-asp-net-core-using-the-httpcontext/
+
+
 Live coding in interview via skype
 https://www.skype.com/en/interviews/
 
