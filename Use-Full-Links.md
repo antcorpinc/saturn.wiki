@@ -1,3 +1,5 @@
+What's New in Entity Framework Core 2.0
+https://channel9.msdn.com/Events/dotnetConf/2017/T221?WT.mc_id=dlvr_twitter_ch9
 Testing Logging in ASPNET Core
 https://ardalis.com/testing-logging-in-aspnet-core
 
