@@ -1,3 +1,7 @@
+Avoid Using Domiain models in API -- Ardalis
+https://ardalis.com/your-api-and-view-models-should-not-reference-domain-models
+
+
 What's New in Entity Framework Core 2.0
 https://channel9.msdn.com/Events/dotnetConf/2017/T221?WT.mc_id=dlvr_twitter_ch9
 Testing Logging in ASPNET Core
