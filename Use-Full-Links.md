@@ -1,3 +1,6 @@
+Angular Dynamic Component Loader
+https://angular.io/guide/dynamic-component-loader
+
 Code Coverage in .net core (Ref ->Donovan Brown Twitter)
 https://github.com/Microsoft/vstest-docs/blob/master/docs/analyze.md
 
