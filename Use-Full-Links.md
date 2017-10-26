@@ -1,3 +1,6 @@
+Code Coverage in .net core (Ref ->Donovan Brown Twitter)
+https://github.com/Microsoft/vstest-docs/blob/master/docs/analyze.md
+
 Avoid Using Domiain models in API -- Ardalis
 https://ardalis.com/your-api-and-view-models-should-not-reference-domain-models
 
