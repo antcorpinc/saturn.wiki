@@ -248,6 +248,7 @@ Angular Connect
 https://www.youtube.com/channel/UCzrskTiT_ObAk3xBkVxMz5g/feed
 
 identity 4 templates for .net core
+https://leastprivilege.com/2017/10/28/templates-for-identityserver4-v2/ ****
 https://leastprivilege.com/2017/04/12/dotnet-new-templates-for-identityserver4/
 identity server with .net core 2.0 documentation
 https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
