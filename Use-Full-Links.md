@@ -255,6 +255,7 @@ https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
 
 identity server 4 samples
 https://github.com/fhrn71/IdentityServer4Demo -- KevinDocx pluralsight course update..
+https://github.com/robisim74/angular-openid-connect-php
 https://github.com/FabianGosebrink/ASPNET-ASPNETCore-Angular-Webpack?utm_content=buffer393e6&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer 
 https://elanderson.net/2017/10/identity-server-deploy-to-azure/
 https://github.com/IdentityServer/IdentityServer4.Samples
