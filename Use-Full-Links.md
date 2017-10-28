@@ -1,3 +1,6 @@
+Sharing Configuration in ASP.NET Core SPA Scenarios
+https://blogs.msdn.microsoft.com/webdev/2017/10/27/sharing-configuration-in-asp-net-core-spa-scenarios/?utm_content=buffer18494&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 Registering Open Generics in ASPNET Core Dependency Injection
 https://ardalis.com/registering-open-generics-in-aspnet-core-dependency-injection
 
