@@ -1,3 +1,6 @@
+https://www.asp.net/
+
+
 Sharing Configuration in ASP.NET Core SPA Scenarios
 https://blogs.msdn.microsoft.com/webdev/2017/10/27/sharing-configuration-in-asp-net-core-spa-scenarios/?utm_content=buffer18494&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
