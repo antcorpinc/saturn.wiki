@@ -1,3 +1,4 @@
+Angular Mix -https://www.youtube.com/watch?v=rKbY1t39dHU&feature=youtu.be
 Angular Dynamic Component Loader
 https://angular.io/guide/dynamic-component-loader
 
