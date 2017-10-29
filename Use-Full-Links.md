@@ -57,6 +57,9 @@ https://docs.microsoft.com/en-us/ef/#pivot=efcore
 https://msdn.microsoft.com/en-us/data/jj591583#relationships
 https://github.com/aspnet/EntityFramework.Docs/tree/master/samples/core
 https://github.com/julielerman/AngularMix2017
+Repository and UOW implementation in EFCore
+https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/advanced
+https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/getting-started-with-ef-5-using-mvc-4/implementing-the-repository-and-unit-of-work-patterns-in-an-asp-net-mvc-application
 
 Basic authentication in asp.net core 2
 https://github.com/blowdart/idunno.Authentication
