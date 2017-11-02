@@ -1,3 +1,6 @@
+Localization in asp.net core
+https://damienbod.com/2017/11/01/shared-localization-in-asp-net-core-mvc/
+
 Introducing API Analyzer
 https://blogs.msdn.microsoft.com/dotnet/2017/10/31/introducing-api-analyzer/
 
