@@ -1,3 +1,6 @@
+Dev Intersection 2017 - Check in youtube
+
+
 Localization in asp.net core
 https://damienbod.com/2017/11/01/shared-localization-in-asp-net-core-mvc/
 
