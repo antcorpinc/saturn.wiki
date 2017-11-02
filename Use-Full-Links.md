@@ -269,6 +269,7 @@ https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
 
 identity server 4 samples
 https://www.scottbrady91.com/Identity-Server/Getting-Started-with-IdentityServer-4
+https://www.scottbrady91.com/OpenID-Connect/Silent-Refresh-Refreshing-Access-Tokens-when-using-the-Implicit-Flow
 https://github.com/scottbrady91/IdentityServer4-Example -- UPdated to use .net core 2.0
 https://github.com/fhrn71/IdentityServer4Demo -- KevinDocx pluralsight course update..
 https://github.com/robisim74/angular-openid-connect-php
