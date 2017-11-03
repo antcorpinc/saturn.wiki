@@ -1,3 +1,5 @@
+C# 7.1
+https://blogs.msdn.microsoft.com/dotnet/2017/10/31/welcome-to-c-7-1/
 Dev Intersection 2017 - Check in youtube
 
 
