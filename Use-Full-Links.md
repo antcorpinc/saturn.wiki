@@ -1,3 +1,5 @@
+Core 2.0 performance
+https://www.ageofascent.com/2017/11/05/perfromance-dotnet-core-2-corestart-conference/
 UNit TEstting in asp.net core 
 https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test
 
