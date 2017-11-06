@@ -1,3 +1,6 @@
+Multiple Projects in Visual Studio
+https://ardalis.com/how-to-start-multiple-projects-in-visual-studio
+
 Core 2.0 performance
 https://www.ageofascent.com/2017/11/05/perfromance-dotnet-core-2-corestart-conference/
 UNit TEstting in asp.net core 
