@@ -1,3 +1,7 @@
+UNit TEstting in asp.net core 
+https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test
+
+
 gitignore
 https://ardalis.com/how-to-make-git-forget-tracked-files-in-gitignore
 C# 7.1
