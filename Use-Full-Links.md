@@ -1,3 +1,5 @@
+Identity 4 localization
+https://damienbod.com/2017/11/06/identityserver4-localization-with-the-oidc-implicit-flow/
 Multiple Projects in Visual Studio
 https://ardalis.com/how-to-start-multiple-projects-in-visual-studio
 
