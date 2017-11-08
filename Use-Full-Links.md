@@ -1,3 +1,6 @@
+Dev Intersection videos ***
+https://channel9.msdn.com/Events/DEVintersection/DEVintersection-2017-Las-Vegas/GB006
+
 angular material
 https://github.com/DevVersion/ac-material-workshop
 Identity 4 localization
