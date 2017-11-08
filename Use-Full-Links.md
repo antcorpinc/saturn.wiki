@@ -1,3 +1,5 @@
+angular material
+https://github.com/DevVersion/ac-material-workshop
 Identity 4 localization
 https://damienbod.com/2017/11/06/identityserver4-localization-with-the-oidc-implicit-flow/
 Multiple Projects in Visual Studio
