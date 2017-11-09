@@ -1,3 +1,5 @@
+Dependency Injection - Miguel Castro
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Dependency-Injection
 Dev Intersection videos ***
 https://channel9.msdn.com/Events/DEVintersection/DEVintersection-2017-Las-Vegas/GB006
 
