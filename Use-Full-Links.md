@@ -1,3 +1,6 @@
+Real World Design Patterns(***Steve ardalis)
+https://www.youtube.com/watch?v=MpRQcCVZu14
+
 Dependency Injection - Miguel Castro
 https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Dependency-Injection
 Dev Intersection videos ***
