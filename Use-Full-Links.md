@@ -1,3 +1,5 @@
+EF Core 2.0
+https://channel9.msdn.com/Events/DEVintersection/DEVintersection-2017-Las-Vegas/GB002
 Elastic Search Kibana in .net core
 https://carlos.mendible.com/2017/05/30/start_with_elasticsearch_kibana_and_aspnet_core/
 
