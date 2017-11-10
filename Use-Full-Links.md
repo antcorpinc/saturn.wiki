@@ -1,3 +1,6 @@
+angular connect 2017 ***
+https://www.youtube.com/watch?v=Rt38N-Uek0s&feature=youtu.be&t=4677
+
 EF Core 2.0
 https://channel9.msdn.com/Events/DEVintersection/DEVintersection-2017-Las-Vegas/GB002
 Elastic Search Kibana in .net core
