@@ -1,3 +1,5 @@
+Building the Object Model You Want with Entity Framework
+https://visualstudiomagazine.com/articles/2017/10/01/entity-framework.aspx
 angular connect 2017 ***
 https://www.youtube.com/watch?v=Rt38N-Uek0s&feature=youtu.be&t=4677
 
