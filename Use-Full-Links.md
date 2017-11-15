@@ -1,3 +1,7 @@
+Angular 5 performance
+http://blog.mgechev.com/2017/11/11/faster-angular-applications-onpush-change-detection-immutable-part-1/
+Angular 5 snippets for Code - John Papa
+https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2
 Converting Int to String in C#
 https://www.youtube.com/watch?v=sBYfIpECQec
 
