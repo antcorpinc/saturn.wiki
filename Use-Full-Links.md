@@ -313,6 +313,8 @@ identity server with .net core 2.0 documentation
 https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
 
 identity server 4 samples
+Identity Server with Asp.net Identity
+https://github.com/IdentityServer/IdentityServer4.Samples/tree/release/Quickstarts/6_AspNetIdentity
 https://github.com/damienbod/AspNet5IdentityServerAngularImplicitFlow
 https://www.scottbrady91.com/Identity-Server/Getting-Started-with-IdentityServer-4
 https://www.scottbrady91.com/OpenID-Connect/Silent-Refresh-Refreshing-Access-Tokens-when-using-the-Implicit-Flow
