@@ -1,3 +1,7 @@
+Angular cli schema file to see things you can control in angular cli
+https://github.com/angular/angular-cli/blob/master/packages/@angular/cli/lib/config/schema.json#L501
+
+
 Building the Object Model You Want with Entity Framework
 https://visualstudiomagazine.com/articles/2017/10/01/entity-framework.aspx
 angular connect 2017 ***
