@@ -1,3 +1,6 @@
+Converting Int to String in C#
+https://www.youtube.com/watch?v=sBYfIpECQec
+
 Creating Dialogs with Angular Material
 https://blog.thoughtram.io/angular/2017/11/13/easy-dialogs-with-angular-material.html
 
