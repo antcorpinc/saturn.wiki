@@ -1,3 +1,6 @@
+Creating Dialogs with Angular Material
+https://blog.thoughtram.io/angular/2017/11/13/easy-dialogs-with-angular-material.html
+
 Angular cli schema file to see things you can control in angular cli
 https://github.com/angular/angular-cli/blob/master/packages/@angular/cli/lib/config/schema.json#L501
 
