@@ -317,6 +317,8 @@ identity server with .net core 2.0 documentation
 https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
 
 identity server 4 samples
+MIssing Claims in Identity Server 4 -- Lease Provilege ***
+https://leastprivilege.com/2017/11/15/missing-claims-in-the-asp-net-core-2-openid-connect-handler/
 Identity Server with Asp.net Identity
 https://github.com/IdentityServer/IdentityServer4.Samples/tree/release/Quickstarts/6_AspNetIdentity
 https://github.com/damienbod/AspNet5IdentityServerAngularImplicitFlow
