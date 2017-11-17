@@ -1,3 +1,5 @@
+C# 7 new features - Filip Ekberg
+https://github.com/fekberg/What-is-New-in-CSharp
 Visual Studio 2017 Features
 https://channel9.msdn.com/Events/Connect/2017/T217
 Angular 5 performance
