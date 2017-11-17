@@ -1,3 +1,7 @@
+Configuration in asp.net core 2.0
+https://andrewlock.net/how-to-use-the-ioptions-pattern-for-configuration-in-asp-net-core-rc2/
+https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration?tabs=basicconfiguration
+
 C# 7 new features - Filip Ekberg
 https://github.com/fekberg/What-is-New-in-CSharp
 Visual Studio 2017 Features
