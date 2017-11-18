@@ -1,3 +1,7 @@
+Angular and CLI - Dev Intersection - Rick Starwl ****
+https://weblog.west-wind.com/posts/2017/Nov/08/Dev-Intersection-2017-Session-Slides-and-Samples-Posted
+
+
 Configuration in asp.net core 2.0
 https://andrewlock.net/how-to-use-the-ioptions-pattern-for-configuration-in-asp-net-core-rc2/
 https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration?tabs=basicconfiguration
