@@ -1,3 +1,5 @@
+C# 7.2 - nderstanding span
+https://channel9.msdn.com/Events/Connect/2017/T125?utm_source=jeliknes&utm_medium=twitter&WT.mc_id=link-twitter-jeliknes
 Prime NG 5.0 angular components
 https://www.primefaces.org/primeng-5-0-0-released/
 vs2017 improving load times
