@@ -1,3 +1,6 @@
+vs2017 improving load times
+https://blogs.msdn.microsoft.com/visualstudio/2017/11/20/large-c-and-vb-solutions-load-significantly-faster-in-15-5-update/?utm_content=buffer1d745&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 Angular and CLI - Dev Intersection - Rick Starwl ****
 https://weblog.west-wind.com/posts/2017/Nov/08/Dev-Intersection-2017-Session-Slides-and-Samples-Posted
 
