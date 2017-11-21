@@ -1,3 +1,5 @@
+Prime NG 5.0 angular components
+https://www.primefaces.org/primeng-5-0-0-released/
 vs2017 improving load times
 https://blogs.msdn.microsoft.com/visualstudio/2017/11/20/large-c-and-vb-solutions-load-significantly-faster-in-15-5-update/?utm_content=buffer1d745&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
