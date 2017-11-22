@@ -1,3 +1,6 @@
+Auditing in Efcore and Sql Server
+http://blog.bennymichielsen.be/2017/11/21/auditing-with-ef-core-and-sql-server-part-2-triggers-and-sp_set_session_context/
+
 Background tasks in .net core 2.0
 https://blogs.msdn.microsoft.com/cesardelatorre/2017/11/18/implementing-background-tasks-in-microservices-with-ihostedservice-and-the-backgroundservice-class-net-core-2-x/
 static code analysys
