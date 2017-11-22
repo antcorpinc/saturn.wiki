@@ -1,3 +1,5 @@
+Background tasks in .net core 2.0
+https://blogs.msdn.microsoft.com/cesardelatorre/2017/11/18/implementing-background-tasks-in-microservices-with-ihostedservice-and-the-backgroundservice-class-net-core-2-x/
 static code analysys
 https://ardalis.com/static-code-analysis-and-quality-metrics
 C# 7.2 - nderstanding span
