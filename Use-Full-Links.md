@@ -1,3 +1,7 @@
+The State of C# - Filip Ekberg
+https://vimeo.com/243227675
+
+
 Auditing in Efcore and Sql Server
 http://blog.bennymichielsen.be/2017/11/21/auditing-with-ef-core-and-sql-server-part-2-triggers-and-sp_set_session_context/
 
