@@ -1,3 +1,6 @@
+Creating and trusting a self-signed certificate on Linux for use in Kestrel and ASP.NET Core
+https://andrewlock.net/creating-and-trusting-a-self-signed-certificate-on-linux-for-use-in-kestrel-and-asp-net-core/?utm_content=bufferd4b43&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 The State of C# - Filip Ekberg
 https://vimeo.com/243227675
 
