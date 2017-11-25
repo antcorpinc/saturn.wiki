@@ -1,3 +1,5 @@
+Schemas in EFCore
+http://www.learnentityframeworkcore.com/configuration/data-annotation-attributes/table-attribute
 EF core 2.0
 https://channel9.msdn.com/Events/Connect/2017/E116
 
