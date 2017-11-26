@@ -1,3 +1,5 @@
+Group Your Constants and Enums
+https://ardalis.com/group-your-constants-and-enums
 Schemas in EFCore
 http://www.learnentityframeworkcore.com/configuration/data-annotation-attributes/table-attribute
 EF core 2.0
