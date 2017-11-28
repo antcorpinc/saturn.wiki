@@ -1,3 +1,6 @@
+John Papa - Key note on Angular
+https://visualstudiomagazine.com/articles/2017/11/20/deploy-angular-app.aspx
+
 Choosing Javascript Library
 https://blog.codewithdan.com/2017/11/24/choosing-the-right-javascript-library-framework-for-your-application/
 Group Your Constants and Enums
