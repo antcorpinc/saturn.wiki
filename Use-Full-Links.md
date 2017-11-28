@@ -1,3 +1,5 @@
+Automate Testing and Running Apps with dotnet watch
+https://ardalis.com/automate-testing-and-running-apps-with-dotnet-watch
 John Papa - Key note on Angular
 https://visualstudiomagazine.com/articles/2017/11/20/deploy-angular-app.aspx
 
