@@ -1,3 +1,5 @@
+EF Core power tools
+https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
 Automate Testing and Running Apps with dotnet watch
 https://ardalis.com/automate-testing-and-running-apps-with-dotnet-watch
 John Papa - Key note on Angular
