@@ -1,3 +1,5 @@
+Choosing Javascript Library
+https://blog.codewithdan.com/2017/11/24/choosing-the-right-javascript-library-framework-for-your-application/
 Group Your Constants and Enums
 https://ardalis.com/group-your-constants-and-enums
 Schemas in EFCore
