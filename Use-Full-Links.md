@@ -1,3 +1,7 @@
+ASp.net core by dino esposito *****
+https://github.com/despos/ProgCore
+
+
 asp.net core intermediate -- https://mva.microsoft.com/en-US/training-courses/aspnet-core-intermediate-18154?l=Lr2Zz0beE_7111787171
 EF Core power tools
 https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
