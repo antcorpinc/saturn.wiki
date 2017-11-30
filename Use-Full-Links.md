@@ -1,3 +1,5 @@
+Introducing Nullable Reference Types in C#
+https://blogs.msdn.microsoft.com/dotnet/2017/11/15/nullable-reference-types-in-csharp/
 Find Debug Assemblies using Glimpse
 https://ardalis.com/find-debug-assemblies-using-glimpse
 Configuring HTTPS in ASP.NET Core across different platforms
