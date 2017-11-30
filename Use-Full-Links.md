@@ -1,3 +1,6 @@
+Nullable reference
+https://blogs.msdn.microsoft.com/dotnet/2017/11/15/nullable-reference-types-in-csharp/
+
 Introducing Nullable Reference Types in C#
 https://blogs.msdn.microsoft.com/dotnet/2017/11/15/nullable-reference-types-in-csharp/
 Find Debug Assemblies using Glimpse
