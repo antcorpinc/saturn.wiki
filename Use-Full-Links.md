@@ -1,3 +1,6 @@
+JavaScript Date Tips
+https://ardalis.com/javascript-date-tips
+
 Nullable reference
 https://blogs.msdn.microsoft.com/dotnet/2017/11/15/nullable-reference-types-in-csharp/
 
