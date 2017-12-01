@@ -1,3 +1,6 @@
+Favor Privileges over Role Checks
+https://ardalis.com/favor-privileges-over-role-checks
+
 Working around the lack of dynamic DbProviderFactory loading in .NET Core
 https://weblog.west-wind.com/posts/2017/Nov/27/Working-around-the-lack-of-dynamic-DbProviderFactory-loading-in-NET-Core
 CRUD operations in Angular with ASP.NET Core and HATEOAS
