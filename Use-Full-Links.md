@@ -1,3 +1,5 @@
+Debugging ASP Core on Linux with Visual Studio 2017
+https://blogs.msdn.microsoft.com/premier_developer/2017/11/10/debugging-asp-core-on-linux-with-visual-studio-2017/?utm_source=t.co&utm_medium=referral
 Favor Privileges over Role Checks
 https://ardalis.com/favor-privileges-over-role-checks
 
