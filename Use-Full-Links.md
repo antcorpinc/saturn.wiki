@@ -1,3 +1,5 @@
+Working around the lack of dynamic DbProviderFactory loading in .NET Core
+https://weblog.west-wind.com/posts/2017/Nov/27/Working-around-the-lack-of-dynamic-DbProviderFactory-loading-in-NET-Core
 CRUD operations in Angular with ASP.NET Core and HATEOAS
 https://offering.solutions/blog/articles/2017/11/29/crud-operations-angular-with-aspnetcore-hateoas/?utm_content=bufferdd29b&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 JavaScript Date Tips
