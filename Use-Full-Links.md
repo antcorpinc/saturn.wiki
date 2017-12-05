@@ -395,7 +395,7 @@ https://leastprivilege.com/2017/10/28/templates-for-identityserver4-v2/ ****
 https://leastprivilege.com/2017/04/12/dotnet-new-templates-for-identityserver4/
 identity server with .net core 2.0 documentation
 https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
-
+https://speakerdeck.com/leastprivilege/unifying-authentication-and-delegated-api-access-with-openid-connect-and-oauth2
 identity server 4 samples
 MIssing Claims in Identity Server 4 -- Lease Provilege ***
 https://leastprivilege.com/2017/11/15/missing-claims-in-the-asp-net-core-2-openid-connect-handler/
