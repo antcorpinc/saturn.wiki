@@ -1,3 +1,5 @@
+Logging and Using Services in Startup in ASPNET Core Apps
+https://ardalis.com/logging-and-using-services-in-startup-in-aspnet-core-apps
 Linq Join with Lambda syntax
 https://stackoverflow.com/questions/3217669/how-to-do-a-join-in-linq-to-sql-with-method-syntax
 Debugging ASP Core on Linux with Visual Studio 2017
