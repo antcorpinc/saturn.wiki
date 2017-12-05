@@ -1,3 +1,6 @@
+ASP.NET Core Gotchas – No. 1
+https://www.stevejgordon.co.uk/asp-net-core-gotchas-number-1
+
 Logging and Using Services in Startup in ASPNET Core Apps
 https://ardalis.com/logging-and-using-services-in-startup-in-aspnet-core-apps
 Linq Join with Lambda syntax
