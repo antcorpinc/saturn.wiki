@@ -1,3 +1,5 @@
+Linq Join with Lambda syntax
+https://stackoverflow.com/questions/3217669/how-to-do-a-join-in-linq-to-sql-with-method-syntax
 Debugging ASP Core on Linux with Visual Studio 2017
 https://blogs.msdn.microsoft.com/premier_developer/2017/11/10/debugging-asp-core-on-linux-with-visual-studio-2017/?utm_source=t.co&utm_medium=referral
 Favor Privileges over Role Checks
