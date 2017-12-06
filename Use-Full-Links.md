@@ -1,3 +1,5 @@
+Usefull asp.net core and angular links
+https://www.one-tab.com/page/ZaBRdZZhTT2YxrFJzpIWHA
 ASP.NET Core Gotchas – No. 1
 https://www.stevejgordon.co.uk/asp-net-core-gotchas-number-1
 
