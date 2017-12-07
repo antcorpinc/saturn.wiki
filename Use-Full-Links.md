@@ -1,3 +1,8 @@
+Angular Gotchas
+https://angular.io/guide/ngmodule-faq#q-why-bad
+https://angular.io/guide/ngmodule-faq
+https://angular.io/guide/ngmodule#no-shared-module-providers
+https://angular.io/guide/ngmodule-faq#q-reimport
 Angular 5.1 release 
 https://blog.angular.io/angular-5-1-more-now-available-27d372f5eb4e
 Testing in .Net Core using Nnit
