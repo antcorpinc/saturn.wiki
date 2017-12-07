@@ -1,3 +1,5 @@
+Testing in .Net Core using Nnit
+https://docs.microsoft.com/en-us/dotnet/core/testing/?utm_content=buffer2192f&utm_medium=social&utm_source=twitter.com
 Learning asp.net core from experts
 Beginner - https://mva.microsoft.com/en-us/training-courses/aspnet-core-beginner-18153
 Intermediate - https://mva.microsoft.com/en-us/training-courses/aspnet-core-intermediate-18154?l=Lr2Zz0beE_7111787171
