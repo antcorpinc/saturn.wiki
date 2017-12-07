@@ -1,3 +1,5 @@
+Angular 5.1 release 
+https://blog.angular.io/angular-5-1-more-now-available-27d372f5eb4e
 Testing in .Net Core using Nnit
 https://docs.microsoft.com/en-us/dotnet/core/testing/?utm_content=buffer2192f&utm_medium=social&utm_source=twitter.com
 Learning asp.net core from experts
