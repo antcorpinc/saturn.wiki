@@ -1,3 +1,5 @@
+.net core utilities for apps
+https://www.hanselman.com/blog/WritingSmarterCrossplatformNETCoreAppsWithTheAPIAnalyzerAndWindowsCompatibilityPack.aspx
 Logging in EF
 https://ardalis.com/logging-in-entity-framework
 
