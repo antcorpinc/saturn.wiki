@@ -1,3 +1,9 @@
+Learning asp.net core from experts
+Beginner - https://mva.microsoft.com/en-us/training-courses/aspnet-core-beginner-18153
+Intermediate - https://mva.microsoft.com/en-us/training-courses/aspnet-core-intermediate-18154?l=Lr2Zz0beE_7111787171
+Advanced - https://mva.microsoft.com/en-us/training-courses/aspnet-core-advanced-18155?l=Rw9sqs7dE_7011787171
+
+
 .net core utilities for apps
 https://www.hanselman.com/blog/WritingSmarterCrossplatformNETCoreAppsWithTheAPIAnalyzerAndWindowsCompatibilityPack.aspx
 Logging in EF
