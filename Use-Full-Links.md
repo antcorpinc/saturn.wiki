@@ -1,3 +1,6 @@
+Adding Migration Tools in VS 2017 - Enterprise Edition
+Visual Studio Toolbox: Database DevOps with Redgate ReadyRoll
+
 Testing ASP.NET Core MVC web apps in-memory
 https://blogs.msdn.microsoft.com/webdev/2017/12/07/testing-asp-net-core-mvc-web-apps-in-memory/
 Angular Gotchas
