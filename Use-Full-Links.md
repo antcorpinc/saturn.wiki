@@ -1,3 +1,10 @@
+Adding multiple headersin httpclient - angular
+https://stackoverflow.com/questions/44671112/angular-2-4-how-to-add-multiple-headers-to-http-post
+this.httpClient.post(url, body, {
+      headers: new HttpHeaders().set('Authorization', 'Bearer ' + this.getAuthAccessToken())
+      .set('Content-Type', 'application/json') 
+    })
+
 Adding Migration Tools in VS 2017 - Enterprise Edition
 Visual Studio Toolbox: Database DevOps with Redgate ReadyRoll
 
