@@ -1,3 +1,6 @@
+Avoid lazy loading in Web Apps
+https://ardalis.com/avoid-lazy-loading-entities-in-asp-net-applications
+
 Adding multiple headersin httpclient - angular
 https://stackoverflow.com/questions/44671112/angular-2-4-how-to-add-multiple-headers-to-http-post
 this.httpClient.post(url, body, {
