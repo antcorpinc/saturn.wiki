@@ -1,3 +1,6 @@
+Specifying API Routes in ASPNET Core
+https://ardalis.com/specifying-api-routes-in-aspnet-core
+
 Avoid lazy loading in Web Apps
 https://ardalis.com/avoid-lazy-loading-entities-in-asp-net-applications
 
