@@ -1,3 +1,5 @@
+Progressive web app in angular(PWA)
+https://www.youtube.com/watch?v=wFjw0DM1ui4
 Specifying API Routes in ASPNET Core
 https://ardalis.com/specifying-api-routes-in-aspnet-core
 
