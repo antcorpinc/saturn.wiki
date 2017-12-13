@@ -1,3 +1,6 @@
+Encapsulated Collections in Entity Framework Core
+https://ardalis.com/encapsulated-collections-in-entity-framework-core
+
 await vs return await
 https://jakearchibald.com/2017/await-vs-return-vs-return-await/
 Difference between array and map in javascript
