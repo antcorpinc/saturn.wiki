@@ -1,3 +1,6 @@
+Easy Configuration Binding in ASP.NET Core - revisited
+https://weblog.west-wind.com/posts/2017/Dec/12/Easy-Configuration-Binding-in-ASPNET-Core-revisited
+
 Encapsulated Collections in Entity Framework Core
 https://ardalis.com/encapsulated-collections-in-entity-framework-core
 
