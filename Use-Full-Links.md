@@ -1,3 +1,6 @@
+New REST Client Test Tool
+https://insomnia.rest/?utm_content=bufferd23bb&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+
 Five RESTFul Web Design Patterns Implemented in ASP.NET Core 2.0 Part 4: Optimistic Concurrency
 https://blog.jeremylikness.com/5-rest-api-designs-in-dot-net-core-4-8ac863e961e4?WT.mc_id=link-twitter-jeliknes
 Recursive Tree using Angular + TYpescript
