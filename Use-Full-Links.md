@@ -461,6 +461,9 @@ identity server with .net core 2.0 documentation
 https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
 https://speakerdeck.com/leastprivilege/unifying-authentication-and-delegated-api-access-with-openid-connect-and-oauth2
 identity server 4 samples
+https://blogs.msdn.microsoft.com/webdev/2017/01/23/asp-net-core-authentication-with-identityserver4/
+and the sample msdn sample for the above
+https://github.com/mjrousos/IdentityServer4Authentication
 MIssing Claims in Identity Server 4 -- Lease Provilege ***
 https://leastprivilege.com/2017/11/15/missing-claims-in-the-asp-net-core-2-openid-connect-handler/
 Identity Server with Asp.net Identity
