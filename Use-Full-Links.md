@@ -1,3 +1,5 @@
+Five RESTFul Web Design Patterns Implemented in ASP.NET Core 2.0 Part 4: Optimistic Concurrency
+https://blog.jeremylikness.com/5-rest-api-designs-in-dot-net-core-4-8ac863e961e4?WT.mc_id=link-twitter-jeliknes
 Recursive Tree using Angular + TYpescript
 http://www.c-sharpcorner.com/article/recursive-tree-view-using-angular-2-and-typescript-till-nth-level-depth/
 
