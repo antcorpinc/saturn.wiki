@@ -1,3 +1,5 @@
+Using in-memory databases for unit testing EF Core applications
+http://www.thereformedprogrammer.net/using-in-memory-databases-for-unit-testing-ef-core-applications/
 New REST Client Test Tool
 https://insomnia.rest/?utm_content=bufferd23bb&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 
