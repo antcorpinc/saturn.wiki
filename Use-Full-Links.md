@@ -1,3 +1,6 @@
+
+Pushing Real-Time Data to an Angular Service using Web Sockets
+https://blog.codewithdan.com/2017/11/07/pushing-real-time-data-to-an-angular-service-using-web-sockets/
 Unit Test Naming Convention
 https://ardalis.com/unit-test-naming-convention
 Using in-memory databases for unit testing EF Core applications
