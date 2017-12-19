@@ -1,4 +1,5 @@
-
+How to become master writing C# code
+https://medium.com/@ardalis/how-to-become-master-writing-c-code-8f5153016687
 Pushing Real-Time Data to an Angular Service using Web Sockets
 https://blog.codewithdan.com/2017/11/07/pushing-real-time-data-to-an-angular-service-using-web-sockets/
 Unit Test Naming Convention
