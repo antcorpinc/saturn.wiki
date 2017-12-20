@@ -1,3 +1,6 @@
+Rxjs ***
+https://medium.com/@tomastrajan/practical-rxjs-in-the-wild-requests-with-concatmap-vs-mergemap-vs-forkjoin-11e5b2efe293
+
 How to become master writing C# code
 https://medium.com/@ardalis/how-to-become-master-writing-c-code-8f5153016687
 Pushing Real-Time Data to an Angular Service using Web Sockets
