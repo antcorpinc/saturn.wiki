@@ -1,3 +1,5 @@
+Json to C# classes conversion in VS
+https://www.matthewproctor.com/json-to-c-sharp-class-using-paste-special/
 Rxjs ***
 https://medium.com/@tomastrajan/practical-rxjs-in-the-wild-requests-with-concatmap-vs-mergemap-vs-forkjoin-11e5b2efe293
 
