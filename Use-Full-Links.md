@@ -1,3 +1,6 @@
+
+Reverse Engineering Existing Databases in Entity Framework Core 2
+https://wildermuth.com/2017/12/20/Reverse-Engineering-Existing-Databases-in-Entity-Framework-Core-2
 Configuring ASPNET Core Apps with WebHostBuilder
 https://ardalis.com/configuring-aspnet-core-apps-with-webhostbuilder
 Simple Charting From Text
