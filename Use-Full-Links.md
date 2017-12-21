@@ -1,3 +1,5 @@
+Configuring ASPNET Core Apps with WebHostBuilder
+https://ardalis.com/configuring-aspnet-core-apps-with-webhostbuilder
 Simple Charting From Text
 http://mailchi.mp/ardalis/dev-tip-1272449
 Json to C# classes conversion in VS
