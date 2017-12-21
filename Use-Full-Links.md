@@ -1,3 +1,5 @@
+Simple Charting From Text
+http://mailchi.mp/ardalis/dev-tip-1272449
 Json to C# classes conversion in VS
 https://www.matthewproctor.com/json-to-c-sharp-class-using-paste-special/
 Rxjs ***
