@@ -1,3 +1,5 @@
+Adding Attributes to Generated Classes
+https://ardalis.com/adding-attributes-to-generated-classes
 Reverse engineer angular app
 https://github.com/mgechev/ngrev
 Reverse Engineering Existing Databases in Entity Framework Core 2
