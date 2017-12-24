@@ -1,3 +1,6 @@
+Installing Additional App Templates for dotnet new
+https://ardalis.com/installing-additional-app-templates-for-dotnet-new
+
 Adding Attributes to Generated Classes
 https://ardalis.com/adding-attributes-to-generated-classes
 Reverse engineer angular app
