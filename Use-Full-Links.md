@@ -1,3 +1,5 @@
+Storing JSON documents in SQL Database
+https://blogs.msdn.microsoft.com/sqlserverstorageengine/2017/12/19/storing-json-documents-in-sql-database/
 Installing Additional App Templates for dotnet new
 https://ardalis.com/installing-additional-app-templates-for-dotnet-new
 
