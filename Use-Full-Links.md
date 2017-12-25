@@ -1,3 +1,5 @@
+7 Angular Tools That You Should Consider
+http://blog.mgechev.com/2017/04/23/angular-tooling-codelyzer-angular-cli-ngrev/
 Storing JSON documents in SQL Database
 https://blogs.msdn.microsoft.com/sqlserverstorageengine/2017/12/19/storing-json-documents-in-sql-database/
 Installing Additional App Templates for dotnet new
