@@ -1,3 +1,5 @@
+angular 5 template in vs 2017
+https://neelbhatt40.wordpress.com/2017/12/21/create-angular-5-application-using-net-core-2-0-template-in-visual-studio-2017/
 Serverless Doorbell — Ring.com and Azure Functions (Part 3)
 https://medium.com/@jeffhollan/serverless-doorbell-ring-com-and-azure-functions-part-3-7e865f28a1f
 7 Angular Tools That You Should Consider
