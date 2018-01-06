@@ -1,3 +1,5 @@
+The Secret to Running EF Core 2.0 Migrations from a NET Core or NET Standard Class Library
+http://thedatafarm.com/data-access/the-secret-to-running-ef-core-2-0-migrations-from-a-net-core-or-net-standard-class-library/
 angular 5 template in vs 2017
 https://neelbhatt40.wordpress.com/2017/12/21/create-angular-5-application-using-net-core-2-0-template-in-visual-studio-2017/
 Serverless Doorbell — Ring.com and Azure Functions (Part 3)
