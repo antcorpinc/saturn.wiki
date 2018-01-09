@@ -1,3 +1,6 @@
+Deploying angular
+https://devchat.tv/adv-in-angular/aia-167-deploying-angular
+
 RxJS — Reduce Angular app bundle size using lettable operators by Ashwin Sureshkumar
 https://hackernoon.com/rxjs-reduce-bundle-size-using-lettable-operators-418307295e85
 The Secret to Running EF Core 2.0 Migrations from a NET Core or NET Standard Class Library
