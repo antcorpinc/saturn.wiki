@@ -1,3 +1,5 @@
+RxJS — Reduce Angular app bundle size using lettable operators by Ashwin Sureshkumar
+https://hackernoon.com/rxjs-reduce-bundle-size-using-lettable-operators-418307295e85
 The Secret to Running EF Core 2.0 Migrations from a NET Core or NET Standard Class Library
 http://thedatafarm.com/data-access/the-secret-to-running-ef-core-2-0-migrations-from-a-net-core-or-net-standard-class-library/
 angular 5 template in vs 2017
