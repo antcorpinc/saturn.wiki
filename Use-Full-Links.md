@@ -1,3 +1,5 @@
+Running EF migrations
+https://wildermuth.com/2018/01/10/Re-thinking-Running-Migrations-and-Seeding-in-ASP-NET-Core-2-0
 Prefer Custom exceptions to Framework Exceptions
 https://ardalis.com/prefer-custom-exceptions-to-framework-exceptions
 Deploying angular
