@@ -1,3 +1,5 @@
+Prefer Custom exceptions to Framework Exceptions
+https://ardalis.com/prefer-custom-exceptions-to-framework-exceptions
 Deploying angular
 https://devchat.tv/adv-in-angular/aia-167-deploying-angular
 
