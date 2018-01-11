@@ -1,3 +1,5 @@
+Date time in .net
+https://docs.microsoft.com/en-us/dotnet/api/system.datetime?view=netframework-4.7.1
 Running EF migrations
 https://wildermuth.com/2018/01/10/Re-thinking-Running-Migrations-and-Seeding-in-ASP-NET-Core-2-0
 Prefer Custom exceptions to Framework Exceptions
