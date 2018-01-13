@@ -1,3 +1,5 @@
+Building a Cached Repository using the Strategy Design Pattern
+https://ardalis.com/building-a-cachedrepository-via-strategy-pattern
 how-to-make-git-forget-tracked-files-in-gitignore
 https://ardalis.com/how-to-make-git-forget-tracked-files-in-gitignore
 
