@@ -1,3 +1,6 @@
+Angular Insights
+http://www.clipcode.net/training/clipcode-source-tour.pdf
+
 Visual Studio Toolbox: Building High Performance Extensions Parts 1 and 2
 https://blogs.msdn.microsoft.com/robertgreen/2018/01/11/visual-studio-toolbox-building-high-performance-extensions-parts-1-and-2/
 Date time in .net
