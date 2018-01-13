@@ -1,3 +1,6 @@
+how-to-make-git-forget-tracked-files-in-gitignore
+https://ardalis.com/how-to-make-git-forget-tracked-files-in-gitignore
+
 Angular Insights
 http://www.clipcode.net/training/clipcode-source-tour.pdf
 
