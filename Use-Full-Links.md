@@ -522,6 +522,8 @@ identity server with .net core 2.0 documentation
 https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
 https://speakerdeck.com/leastprivilege/unifying-authentication-and-delegated-api-access-with-openid-connect-and-oauth2
 identity server 4 samples
+Logging Out -http://benjii.me/2016/04/single-sign-out-logout-identity-server-4/
+
 https://blogs.msdn.microsoft.com/webdev/2017/01/23/asp-net-core-authentication-with-identityserver4/
 and the sample msdn sample for the above
 https://github.com/mjrousos/IdentityServer4Authentication
