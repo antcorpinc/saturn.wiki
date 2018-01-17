@@ -1,3 +1,5 @@
+PWA using angular
+https://medium.com/@ahsan.ayaz/creating-progressive-web-apps-with-angular-part-1-8f752b866f29?platform=hootsuite
 Guid in SQl server primary key - ways to generate
 http://microsoftprogrammers.jebarson.com/benchmarking-index-fragmentation-with-popular-sequential-guid-algorithms/
 async await in asp.net the wrong way
