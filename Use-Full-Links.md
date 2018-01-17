@@ -1,3 +1,5 @@
+Dynamic Forms in angular
+https://juristr.com/blog/2017/10/demystify-dynamic-angular-forms/
 PWA using angular
 https://medium.com/@ahsan.ayaz/creating-progressive-web-apps-with-angular-part-1-8f752b866f29?platform=hootsuite
 Guid in SQl server primary key - ways to generate
