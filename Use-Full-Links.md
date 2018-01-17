@@ -1,3 +1,5 @@
+Guid in SQl server primary key - ways to generate
+http://microsoftprogrammers.jebarson.com/benchmarking-index-fragmentation-with-popular-sequential-guid-algorithms/
 async await in asp.net the wrong way
 https://exceptionnotfound.net/two-ways-to-do-async-await-in-asp-net-wrong-and-how-to-fix-them/
 
