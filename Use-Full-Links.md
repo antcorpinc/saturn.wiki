@@ -1,3 +1,6 @@
+async await in asp.net the wrong way
+https://exceptionnotfound.net/two-ways-to-do-async-await-in-asp-net-wrong-and-how-to-fix-them/
+
 Github - Associated tools 
 https://ardalis.com/github-spinoff-sites
 
