@@ -1,4 +1,5 @@
 Soft Deletes in Entity Framework
+https://weblogs.asp.net/ricardoperes/soft-deletes-with-entity-framework-core-2
 https://weblogs.asp.net/ricardoperes/soft-deletes-with-entity-framework-core-2-part-2
 Account At a glance - Dan Wahlin ****
 https://github.com/DanWahlin/AccountAtAGlance-ASPCore?platform=hootsuite
