@@ -1,3 +1,6 @@
+Changing /Ignoring Asp.net Identity Tables
+https://stackoverflow.com/questions/28948309/how-to-remove-dbo-aspnetuserclaims-and-dbo-aspnetuserlogins-tables-identityuser/28950804
+
 Asp.net core service both xml and json
 http://kristian.hellang.com/using-mvc-result-executors-in-middleware/
 Transaction Support in Ef 2.0 (Will be fixed in 2.1)
