@@ -1,3 +1,5 @@
+.Net Task 
+https://odetocode.com/blogs/scott/archive/2018/01/18/task-completedtask-and-task-result-tips.aspx
 SQL Server database migration to SQL Database in the cloud
 https://docs.microsoft.com/en-us/azure/sql-database/sql-database-cloud-migrate
 RxJs Best practices for Angular
