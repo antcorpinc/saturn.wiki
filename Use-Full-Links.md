@@ -1,3 +1,6 @@
+Transaction Support in Ef 2.0 (Will be fixed in 2.1)
+https://docs.microsoft.com/en-us/ef/core/saving/transactions
+
 Soft Deletes in Entity Framework
 https://weblogs.asp.net/ricardoperes/soft-deletes-with-entity-framework-core-2
 https://weblogs.asp.net/ricardoperes/soft-deletes-with-entity-framework-core-2-part-2
