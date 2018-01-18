@@ -1,3 +1,5 @@
+RxJs Best practices for Angular
+https://blog.strongbrew.io/rxjs-best-practices-in-angular/
 Changing /Ignoring Asp.net Identity Tables
 https://stackoverflow.com/questions/28948309/how-to-remove-dbo-aspnetuserclaims-and-dbo-aspnetuserlogins-tables-identityuser/28950804
 
