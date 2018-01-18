@@ -1,3 +1,5 @@
+SQL Server database migration to SQL Database in the cloud
+https://docs.microsoft.com/en-us/azure/sql-database/sql-database-cloud-migrate
 RxJs Best practices for Angular
 https://blog.strongbrew.io/rxjs-best-practices-in-angular/
 Changing /Ignoring Asp.net Identity Tables
