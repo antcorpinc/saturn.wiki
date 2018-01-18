@@ -1,3 +1,5 @@
+Asp.net core service both xml and json
+http://kristian.hellang.com/using-mvc-result-executors-in-middleware/
 Transaction Support in Ef 2.0 (Will be fixed in 2.1)
 https://docs.microsoft.com/en-us/ef/core/saving/transactions
 
