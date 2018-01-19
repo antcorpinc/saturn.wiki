@@ -1,3 +1,5 @@
+custom angular material themes
+https://blog.thoughtram.io/angular/2017/05/23/custom-themes-with-angular-material.html
 .Net Task 
 https://odetocode.com/blogs/scott/archive/2018/01/18/task-completedtask-and-task-result-tips.aspx
 SQL Server database migration to SQL Database in the cloud
