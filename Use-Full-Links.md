@@ -1,3 +1,5 @@
+NLog in asp.net core
+https://ardalis.com/configure-nlog-to-log-application-specific-data
 angular material and rxjs
 https://medium.com/@juliapassynkova/material-cdk-overlay-with-rxjs-e6e4a7923229
 custom angular material themes
