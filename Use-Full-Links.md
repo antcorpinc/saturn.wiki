@@ -1,3 +1,5 @@
+sql server in memory
+https://blogs.msdn.microsoft.com/sqlcat/2016/10/26/how-bwin-is-using-sql-server-2016-in-memory-oltp-to-achieve-unprecedented-performance-and-scale/
 NLog in asp.net core
 https://ardalis.com/configure-nlog-to-log-application-specific-data
 angular material and rxjs
