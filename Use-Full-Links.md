@@ -1,3 +1,9 @@
+ng lint and tslint
+Make sure you have tslint extension in the VS Code Extensions
+You can also use the ng lint in angular cli projects 
+https://github.com/mgechev/codelyzer 
+Just go the path of the ClientApp folder and run ng lint as mentioned above to see the errors 
+Ex. D:\MG\MG-Grp\Source\Release1\Jarvis\Web\Jarvis.Web\MG.Jarvis.Web\ClientApp>ng lint
 Angular Material Sample
 https://amcdnl.github.io/material-storybook/?knob-disabled=false&knob-vertical=false&selectedKind=Button%20Toggle&selectedStory=Basic&full=0&addons=1&stories=1&panelRight=0&addonPanel=storybook%2Factions%2Factions-panel
 sql server in memory
