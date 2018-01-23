@@ -1,3 +1,5 @@
+Compile Time vs Runtime angular configuration
+https://juristr.com/blog/2018/01/ng-app-runtime-config/
 ng lint and tslint
 Make sure you have tslint extension in the VS Code Extensions
 You can also use the ng lint in angular cli projects 
