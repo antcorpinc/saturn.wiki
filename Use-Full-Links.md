@@ -1,3 +1,5 @@
+Controlling our ASP.NET Core Serilog Log
+https://www.carlrippon.com/controlling-our-asp-net-core-serilog-log/
 Compile Time vs Runtime angular configuration
 https://juristr.com/blog/2018/01/ng-app-runtime-config/
 ng lint and tslint
