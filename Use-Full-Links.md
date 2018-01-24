@@ -1,3 +1,5 @@
+How to Query JSON Data with SQL Server 2016
+https://visualstudiomagazine.com/articles/2018/01/17/query-json.aspx
 Options pattern in ASP.NET Core
 https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options
 
