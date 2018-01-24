@@ -1,3 +1,5 @@
+LOADING AN OBJECT FROM SQL SERVER USING DAPPER
+https://aspnetmonsters.com/2018/01/2018-01-22-loading-an-object-graph-with-dapper/
 How to Query JSON Data with SQL Server 2016
 https://visualstudiomagazine.com/articles/2018/01/17/query-json.aspx
 Options pattern in ASP.NET Core
