@@ -1,3 +1,6 @@
+Options pattern in ASP.NET Core
+https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/options
+
 Controlling our ASP.NET Core Serilog Log
 https://www.carlrippon.com/controlling-our-asp-net-core-serilog-log/
 Compile Time vs Runtime angular configuration
