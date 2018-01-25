@@ -1,3 +1,5 @@
+Exposing Private Collection Properties to Entity Framework
+https://ardalis.com/exposing-private-collection-properties-to-entity-framework
 Angular performance checklist
 https://github.com/mgechev/angular-performance-checklist
 Learn flexbox
