@@ -1,3 +1,5 @@
+rxjs - john papa
+https://www.youtube.com/watch?v=JLZWJ7qY5jQ&feature=youtu.be
 LOADING AN OBJECT FROM SQL SERVER USING DAPPER
 https://aspnetmonsters.com/2018/01/2018-01-22-loading-an-object-graph-with-dapper/
 How to Query JSON Data with SQL Server 2016
