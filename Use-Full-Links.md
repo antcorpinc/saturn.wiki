@@ -1,3 +1,5 @@
+Material Color Picker
+https://github.com/tiaguinho/mat-color-picker
 Exposing Private Collection Properties to Entity Framework
 https://ardalis.com/exposing-private-collection-properties-to-entity-framework
 Angular performance checklist
