@@ -1,3 +1,5 @@
+Angular performance checklist
+https://github.com/mgechev/angular-performance-checklist
 Learn flexbox
 https://scrimba.com/g/gflexbox
 
