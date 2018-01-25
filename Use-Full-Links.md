@@ -1,3 +1,6 @@
+Learn flexbox
+https://scrimba.com/g/gflexbox
+
 rxjs - john papa
 https://www.youtube.com/watch?v=JLZWJ7qY5jQ&feature=youtu.be
 LOADING AN OBJECT FROM SQL SERVER USING DAPPER
