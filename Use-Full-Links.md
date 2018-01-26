@@ -1,3 +1,5 @@
+Displaying and Setting Current ASPNET Assembly Version
+https://ardalis.com/displaying-and-setting-current-aspnet-assembly-version
 RXJS
 https://docs.google.com/presentation/d/11oED-HvlTvwsZ3WpunEOO6to6vogo7LSVcX7mUNSTrA/preview?slide=id.g2caf3dbbe5_2_8
 Material Color Picker
