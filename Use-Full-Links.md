@@ -1,3 +1,5 @@
+How to Change the Scale in a Visio Drawing
+https://ardalis.com/how-to-change-drawing-scale-in-visio-professional
 Displaying and Setting Current ASPNET Assembly Version
 https://ardalis.com/displaying-and-setting-current-aspnet-assembly-version
 RXJS
