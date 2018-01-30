@@ -1,3 +1,5 @@
+Two gotchas with scoped and singleton dependencies in ASP.NET Core
+https://blog.markvincze.com/two-gotchas-with-scoped-and-singleton-dependencies-in-asp-net-core/
 building static website
 https://eventil.com/presentations/RDsWJr?utm_source=Twitter&utm_medium=Tweet&utm_campaign=Twitter_Presentations&utm_term=Clojure&utm_content=past
 
