@@ -1,3 +1,6 @@
+building static website
+https://eventil.com/presentations/RDsWJr?utm_source=Twitter&utm_medium=Tweet&utm_campaign=Twitter_Presentations&utm_term=Clojure&utm_content=past
+
 angular 5 snippets
 https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2
 How to Change the Scale in a Visio Drawing
