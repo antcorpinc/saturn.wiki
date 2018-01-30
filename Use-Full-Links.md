@@ -1,3 +1,5 @@
+angular 5 snippets
+https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2
 How to Change the Scale in a Visio Drawing
 https://ardalis.com/how-to-change-drawing-scale-in-visio-professional
 Displaying and Setting Current ASPNET Assembly Version
