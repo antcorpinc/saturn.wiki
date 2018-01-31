@@ -1,3 +1,5 @@
+Traversing Nested FormArray in angular 
+https://stackoverflow.com/questions/44428634/how-to-get-formarrayname-when-the-formarray-is-nested-in-another-formarray
 Two gotchas with scoped and singleton dependencies in ASP.NET Core
 https://blog.markvincze.com/two-gotchas-with-scoped-and-singleton-dependencies-in-asp-net-core/
 building static website
