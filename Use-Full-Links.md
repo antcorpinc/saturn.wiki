@@ -1,7 +1,6 @@
 Reference for Nested angular FormArray
 https://embed.plnkr.co/plunk/rjzrwN
-Traversing Nested FormArray in angular 
-https://stackoverflow.com/questions/44428634/how-to-get-formarrayname-when-the-formarray-is-nested-in-another-formarray
+https://medium.com/spektrakel-blog/angular2-building-nested-reactive-forms-7978ecd145e4
 Two gotchas with scoped and singleton dependencies in ASP.NET Core
 https://blog.markvincze.com/two-gotchas-with-scoped-and-singleton-dependencies-in-asp-net-core/
 building static website
