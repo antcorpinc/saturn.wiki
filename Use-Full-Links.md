@@ -1,3 +1,5 @@
+Json in sql server
+https://paper.li/ErikEJ/1326109879#/
 No Sql in sql server
 https://borntolearn.mslearn.net/b/weblog/posts/the-what-why-and-how-of-nosql
 Angular Material Free Course
