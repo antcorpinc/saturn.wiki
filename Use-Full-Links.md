@@ -1,3 +1,5 @@
+No Sql in sql server
+https://borntolearn.mslearn.net/b/weblog/posts/the-what-why-and-how-of-nosql
 Angular Material Free Course
 https://egghead.io/courses/structure-angular-apps-with-angular-material-components?utm_content=bufferada7a&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 Reference for Nested angular FormArray
