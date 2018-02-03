@@ -1,3 +1,5 @@
+How To Style Angular Application Loading With Angular CLI Like a Boss
+https://medium.com/@tomastrajan/how-to-style-angular-application-loading-with-angular-cli-like-a-boss-cdd4f5358554
 Json in sql server
 https://paper.li/ErikEJ/1326109879#/
 No Sql in sql server
