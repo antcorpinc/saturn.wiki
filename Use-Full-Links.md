@@ -612,6 +612,7 @@ identity server with .net core 2.0 documentation
 https://media.readthedocs.org/pdf/identityserver4/release/identityserver4.pdf
 https://speakerdeck.com/leastprivilege/unifying-authentication-and-delegated-api-access-with-openid-connect-and-oauth2
 identity server 4 samples
+https://damienbod.com/2018/02/02/securing-an-asp-net-core-mvc-application-which-uses-a-secure-api/
 Logging Out -http://benjii.me/2016/04/single-sign-out-logout-identity-server-4/
 https://leastprivilege.com/2018/01/17/ndc-london-2018-identityserver-update/
 https://github.com/IdentityServer/IdentityServer4.Samples/tree/release/Clients/src/MvcHybridBackChannel
