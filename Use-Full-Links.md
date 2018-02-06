@@ -1,3 +1,5 @@
+Angular Playground V3, Theory of RxJS, Packaging Angular Libraries
+https://www.youtube.com/watch?v=QfvwQEJVOig
 How To Style Angular Application Loading With Angular CLI Like a Boss
 https://medium.com/@tomastrajan/how-to-style-angular-application-loading-with-angular-cli-like-a-boss-cdd4f5358554
 Json in sql server
