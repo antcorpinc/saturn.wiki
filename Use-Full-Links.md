@@ -1,3 +1,5 @@
+Faster angular applications
+https://www.youtube.com/watch?v=HKoXyDfyAXE
 .net core 2.1 roadmap and samples
 https://channel9.msdn.com/Shows/On-NET/NET-Core-21-Roadmap-PT2
 ngAtlanta 2018 - Breaking Down Reactive Forms
