@@ -1,3 +1,5 @@
+.net core 2.1 roadmap and samples
+https://channel9.msdn.com/Shows/On-NET/NET-Core-21-Roadmap-PT2
 ngAtlanta 2018 - Breaking Down Reactive Forms
 https://www.youtube.com/watch?v=o1X5ZzFj4JE
 Angular Playground V3, Theory of RxJS, Packaging Angular Libraries
