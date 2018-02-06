@@ -1,3 +1,5 @@
+Sharing appsettings.json configuration files between projects in ASP.NET Core
+https://andrewlock.net/sharing-appsettings-json-configuration-files-between-projects-in-asp-net-core/?utm_content=buffer8a3c7&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 Faster angular applications
 https://www.youtube.com/watch?v=HKoXyDfyAXE
 .net core 2.1 roadmap and samples
