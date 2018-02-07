@@ -616,6 +616,9 @@ https://www.youtube.com/watch?v=R3UJjSAH6bM&feature=youtu.be
 Angular Connect
 https://www.youtube.com/channel/UCzrskTiT_ObAk3xBkVxMz5g/feed
 
+identity Server 2.0 -- Videos ****
+https://vimeo.com/254635632
+
 identity 4 templates for .net core
 https://github.com/BenjaminAbt/Samples.AspNetCore-IdentityServer4
 https://leastprivilege.com/2017/11/22/updated-templates-for-identityserver4/   ****
