@@ -1,3 +1,6 @@
+Strongly types enums in C#
+https://ardalis.com/listing-strongly-typed-enum-options-in-c
+
 Sharing appsettings.json configuration files between projects in ASP.NET Core
 https://andrewlock.net/sharing-appsettings-json-configuration-files-between-projects-in-asp-net-core/?utm_content=buffer8a3c7&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 Faster angular applications
