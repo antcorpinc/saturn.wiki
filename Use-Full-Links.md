@@ -1,3 +1,5 @@
+Handling Observables with NgIf and the Async Pipe
+https://toddmotto.com/angular-ngif-async-pipe
 Serilog tutorial
 https://blog.getseq.net/serilog-tutorial/
 
