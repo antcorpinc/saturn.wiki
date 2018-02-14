@@ -1,3 +1,6 @@
+A to-do list for new ASP.NET Core projects ***
+https://biarity.gitlab.io/2018/02/08/asp-net-core-todo/
+
 JavaScript let const and var
 https://ardalis.com/javascript-let-const-and-var
 Handling Observables with NgIf and the Async Pipe
