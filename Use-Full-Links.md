@@ -1,3 +1,5 @@
+Logging and Using Services in Startup in ASPNET Core Apps
+https://ardalis.com/logging-and-using-services-in-startup-in-aspnet-core-apps
 Advanced Validation with Angular Reactive Forms
 https://medium.com/@amcdnl/advanced-validation-with-angular-reactive-forms-2929759bf6e3
 A to-do list for new ASP.NET Core projects ***
