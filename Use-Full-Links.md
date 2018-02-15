@@ -1,3 +1,5 @@
+Advanced Validation with Angular Reactive Forms
+https://medium.com/@amcdnl/advanced-validation-with-angular-reactive-forms-2929759bf6e3
 A to-do list for new ASP.NET Core projects ***
 https://biarity.gitlab.io/2018/02/08/asp-net-core-todo/
 
