@@ -1,3 +1,5 @@
+Diagnosing issues in ASP.NET Core Applications - David Fowler & Damian Edwards - NDC london 2018 ***
+https://www.youtube.com/watch?v=RYI0DHoIVaA
 Logging and Using Services in Startup in ASPNET Core Apps
 https://ardalis.com/logging-and-using-services-in-startup-in-aspnet-core-apps
 Advanced Validation with Angular Reactive Forms
