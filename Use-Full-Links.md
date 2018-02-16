@@ -1,3 +1,5 @@
+File Uploads with Angular Reactive Forms
+https://medium.com/@amcdnl/file-uploads-with-angular-reactive-forms-960fd0b34cb5
 Diagnosing issues in ASP.NET Core Applications - David Fowler & Damian Edwards - NDC london 2018 ***
 https://www.youtube.com/watch?v=RYI0DHoIVaA
 Logging and Using Services in Startup in ASPNET Core Apps
