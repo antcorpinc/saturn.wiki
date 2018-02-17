@@ -1,3 +1,5 @@
+Uniqueifier details in SQL Server
+https://blogs.msdn.microsoft.com/luti/2018/02/16/uniqueifier-details-in-sql-server/
 File Uploads with Angular Reactive Forms
 https://medium.com/@amcdnl/file-uploads-with-angular-reactive-forms-960fd0b34cb5
 Diagnosing issues in ASP.NET Core Applications - David Fowler & Damian Edwards - NDC london 2018 ***
