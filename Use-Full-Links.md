@@ -1,3 +1,5 @@
+Enhanced *ngIf and *ngFor in Angular version 4.0.0
+https://juristr.com/blog/2017/06/new-enhanced-ngIf-and-ngFor/
 Uniqueifier details in SQL Server
 https://blogs.msdn.microsoft.com/luti/2018/02/16/uniqueifier-details-in-sql-server/
 File Uploads with Angular Reactive Forms
