@@ -1,3 +1,5 @@
+Top 10 Angular Articles
+https://blog.angularindepth.com/top-10-angular-articles-in-2017-from-angularindepth-you-really-want-to-read-153ae6e497d4
 Enhanced *ngIf and *ngFor in Angular version 4.0.0
 https://juristr.com/blog/2017/06/new-enhanced-ngIf-and-ngFor/
 Uniqueifier details in SQL Server
