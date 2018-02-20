@@ -731,6 +731,7 @@ https://www.youtube.com/watch?v=vjf93dITIjw
 
 Identity Samples
 https://github.com/IdentityServer/IdentityServer4.Samples
+https://github.com/leastprivilege/AspNetCoreSecuritySamples
 
 DAn wahlin website
 https://flipboard.com/@dwahlin
