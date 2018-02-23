@@ -1,3 +1,5 @@
+Byte Arrays and ASP.NET Core Web APIs
+https://odetocode.com/blogs/scott/archive/2018/02/22/byte-arrays-and-asp-net-core-web-apis.aspx
 Filtering in angular - deborah
 https://blogs.msmvps.com/deborahk/filtering-in-angular/
 
