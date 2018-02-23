@@ -1,3 +1,6 @@
+Filtering in angular - deborah
+https://blogs.msmvps.com/deborahk/filtering-in-angular/
+
 RxJs
 http://reactive.how/
 linq
