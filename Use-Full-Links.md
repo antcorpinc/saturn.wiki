@@ -1,3 +1,5 @@
+Angular Material Chip List
+https://github.com/angular/material2/blob/master/src/lib/chips/chip-list.spec.ts
 Encapsulated Collections in Entity Framework Core
 https://ardalis.com/encapsulated-collections-in-entity-framework-core
 Byte Arrays and ASP.NET Core Web APIs
