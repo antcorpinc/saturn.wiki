@@ -1,3 +1,5 @@
+Angular Playbook
+https://angularplaybook.com/courses/285976/lectures/4404784
 Angular Material Chip List
 https://github.com/angular/material2/blob/master/src/lib/chips/chip-list.spec.ts
 Encapsulated Collections in Entity Framework Core
