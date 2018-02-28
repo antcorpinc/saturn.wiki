@@ -1,3 +1,6 @@
+Avoiding Entity Framework Slowdown
+https://visualstudiomagazine.com/blogs/tool-tracker/2018/02/avoiding-ef-slowdown.aspx
+
 Angular Mat Table using FormArray
 https://github.com/angular/material2/issues/9117
 Angular PWA
