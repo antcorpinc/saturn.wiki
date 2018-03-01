@@ -1,3 +1,5 @@
+Upgrading Asp.net core 2.0 --> 2.1
+https://www.stevejgordon.co.uk/upgrading-aspnet-core-2-application-aspnet-core-2-1-preview-1
 Angular Search
 https://blog.algolia.com/bringing-search-to-angular/
 Asp.net core standup meeting
