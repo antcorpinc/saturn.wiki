@@ -1,3 +1,5 @@
+Typescript - John Papa /Anders heilberg ***
+https://www.youtube.com/watch?v=NrdrpKE1Ls4&index=6&list=PLlrxD0HtieHgugDxYBujMFnvSveH4fgWN
 Upgrading Asp.net core 2.0 --> 2.1
 https://www.stevejgordon.co.uk/upgrading-aspnet-core-2-application-aspnet-core-2-1-preview-1
 Angular Search
