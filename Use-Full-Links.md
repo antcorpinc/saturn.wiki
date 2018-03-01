@@ -1,3 +1,5 @@
+Angular Search
+https://blog.algolia.com/bringing-search-to-angular/
 Asp.net core standup meeting
 https://www.one-tab.com/page/76rrxJXmSt6T63VuskUgzA
 Avoiding Entity Framework Slowdown
