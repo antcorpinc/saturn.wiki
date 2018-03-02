@@ -679,6 +679,7 @@ Angular Connect
 https://www.youtube.com/channel/UCzrskTiT_ObAk3xBkVxMz5g/feed
 
 identity Server 2.0 -- Videos ****
+https://www.youtube.com/watch?v=TZzFPhVkzo4&index=2&list=PLhDWkstY_bLCaweW8IdHThFvNl_HAnuVh  ***
 https://vimeo.com/254635632
 
 identity 4 templates for .net core
