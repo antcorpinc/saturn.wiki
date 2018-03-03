@@ -1,3 +1,6 @@
+NDC London 2018 ****
+https://www.youtube.com/watch?v=grr09e_cH_c&list=PLhDWkstY_bLCaweW8IdHThFvNl_HAnuVh
+
 Typescript - John Papa /Anders heilberg ***
 https://www.youtube.com/watch?v=NrdrpKE1Ls4&index=6&list=PLlrxD0HtieHgugDxYBujMFnvSveH4fgWN
 Upgrading Asp.net core 2.0 --> 2.1
