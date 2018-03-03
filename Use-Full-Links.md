@@ -1,3 +1,5 @@
+Upgrading an ASP.NET Core 2.0 application to ASP.NET Core 2.1 (preview 1)
+https://www.stevejgordon.co.uk/upgrading-aspnet-core-2-application-aspnet-core-2-1-preview-1
 NDC London 2018 ****
 https://www.youtube.com/watch?v=grr09e_cH_c&list=PLhDWkstY_bLCaweW8IdHThFvNl_HAnuVh
 
