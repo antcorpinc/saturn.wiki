@@ -1,3 +1,5 @@
+First look of Asp .Net Core 2.1 preview 1: Convert existing .Net Core application to .Net Core 2.1
+https://neelbhatt.com/2018/03/01/first-look-of-asp-net-core-2-1-preview-1-convert-existing-net-core-application-to-net-core-2-1/
 Upgrading an ASP.NET Core 2.0 application to ASP.NET Core 2.1 (preview 1)
 https://www.stevejgordon.co.uk/upgrading-aspnet-core-2-application-aspnet-core-2-1-preview-1
 NDC London 2018 ****
