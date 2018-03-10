@@ -1,3 +1,5 @@
+Saving Related Data in EF
+https://docs.microsoft.com/en-us/ef/core/saving/related-data
 Api feature folders
 https://ardalis.com/api-feature-folders
 Asp.net standup
