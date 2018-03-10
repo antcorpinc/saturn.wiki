@@ -1,3 +1,5 @@
+EF Core tools and extensions ***
+https://docs.microsoft.com/en-us/ef/core/extensions/
 Saving Related Data in EF
 https://docs.microsoft.com/en-us/ef/core/saving/related-data
 Api feature folders
