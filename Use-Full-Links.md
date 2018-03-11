@@ -1,3 +1,5 @@
+ngvikings 2018 ***
+https://www.youtube.com/watch?v=qWmqiYDrnDc&list=PLVI0Ut22uwY4UC1v5fUvi2RIU4R4jPkba&sns=tw
 EF Core tools and extensions ***
 https://docs.microsoft.com/en-us/ef/core/extensions/
 Saving Related Data in EF
