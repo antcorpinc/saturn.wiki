@@ -1,3 +1,5 @@
+PWA --
+https://www.youtube.com/watch?v=LKqPvANj8O8&list=PLVI0Ut22uwY4UC1v5fUvi2RIU4R4jPkba&index=2
 ngvikings 2018 ***
 https://www.youtube.com/watch?v=qWmqiYDrnDc&list=PLVI0Ut22uwY4UC1v5fUvi2RIU4R4jPkba&sns=tw
 EF Core tools and extensions ***
