@@ -1,3 +1,5 @@
+ASP.NET Core 2 Fails to Publish With Angular 5
+https://elanderson.net/2018/03/asp-net-core-2-fails-to-publish-with-angular-5/
 PWA --
 https://www.youtube.com/watch?v=LKqPvANj8O8&list=PLVI0Ut22uwY4UC1v5fUvi2RIU4R4jPkba&index=2
 ngvikings 2018 ***
