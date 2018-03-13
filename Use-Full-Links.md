@@ -1,3 +1,5 @@
+DDD with EF
+https://www.thereformedprogrammer.net/creating-domain-driven-design-entity-classes-with-entity-framework-core/
 ASP.NET Core 2 Fails to Publish With Angular 5
 https://elanderson.net/2018/03/asp-net-core-2-fails-to-publish-with-angular-5/
 PWA --
