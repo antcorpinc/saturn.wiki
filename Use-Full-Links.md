@@ -1,3 +1,5 @@
+Create a build pipeline for Angular and ASP.NET Core apps with Visual Studio Team Services
+https://offering.solutions/blog/articles/2018/03/08/create-build-pipeline-for-angular-and-aspnetcore-app-with-visual-studio-team-services/
 DDD with EF
 https://www.thereformedprogrammer.net/creating-domain-driven-design-entity-classes-with-entity-framework-core/
 ASP.NET Core 2 Fails to Publish With Angular 5
