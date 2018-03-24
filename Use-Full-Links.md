@@ -1,3 +1,6 @@
+USING MESSAGE PACK WITH ASP.NET CORE SIGNALR
+https://damienbod.com/2018/03/19/using-message-pack-with-asp-net-core-signalr/
+
  @angular #aspnetcore uses now #signalr to sync items 
 https://github.com/FabianGosebrink/ASPNETCore-Angular-Ngrx
 Ngxs-Pizza-Order
