@@ -1,3 +1,7 @@
+ @angular #aspnetcore uses now #signalr to sync items 
+https://github.com/FabianGosebrink/ASPNETCore-Angular-Ngrx
+Ngxs-Pizza-Order
+https://github.com/tommythongnguyen/Ngxs-Pizza-Order
 Create a build pipeline for Angular and ASP.NET Core apps with Visual Studio Team Services
 https://offering.solutions/blog/articles/2018/03/08/create-build-pipeline-for-angular-and-aspnetcore-app-with-visual-studio-team-services/
 DDD with EF
