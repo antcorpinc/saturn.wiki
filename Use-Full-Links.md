@@ -1,3 +1,5 @@
+Modern Tech Companies ***
+https://www.pluralsight.com/resource-center/guides/modern_tech_teams
 Angular Material Theming
 https://medium.com/@tomastrajan/the-complete-guide-to-angular-material-themes-4d165a9d24d1
 
