@@ -10,6 +10,7 @@ https://github.com/IdentityServer/IdentityServer4/issues/851
 
 https://github.com/aspnet/Docs/issues/2384
 
+https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/linux-nginx?tabs=aspnetcore2x
 
 USING MESSAGE PACK WITH ASP.NET CORE SIGNALR
 https://damienbod.com/2018/03/19/using-message-pack-with-asp-net-core-signalr/
