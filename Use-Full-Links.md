@@ -1,3 +1,16 @@
+6 Best Practices & Pro Tips when using Angular CLI / Angular Architecture
+https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81
+
+Deploying Identity Server on nginx
+https://github.com/aspnet/BasicMiddleware/issues/233
+
+https://github.com/IdentityServer/IdentityServer4/issues/1183
+
+https://github.com/IdentityServer/IdentityServer4/issues/851
+
+https://github.com/aspnet/Docs/issues/2384
+
+
 USING MESSAGE PACK WITH ASP.NET CORE SIGNALR
 https://damienbod.com/2018/03/19/using-message-pack-with-asp-net-core-signalr/
 
