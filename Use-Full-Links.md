@@ -1,3 +1,5 @@
+Conquer Forgetting
+https://www.pluralsight.com/resource-center/infographics/discover-the-science-behind-forgetting-and-conquer-it
 Modern Tech Companies ***
 https://www.pluralsight.com/resource-center/guides/modern_tech_teams
 Angular Material Theming
