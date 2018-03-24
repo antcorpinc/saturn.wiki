@@ -1,3 +1,6 @@
+Angular Material Theming
+https://medium.com/@tomastrajan/the-complete-guide-to-angular-material-themes-4d165a9d24d1
+
 6 Best Practices & Pro Tips when using Angular CLI / Angular Architecture
 https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81
 
