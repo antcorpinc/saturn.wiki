@@ -1,3 +1,6 @@
+Hosting on Kestrel
+https://docs.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel?tabs=aspnetcore2x
+
 Asp.net core hosting
 https://docs.microsoft.com/en-us/aspnet/core/fundamentals/hosting?tabs=aspnetcore2x
 Conquer Forgetting
