@@ -1,3 +1,6 @@
+Deploying Angular to IIS
+https://blog.angularindepth.com/deploy-an-angular-application-to-iis-60a0897742e7
+
 Hosting on Kestrel
 https://docs.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel?tabs=aspnetcore2x
 
