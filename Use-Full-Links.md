@@ -1,3 +1,5 @@
+Asp.net core hosting
+https://docs.microsoft.com/en-us/aspnet/core/fundamentals/hosting?tabs=aspnetcore2x
 Conquer Forgetting
 https://www.pluralsight.com/resource-center/infographics/discover-the-science-behind-forgetting-and-conquer-it
 Modern Tech Companies ***
