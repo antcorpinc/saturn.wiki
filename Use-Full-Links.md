@@ -1,3 +1,5 @@
+COnfiguring Url's with Kestrel / IIS
+https://andrewlock.net/configuring-urls-with-kestrel-iis-and-iis-express-with-asp-net-core/
 Deploying Angular to IIS
 https://blog.angularindepth.com/deploy-an-angular-application-to-iis-60a0897742e7
 
