@@ -1,3 +1,5 @@
+Distributed Transactions using Sql & .Net
+https://www.youtube.com/watch?v=2K1xVNpvkIw
 COnfiguring Url's with Kestrel / IIS
 https://andrewlock.net/configuring-urls-with-kestrel-iis-and-iis-express-with-asp-net-core/
 Deploying Angular to IIS
