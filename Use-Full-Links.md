@@ -1,3 +1,6 @@
+Google JS style Guide
+https://medium.freecodecamp.org/google-publishes-a-javascript-style-guide-here-are-some-key-lessons-1810b8ad050b
+
 Distributed Transactions using Sql & .Net
 https://www.youtube.com/watch?v=2K1xVNpvkIw
 COnfiguring Url's with Kestrel / IIS
