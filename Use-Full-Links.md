@@ -1,3 +1,5 @@
+Binding asp.net core application to specific port (Specially useful when deploying to Unix where it always defaults to port 5000 -- Not so in Windiws which reads from the launchSettings)
+https://stackoverflow.com/questions/37365277/how-to-specify-the-port-an-asp-net-core-application-is-hosted-on
 
 An Overview of JavaScript Testing in 2018 ***
 https://medium.com/welldone-software/an-overview-of-javascript-testing-in-2018-f68950900bc3
