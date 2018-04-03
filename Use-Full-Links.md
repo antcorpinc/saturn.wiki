@@ -1,3 +1,5 @@
+File upload with angular and webapi
+https://www.youtube.com/watch?v=c61wr1ZsHzY
 Creating a .NET Core global CLI tool for squashing images with the TinyPNG AP
 https://andrewlock.net/creating-a-net-core-global-cli-tool-for-squashing-images-with-the-tinypng-api/
 
