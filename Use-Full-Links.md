@@ -1,3 +1,9 @@
+Creating a .NET Core global CLI tool for squashing images with the TinyPNG AP
+https://andrewlock.net/creating-a-net-core-global-cli-tool-for-squashing-images-with-the-tinypng-api/
+
+Creating an OpenID connect system with Angular 5 and Identity server 
+https://blog.christianlydemann.com/post/openid-connect-part1/
+
 Binding asp.net core application to specific port (Specially useful when deploying to Unix where it always defaults to port 5000 -- Not so in Windiws which reads from the launchSettings)
 https://stackoverflow.com/questions/37365277/how-to-specify-the-port-an-asp-net-core-application-is-hosted-on
 
