@@ -1,3 +1,5 @@
+Sample angular projects
+https://angulardoc.org/
 File upload with angular and webapi
 https://www.youtube.com/watch?v=c61wr1ZsHzY
 Creating a .NET Core global CLI tool for squashing images with the TinyPNG AP
