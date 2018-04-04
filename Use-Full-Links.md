@@ -1,3 +1,5 @@
+13 Skills You Should Still Practice And Hone As A CTO
+https://www.forbes.com/sites/forbestechcouncil/2018/03/26/13-skills-you-should-still-practice-and-hone-as-a-cto/#2582045b2bac
 Sample angular projects
 https://angulardoc.org/
 File upload with angular and webapi
