@@ -1,3 +1,9 @@
+Identity Server4 on nginx -- Bad gateway error . Only this setting is not needed
+large_client_header_buffers 4 16k;
+
+https://stackoverflow.com/questions/48964429/net-core-behind-nginx-returns-502-bad-gateway-after-authentication-by-identitys
+
+
 13 Skills You Should Still Practice And Hone As A CTO
 https://www.forbes.com/sites/forbestechcouncil/2018/03/26/13-skills-you-should-still-practice-and-hone-as-a-cto/#2582045b2bac
 Sample angular projects
