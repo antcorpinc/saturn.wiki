@@ -1,3 +1,6 @@
+Extract an #angular module from an app into a standalone library, distributable over npm with ng-packagr
+https://egghead.io/lessons/angular-extract-an-angular-module-into-a-separate-library-with-ng-packagr
+
 Identity Server4 on nginx -- Bad gateway error . Only this setting is not needed
 large_client_header_buffers 4 16k;
 
