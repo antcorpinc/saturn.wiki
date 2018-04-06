@@ -1,3 +1,6 @@
+Create a build pipeline for Angular and ASP.NET Core apps with Visual Studio Team Services
+https://offering.solutions/blog/articles/2018/03/08/create-build-pipeline-for-angular-and-aspnetcore-app-with-visual-studio-team-services/
+
 Extract an #angular module from an app into a standalone library, distributable over npm with ng-packagr
 https://egghead.io/lessons/angular-extract-an-angular-module-into-a-separate-library-with-ng-packagr
 
