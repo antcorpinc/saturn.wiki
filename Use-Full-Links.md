@@ -1,3 +1,10 @@
+Steps for angular material upgrade to 6.0 version
+The latest Angular Material RC includes tooling to help update from v5 to v6. We'd love people to try this and let us know how it goes! 
+
+1) Update to a v6 RC for Angular CLI (currently 6.0.0-rc.4)
+2) Install Angular CDK/Material 6.0.0-rc.2
+3) ng update @angular/material --next
+
 Updates and Notifications with the Angular Service Worker
 https://www.youtube.com/watch?v=eoaE0M_DRFI&feature=youtu.be&a=
 GraphQL with ASP.NET Core
