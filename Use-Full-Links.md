@@ -1,3 +1,5 @@
+Updates and Notifications with the Angular Service Worker
+https://www.youtube.com/watch?v=eoaE0M_DRFI&feature=youtu.be&a=
 GraphQL with ASP.NET Core
 http://fiyazhasan.me/graphql-with-asp-net-core-part-iii-dependency-injection/
 Create a build pipeline for Angular and ASP.NET Core apps with Visual Studio Team Services
