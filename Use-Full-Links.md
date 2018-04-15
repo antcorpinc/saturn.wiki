@@ -1,3 +1,5 @@
+UPdating to angular 6
+https://www.youtube.com/watch?v=vLdulw3Cp28
 Angular Material Theme
 https://medium.com/@tomastrajan/the-complete-guide-to-angular-material-themes-4d165a9d24d1
 RxJs samples
