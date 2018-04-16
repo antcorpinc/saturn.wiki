@@ -1,3 +1,5 @@
+Supporting both Local and Windows Authentication in #aspnetcore MVC using #IdentityServer4
+https://damienbod.com/2018/04/15/supporting-both-local-and-windows-authentication-in-asp-net-core-mvc-using-identityserver4/
 UPdating to angular 6
 https://www.youtube.com/watch?v=vLdulw3Cp28
 Angular Material Theme
