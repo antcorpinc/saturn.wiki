@@ -1,3 +1,6 @@
+
+Building a .NET Core Configuration Source
+https://wildermuth.com/2018/04/15/Building-a-NET-Core-Configuration-Source
 Scott Hanselman 2018 recommendation
 https://app.pluralsight.com/channels/details/440fc1d5-a29a-42d8-9cb5-dbcd3d14d20e?oid=&promo=&utm_campaign=&utm_content=&utm_medium=partner_organic_social&utm_source=partner_campaign&utm_term=&vid=7010a0000024OypAAE
 8 HOUR ASP.NET CORE WORKSHOP!
