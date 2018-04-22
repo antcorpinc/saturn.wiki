@@ -3,6 +3,7 @@ https://vscodecandothat.com/
 Angular Security best practices
 https://angular.io/guide/security
 ng conf 2018 videos and slides link
+https://nitayneeman.com/posts/all-talks-from-ng-conf-2018/
 http://confsnap.com/event/ng-conf-18
 Building a .NET Core Configuration Source
 https://wildermuth.com/2018/04/15/Building-a-NET-Core-Configuration-Source
