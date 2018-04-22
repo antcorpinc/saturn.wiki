@@ -1,3 +1,5 @@
+VS Code features
+https://vscodecandothat.com/
 Angular Security best practices
 https://angular.io/guide/security
 ng conf 2018 videos and slides link
