@@ -1,3 +1,6 @@
+Breaking from a loop in Typescript
+http://sajanmaharjan.com.np/2016/08/12/javascript-break-foreach/
+
 VS Code features
 https://vscodecandothat.com/
 Angular Security best practices
