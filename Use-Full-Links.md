@@ -1,3 +1,10 @@
+Migrating RxJs 5.0 to 6.0
+RxJS 6.0.0 is out! You can migrate your TypeScript application automatically with:
+
+```
+npm i -g rxjs-tslint
+rxjs-5-to-6-migrate -p [path/to/tsconfig.json]
+```
 Breaking from a loop in Typescript
 http://sajanmaharjan.com.np/2016/08/12/javascript-break-foreach/
 
