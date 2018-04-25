@@ -1,3 +1,8 @@
+Web Api's in asp.net core 2.1
+https://docs.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-2.1#annotate-class-with-apicontrollerattribute
+Azure samples in .net
+https://docs.microsoft.com/en-us/dotnet/azure/dotnet-samples?view=azure-dotnet&WT.mc_id=samples-twitter-shboyer
+
 Migrating RxJs 5.0 to 6.0
 RxJS 6.0.0 is out! You can migrate your TypeScript application automatically with:
 
