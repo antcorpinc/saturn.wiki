@@ -1,3 +1,5 @@
+Identity Server 4 for console apps
+https://damienbod.com/2018/04/25/oauth-authentication-with-pkce-for-a-net-core-console-native-application/
 Web Api's in asp.net core 2.1
 https://docs.microsoft.com/en-us/aspnet/core/web-api/?view=aspnetcore-2.1#annotate-class-with-apicontrollerattribute
 Azure samples in .net
