@@ -1,3 +1,5 @@
+PWA summit
+https://www.youtube.com/watch?v=uHgqWg3OIIo&list=PLNYkxOF6rcIAWWNR_Q6eLPhsyx6VvYjVb
 Identity Server 4 for console apps
 https://damienbod.com/2018/04/25/oauth-authentication-with-pkce-for-a-net-core-console-native-application/
 Web Api's in asp.net core 2.1
