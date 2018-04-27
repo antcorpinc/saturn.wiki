@@ -1,3 +1,5 @@
+Custom Async Validators in Angular
+https://alligator.io/angular/async-validators/
 PWA summit
 https://www.youtube.com/watch?v=uHgqWg3OIIo&list=PLNYkxOF6rcIAWWNR_Q6eLPhsyx6VvYjVb
 Identity Server 4 for console apps
