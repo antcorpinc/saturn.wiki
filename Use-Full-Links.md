@@ -1,3 +1,5 @@
+Update to angular 6 guide
+https://update.angular.io/
 Custom Async Validators in Angular
 https://alligator.io/angular/async-validators/
 PWA summit
