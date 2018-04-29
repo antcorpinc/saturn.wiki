@@ -1,3 +1,5 @@
+Integrating Google Tez in your application
+https://developers.google.com/tez/documentation/android/in-app-payments
 Update to angular 6 guide
 https://update.angular.io/
 Custom Async Validators in Angular
