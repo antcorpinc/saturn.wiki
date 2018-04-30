@@ -1,3 +1,5 @@
+Identity Server 4 angular 5 asp.net core 2 with multi tenancy - Kevin Dockx ***
+https://github.com/KevinDockx/OpenIDConnectInDepth
 Angular anf flex layout
 https://www.youtube.com/watch?v=geqjUtKJX5s
 Integrating Google Tez in your application
