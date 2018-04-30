@@ -1,3 +1,5 @@
+Angular anf flex layout
+https://www.youtube.com/watch?v=geqjUtKJX5s
 Integrating Google Tez in your application
 https://developers.google.com/tez/documentation/android/in-app-payments
 Update to angular 6 guide
