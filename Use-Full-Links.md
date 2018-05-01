@@ -1,3 +1,5 @@
+Opening Material Menu programmatically
+https://stackoverflow.com/questions/47118412/how-to-open-mat-menu-programmatically
 angular PWA guide
 https://pwa.ng/
 Identity Server 4 angular 5 asp.net core 2 with multi tenancy - Kevin Dockx ***
