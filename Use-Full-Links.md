@@ -1,3 +1,5 @@
+ng conf 2018
+https://blog.angular.io/trip-report-from-ng-conf-2018-1e8654053205
 Starting with Angular and Microsoft's Face Recognition API
 https://offering.solutions/blog/articles/2018/04/23/starting-with-angular-and-microsoft-face-recognition-api/
 Adding an external Microsoft login to IdentityServer4
