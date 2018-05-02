@@ -1,3 +1,5 @@
+Adding an external Microsoft login to IdentityServer4
+https://github.com/damienbod/AspNetCoreID4External
 Great Angular Material Components samples - Michael Prentice ****
 https://stackblitz.com/@Splaktar
 1. Dynamic Flow Button
