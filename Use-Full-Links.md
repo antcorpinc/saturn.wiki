@@ -1,3 +1,5 @@
+Starting with Angular and Microsoft's Face Recognition API
+https://offering.solutions/blog/articles/2018/04/23/starting-with-angular-and-microsoft-face-recognition-api/
 Adding an external Microsoft login to IdentityServer4
 https://github.com/damienbod/AspNetCoreID4External
 Great Angular Material Components samples - Michael Prentice ****
