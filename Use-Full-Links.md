@@ -1,3 +1,5 @@
+Upgrading an Application to Angular 6: Step By Step
+https://blog.codewithdan.com/2018/05/03/upgrading-an-application-to-angular-6-step-by-step/?platform=hootsuite
 ng conf 2018
 https://blog.angular.io/trip-report-from-ng-conf-2018-1e8654053205
 Starting with Angular and Microsoft's Face Recognition API
