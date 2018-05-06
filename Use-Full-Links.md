@@ -1,3 +1,5 @@
+Integrating Angular Unit Tests With Visual Studio Team Services (VSTS) Using Headless Chrome and Puppeteer
+https://blogs.msdn.microsoft.com/wael-kdouh/2018/05/03/integrating-angular-unit-tests-with-visual-studio-team-services-vsts-using-headless-chrome-and-puppeteer/
 pwa with ng
 https://pwa.ng/
 Upgrading an Application to Angular 6: Step By Step
