@@ -1,3 +1,5 @@
+6 Best Practices & Pro Tips when using Angular CLI
+https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81
 Integrating Angular Unit Tests With Visual Studio Team Services (VSTS) Using Headless Chrome and Puppeteer
 https://blogs.msdn.microsoft.com/wael-kdouh/2018/05/03/integrating-angular-unit-tests-with-visual-studio-team-services-vsts-using-headless-chrome-and-puppeteer/
 pwa with ng
