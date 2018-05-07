@@ -1,3 +1,6 @@
+http://ASP.NET  Core OIDC Hybrid Flow with Web API, IdentityServer4 NWebSec
+Updated to .NET Core 2.1 preview 2, new Identity Views, 2FA Authenticator, IHttpClientFactory, bootstrap 4.1.0
+https://github.com/damienbod/AspNetCoreHybridFlowWithApi
 PWA - 
 https://www.youtube.com/watch?v=goafiwzhKMI
 
