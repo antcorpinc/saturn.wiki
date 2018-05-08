@@ -1,3 +1,5 @@
+Upgrading an Application to Angular 6: Step By Step
+https://blog.codewithdan.com/2018/05/03/upgrading-an-application-to-angular-6-step-by-step/?platform=hootsuite
 http://ASP.NET  Core OIDC Hybrid Flow with Web API, IdentityServer4 NWebSec
 Updated to .NET Core 2.1 preview 2, new Identity Views, 2FA Authenticator, IHttpClientFactory, bootstrap 4.1.0
 https://github.com/damienbod/AspNetCoreHybridFlowWithApi
