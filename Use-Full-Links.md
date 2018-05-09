@@ -1,3 +1,5 @@
+angular material design guidelines
+https://material.io/
 HTTP angular interceptor
 https://stackblitz.com/edit/angular-fake-http-response?file=src%2Fapp%2Fhttp.interceptor.ts
 Updated: http://ASP.NET  Core 2.1 rc1, SignalR  2.1 rc1 with Angular 6
