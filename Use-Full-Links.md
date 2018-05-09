@@ -1,3 +1,6 @@
+Updated: http://ASP.NET  Core 2.1 rc1, SignalR  2.1 rc1 with Angular 6
+https://github.com/damienbod/AspNetCoreAngularSignalR
+https://github.com/damienbod/AspNetCoreAngularSignalRSecurity
 Upgrading an Application to Angular 6: Step By Step
 https://blog.codewithdan.com/2018/05/03/upgrading-an-application-to-angular-6-step-by-step/?platform=hootsuite
 http://ASP.NET  Core OIDC Hybrid Flow with Web API, IdentityServer4 NWebSec
