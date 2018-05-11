@@ -1,3 +1,5 @@
+What's new in Angular (Google I/O '18)
+https://www.youtube.com/watch?v=jnp_ny4SOQE&feature=youtu.be
 Updating my AlbumViewer to ASP.NET Core 2.1 and Angular 6.0 - Rick Strawl ***
 https://weblog.west-wind.com/posts/2018/May/09/Updating-my-AlbumViewer-to-ASPNET-Core-21-and-Angular-60
 angular material design guidelines
