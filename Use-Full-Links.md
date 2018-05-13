@@ -1,3 +1,5 @@
+Functional Programming in js - map, filters arrays ....
+https://www.telerik.com/blogs/functional-programming-with-javascript-object-arrays
 What's new in Angular (Google I/O '18)
 https://www.youtube.com/watch?v=jnp_ny4SOQE&feature=youtu.be
 Updating my AlbumViewer to ASP.NET Core 2.1 and Angular 6.0 - Rick Strawl ***
