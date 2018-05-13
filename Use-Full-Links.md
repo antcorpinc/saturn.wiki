@@ -1,3 +1,4 @@
+https://loiane.com/2018/05/upgrading-to-angular-v6/
 Functional Programming in js - map, filters arrays ....
 https://www.telerik.com/blogs/functional-programming-with-javascript-object-arrays
 What's new in Angular (Google I/O '18)
