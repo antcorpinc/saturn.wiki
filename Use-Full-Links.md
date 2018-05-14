@@ -1,3 +1,5 @@
+Supporting both Local and Windows Authentication in http://ASP.NET  Core MVC using IdentityServer4
+https://damienbod.com/2018/04/15/supporting-both-local-and-windows-authentication-in-asp-net-core-mvc-using-identityserver4/
 https://loiane.com/2018/05/upgrading-to-angular-v6/
 Functional Programming in js - map, filters arrays ....
 https://www.telerik.com/blogs/functional-programming-with-javascript-object-arrays
