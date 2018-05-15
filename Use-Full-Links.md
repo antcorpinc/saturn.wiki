@@ -1,4 +1,5 @@
-
+Updating my AlbumViewer to ASP.NET Core 2.1 and Angular 6.0 -- Rick Strawl ***
+https://weblog.west-wind.com/posts/2018/May/09/Updating-my-AlbumViewer-to-ASPNET-Core-21-and-Angular-60
 OAUTH AUTHENTICATION WITH PKCE FOR A .NET CORE CONSOLE NATIVE APPLICATION - identity server 
 https://damienbod.com/2018/04/25/oauth-authentication-with-pkce-for-a-net-core-console-native-application/
 Supporting both Local and Windows Authentication in http://ASP.NET  Core MVC using IdentityServer4
