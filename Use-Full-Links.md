@@ -1,3 +1,4 @@
+
 OAUTH AUTHENTICATION WITH PKCE FOR A .NET CORE CONSOLE NATIVE APPLICATION - identity server 
 https://damienbod.com/2018/04/25/oauth-authentication-with-pkce-for-a-net-core-console-native-application/
 Supporting both Local and Windows Authentication in http://ASP.NET  Core MVC using IdentityServer4
@@ -31,6 +32,8 @@ https://blogs.msdn.microsoft.com/wael-kdouh/2018/05/03/integrating-angular-unit-
 pwa with ng
 https://pwa.ng/
 Upgrading an Application to Angular 6: Step By Step
+angular cli 6
+https://www.youtube.com/watch?v=IZEolKjcjks&feature=youtu.be
 https://blog.codewithdan.com/2018/05/03/upgrading-an-application-to-angular-6-step-by-step/?platform=hootsuite
 ng conf 2018
 https://blog.angular.io/trip-report-from-ng-conf-2018-1e8654053205
