@@ -1,3 +1,5 @@
+Angular 6 and asp.net core 2.1 -- Dan Wahlin ***
+https://github.com/DanWahlin/Angular-ASPNET-Core-Seed?platform=hootsuite
 Angular Material 6 with samples
 https://docs.google.com/presentation/d/1yXMuzIqlWcF2RRkBgg8B7crQSN4CMtW91d6wBt_QeuE/edit#slide=id.g39e1f5b24d_0_128
 Updating my AlbumViewer to ASP.NET Core 2.1 and Angular 6.0 -- Rick Strawl ***
