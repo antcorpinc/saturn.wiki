@@ -1,3 +1,5 @@
+Performance Benchmarks
+http://www.techempower.com/benchmarks/
 Angular 6 and asp.net core 2.1 -- Dan Wahlin ***
 https://github.com/DanWahlin/Angular-ASPNET-Core-Seed?platform=hootsuite
 Angular Material 6 with samples
