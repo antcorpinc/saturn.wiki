@@ -1,3 +1,4 @@
+DevOps https://medium.com/pluralsight/featured-channel-devops-a127f8d7eef3 ***
 Performance Benchmarks
 http://www.techempower.com/benchmarks/
 Angular 6 and asp.net core 2.1 -- Dan Wahlin ***
