@@ -1,3 +1,5 @@
+Paste jSon as Code in VS Code extension
+https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype&WT.mc_id=vscode-twitter-shboyer
 DevOps https://medium.com/pluralsight/featured-channel-devops-a127f8d7eef3 ***
 Performance Benchmarks
 http://www.techempower.com/benchmarks/
