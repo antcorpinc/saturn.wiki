@@ -1,3 +1,5 @@
+OpenID Connect in Depth Code and Slides - Kevin Dockx ***
+https://www.kevindockx.com/techorama-session-openid-connect-in-depth-code-and-slides/
 Ef Core Power Tools
 https://github.com/ErikEJ/EFCorePowerTools/wiki/Power-Tools
 asp.net core security with identity server 4 Damien Bod ***
