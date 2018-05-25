@@ -1,3 +1,5 @@
+Ef Core Power Tools
+https://github.com/ErikEJ/EFCorePowerTools/wiki/Power-Tools
 asp.net core security with identity server 4 Damien Bod ***
 https://github.com/damienbod/presentations/tree/master/.NET%20Group%20Zurich
 https://github.com/damienbod/AspNetCoreWindowsAuth
