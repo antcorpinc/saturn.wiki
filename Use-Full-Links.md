@@ -1,3 +1,5 @@
+Elon Musk - Productivity Tips
+https://www.thriveglobal.com/stories/29697-elon-musk-emailed-tesla-employees-tips-on-how-to-be-more-productive-these-are-his-7-suggestions?utm_source=Arianna&utm_medium=LinkedIn
 Hot Visual Studio Extensions ***
 https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Hot-Extensions
 OpenID Connect in Depth Code and Slides - Kevin Dockx ***
