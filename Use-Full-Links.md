@@ -1,3 +1,5 @@
+Hot Visual Studio Extensions ***
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Hot-Extensions
 OpenID Connect in Depth Code and Slides - Kevin Dockx ***
 https://www.kevindockx.com/techorama-session-openid-connect-in-depth-code-and-slides/
 Ef Core Power Tools
