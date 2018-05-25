@@ -1,3 +1,6 @@
+asp.net core security with identity server 4 Damien Bod ***
+https://github.com/damienbod/presentations/tree/master/.NET%20Group%20Zurich
+https://github.com/damienbod/AspNetCoreWindowsAuth
 Paste jSon as Code in VS Code extension
 https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype&WT.mc_id=vscode-twitter-shboyer
 DevOps https://medium.com/pluralsight/featured-channel-devops-a127f8d7eef3 ***
