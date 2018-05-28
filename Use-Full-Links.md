@@ -1,3 +1,5 @@
+Pass http://ASP.NET  Core Appsettings Values to Angular via an API Call #aspnetcore #angular ****
+https://elanderson.net/2018/05/pass-asp-net-core-appsettings-values-to-angular-via-an-api-call/
 Elon Musk - Productivity Tips
 https://www.thriveglobal.com/stories/29697-elon-musk-emailed-tesla-employees-tips-on-how-to-be-more-productive-these-are-his-7-suggestions?utm_source=Arianna&utm_medium=LinkedIn
 Hot Visual Studio Extensions ***
