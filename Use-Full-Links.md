@@ -1,3 +1,4 @@
+Logo in the application --> Use reference of Green Nations and use the same logo and modify it as required so that the dimensions remain the same as looks OK on screen
 Pass http://ASP.NET  Core Appsettings Values to Angular via an API Call #aspnetcore #angular ****
 https://elanderson.net/2018/05/pass-asp-net-core-appsettings-values-to-angular-via-an-api-call/
 Elon Musk - Productivity Tips
