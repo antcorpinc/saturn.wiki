@@ -1,3 +1,5 @@
+Good website on angular in depth
+https://blog.angularindepth.com/insiders-guide-into-interceptors-and-httpclient-mechanics-in-angular-103fbdb397bf
 Angular Theming
 https://stackblitz.com/edit/angular-themeing?file=src%2Fapp%2Fapp.component.ts
 Logo in the application --> Use reference of Green Nations and use the same logo and modify it as required so that the dimensions remain the same as looks OK on screen
