@@ -1,3 +1,6 @@
+Angular Performance ***
+https://slides.com/webmax/angular-perf-amsterdamjs#/
+https://github.com/webmaxru/angular-perf
 Good website on angular in depth
 https://blog.angularindepth.com/insiders-guide-into-interceptors-and-httpclient-mechanics-in-angular-103fbdb397bf
 Angular Theming
