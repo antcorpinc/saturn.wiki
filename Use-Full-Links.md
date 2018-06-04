@@ -1,3 +1,5 @@
+Creating Self Signed Certificate
+https://manuel-rauber.com/2018/06/04/how-to-create-a-self-signed-san-certificate-the-easy-way/
 Error Handling in Angular
 https://medium.com/@aleixsuau/error-handling-angular-859d529fa53a
 Using Trello in angular
