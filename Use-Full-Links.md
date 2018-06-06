@@ -1,3 +1,8 @@
+Creating PWA with Angular 6 using Angular Material
+https://www.youtube.com/watch?v=0UKJbtdPx4I
+Setting up Angular 6 SEO in a Few Seconds? I'll show you how
+https://www.youtube.com/watch?time_continue=2&v=hxG9nuvnh-A
+
 Creating Self Signed Certificate
 https://manuel-rauber.com/2018/06/04/how-to-create-a-self-signed-san-certificate-the-easy-way/
 Error Handling in Angular
