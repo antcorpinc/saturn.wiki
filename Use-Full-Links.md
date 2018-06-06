@@ -1,3 +1,5 @@
+Entity Framework Core Power Tools adds support for .NET Core 2.1 / EF Core 2.1 projects
+https://github.com/ErikEJ/EFCorePowerTools/wiki
 Creating PWA with Angular 6 using Angular Material
 https://www.youtube.com/watch?v=0UKJbtdPx4I
 Setting up Angular 6 SEO in a Few Seconds? I'll show you how
