@@ -1,3 +1,5 @@
+Asp.net COre nested apps with identity server 4
+http://dhickey.ie/2018/06/09/aspnet-core-nested-apps/
 Angular Material File Tree
 https://material-tree.stackblitz.io/
 Key MIcrosoft Sessions
