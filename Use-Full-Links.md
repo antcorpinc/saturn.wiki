@@ -1,3 +1,5 @@
+External JavaScript dependencies in Typescript and Angular 2
+https://weblog.west-wind.com/posts/2016/Sep/12/External-JavaScript-dependencies-in-Typescript-and-Angular-2
 How to Modify Visual Studio 2017 or Install Preview Versions
 https://ardalis.com/how-to-modify-visual-studio-2017-or-install-preview-versions
 The complete guide to Angular Material Themes
