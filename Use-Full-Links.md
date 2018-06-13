@@ -1,3 +1,5 @@
+ASP.NET Core Swagger UI Authorization using IdentityServer4
+https://www.scottbrady91.com/Identity-Server/ASPNET-Core-Swagger-UI-Authorization-using-IdentityServer4
 Angular Material  ***
 https://egghead.io/courses/structure-angular-apps-with-angular-material-components
 Deploy an Angular Application to IIS
