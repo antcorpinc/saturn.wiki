@@ -1,3 +1,5 @@
+ASP.NET Core Identity Series – Deep dive in Authorization
+https://chsakell.com/2018/06/13/asp-net-core-identity-series-deep-dive-in-authorization/
 ASP.NET Core Swagger UI Authorization using IdentityServer4
 https://www.scottbrady91.com/Identity-Server/ASPNET-Core-Swagger-UI-Authorization-using-IdentityServer4
 Angular Material  ***
