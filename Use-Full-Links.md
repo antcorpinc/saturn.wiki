@@ -1,3 +1,5 @@
+Everything you need to know about debugging Angular applications
+https://blog.angularindepth.com/everything-you-need-to-know-about-debugging-angular-applications-d308ed8a51b4
 Migrating Angular Apps to RxJS v6 Best Practices
 https://www.youtube.com/watch?v=w35u1TIhxhc&feature=youtu.be&a=
 
