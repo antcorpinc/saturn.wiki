@@ -1,3 +1,6 @@
+Migrating Angular Apps to RxJS v6 Best Practices
+https://www.youtube.com/watch?v=w35u1TIhxhc&feature=youtu.be&a=
+
 ASP.NET Core Identity Series – Deep dive in Authorization
 https://chsakell.com/2018/06/13/asp-net-core-identity-series-deep-dive-in-authorization/
 ASP.NET Core Swagger UI Authorization using IdentityServer4
