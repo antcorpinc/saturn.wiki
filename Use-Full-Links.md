@@ -1,3 +1,5 @@
+8 Tips for Maximizing Your Productivity
+https://blog.codewithdan.com/2018/06/15/8-tips-for-maximizing-your-productivity/?platform=hootsuite - Dan Wahlin **
 Everything you need to know about debugging Angular applications
 https://blog.angularindepth.com/everything-you-need-to-know-about-debugging-angular-applications-d308ed8a51b4
 Migrating Angular Apps to RxJS v6 Best Practices
