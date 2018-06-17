@@ -1,3 +1,5 @@
+Identity Server 4 slides ***
+https://speakerdeck.com/leastprivilege/authorization-for-modern-applications?slide=1
 UPdating angular to 6 and asp.net core to 2.1
 https://github.com/damienbod/AngularAutoSaveCommands ** Damien Bod
 8 Tips for Maximizing Your Productivity
