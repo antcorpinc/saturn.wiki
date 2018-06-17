@@ -1,3 +1,5 @@
+UPdating angular to 6 and asp.net core to 2.1
+https://github.com/damienbod/AngularAutoSaveCommands ** Damien Bod
 8 Tips for Maximizing Your Productivity
 https://blog.codewithdan.com/2018/06/15/8-tips-for-maximizing-your-productivity/?platform=hootsuite - Dan Wahlin **
 Everything you need to know about debugging Angular applications
