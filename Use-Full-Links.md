@@ -1,3 +1,6 @@
+Deploying an ASP.NET Core Application to Google Cloud Platform
+https://elanderson.net/2018/06/deploying-an-asp-net-core-application-to-google-cloud-platform/
+
 Identity Server 4 slides ***
 https://speakerdeck.com/leastprivilege/authorization-for-modern-applications?slide=1
 UPdating angular to 6 and asp.net core to 2.1
