@@ -1,3 +1,5 @@
+Optimized Angular apps: smaller, faster, better - Maxim Salnikov
+https://www.youtube.com/watch?v=K0IhJ99D_vw&feature=youtu.be&t=20m50s
 Deploying an ASP.NET Core Application to Google Cloud Platform
 https://elanderson.net/2018/06/deploying-an-asp-net-core-application-to-google-cloud-platform/
 
