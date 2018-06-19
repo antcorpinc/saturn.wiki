@@ -1,3 +1,5 @@
+angular-consume-asp-net-core-signalr-values-in-an-angular-application
+https://egghead.io/lessons/angular-consume-asp-net-core-signalr-values-in-an-angular-application
 Staying up-to-date with .NET Container Images
 https://blogs.msdn.microsoft.com/dotnet/2018/06/18/staying-up-to-date-with-net-container-images/
 Optimized Angular apps: smaller, faster, better - Maxim Salnikov
