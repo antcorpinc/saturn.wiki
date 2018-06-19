@@ -1,3 +1,5 @@
+Staying up-to-date with .NET Container Images
+https://blogs.msdn.microsoft.com/dotnet/2018/06/18/staying-up-to-date-with-net-container-images/
 Optimized Angular apps: smaller, faster, better - Maxim Salnikov
 https://www.youtube.com/watch?v=K0IhJ99D_vw&feature=youtu.be&t=20m50s
 Deploying an ASP.NET Core Application to Google Cloud Platform
