@@ -1,3 +1,5 @@
+Migrate from ASP.NET Core 2.0 to 2.1
+https://docs.microsoft.com/en-us/aspnet/core/migration/20_21?view=aspnetcore-2.1
 angular-consume-asp-net-core-signalr-values-in-an-angular-application
 https://egghead.io/lessons/angular-consume-asp-net-core-signalr-values-in-an-angular-application
 Staying up-to-date with .NET Container Images
