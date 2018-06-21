@@ -1,3 +1,5 @@
+Fast HTTP Caching With Angular HTTP Observables ** Steven fluin
+https://www.youtube.com/watch?v=Yf1FfhMetjs&feature=youtu.be&a=
 Migrate from ASP.NET Core 2.0 to 2.1
 https://docs.microsoft.com/en-us/aspnet/core/migration/20_21?view=aspnetcore-2.1
 angular-consume-asp-net-core-signalr-values-in-an-angular-application
