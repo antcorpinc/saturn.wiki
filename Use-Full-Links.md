@@ -1,3 +1,5 @@
+Entity Framework Core with multiple DB Contexts, Schemas and Projects
+https://www.codeproject.com/Articles/1237253/Entity-Framework-Core-with-multiple-DB-Contexts-Sc
 NDC Oslo 2018 ngvikings ***
 Reactive Sticky Header in Angular
 https://netbasal.com/reactive-sticky-header-in-angular-12dbffb3f1d3
