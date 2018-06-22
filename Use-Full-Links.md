@@ -1,3 +1,5 @@
+Reactive Sticky Header in Angular
+https://netbasal.com/reactive-sticky-header-in-angular-12dbffb3f1d3
 How to Do JWT Authentication with an Angular 6 SPA
 https://www.toptal.com/angular/angular-6-jwt-authentication
 Fast HTTP Caching With Angular HTTP Observables ** Steven fluin
