@@ -1,3 +1,5 @@
+How to Do JWT Authentication with an Angular 6 SPA
+https://www.toptal.com/angular/angular-6-jwt-authentication
 Fast HTTP Caching With Angular HTTP Observables ** Steven fluin
 https://www.youtube.com/watch?v=Yf1FfhMetjs&feature=youtu.be&a=
 Migrate from ASP.NET Core 2.0 to 2.1
