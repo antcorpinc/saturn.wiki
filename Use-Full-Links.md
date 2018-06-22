@@ -1,4 +1,4 @@
-NDC Oslo 2018 ***
+NDC Oslo 2018 ngvikings ***
 Reactive Sticky Header in Angular
 https://netbasal.com/reactive-sticky-header-in-angular-12dbffb3f1d3
 How to Do JWT Authentication with an Angular 6 SPA
