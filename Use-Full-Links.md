@@ -1,3 +1,4 @@
+barry dorams *** https://idunno.org/
 pwa with angular sample and slide
 https://github.com/thinktecture/hackschool-pwa
 https://speakerdeck.com/steffenjahr/web-goes-native-progressive-web-apps-pwa-with-angular-in-action?slide=33
