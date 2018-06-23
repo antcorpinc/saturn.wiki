@@ -1,5 +1,6 @@
-pwa with angular sample
+pwa with angular sample and slide
 https://github.com/thinktecture/hackschool-pwa
+https://speakerdeck.com/steffenjahr/web-goes-native-progressive-web-apps-pwa-with-angular-in-action?slide=33
 @aspnet core + @angular photo booth app, do it yourself
 https://davidpine.net/blog/photo-booth/
 Entity Framework Core with multiple DB Contexts, Schemas and Projects
