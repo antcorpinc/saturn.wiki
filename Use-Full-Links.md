@@ -1,3 +1,5 @@
+@aspnet core + @angular photo booth app, do it yourself
+https://davidpine.net/blog/photo-booth/
 Entity Framework Core with multiple DB Contexts, Schemas and Projects
 https://www.codeproject.com/Articles/1237253/Entity-Framework-Core-with-multiple-DB-Contexts-Sc
 NDC Oslo 2018 ngvikings ***
