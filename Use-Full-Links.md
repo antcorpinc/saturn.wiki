@@ -1,3 +1,5 @@
+Deploying an ASP.NET Core Application to Amazon Web Services
+https://elanderson.net/2018/06/deploying-an-asp-net-core-application-to-amazon-web-services/
 VSTS and EF Core Migrations
 https://blog.johnnyreilly.com/2018/06/vsts-and-ef-core-migrations.html?spref=tw
 barry dorams *** https://idunno.org/
