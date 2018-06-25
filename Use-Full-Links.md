@@ -1,3 +1,5 @@
+Writing APIs in ASP.NET Core 2.1 with the ApiController Attribute
+https://rolandguijt.com/the-good-apicontroller-does-in-asp-net-core-2-1/
 Deploying an ASP.NET Core Application to Amazon Web Services
 https://elanderson.net/2018/06/deploying-an-asp-net-core-application-to-amazon-web-services/
 VSTS and EF Core Migrations
