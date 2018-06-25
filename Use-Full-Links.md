@@ -1,3 +1,5 @@
+VSTS and EF Core Migrations
+https://blog.johnnyreilly.com/2018/06/vsts-and-ef-core-migrations.html?spref=tw
 barry dorams *** https://idunno.org/
 pwa with angular sample and slide
 https://github.com/thinktecture/hackschool-pwa
