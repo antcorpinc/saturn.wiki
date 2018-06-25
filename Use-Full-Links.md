@@ -1,3 +1,5 @@
+Observables are “just functions”, but also collections… How do I name them?
+https://medium.com/@benlesh/observables-are-just-functions-but-also-collections-how-do-i-name-them-918c5ce2f64
 Writing APIs in ASP.NET Core 2.1 with the ApiController Attribute
 https://rolandguijt.com/the-good-apicontroller-does-in-asp-net-core-2-1/
 Deploying an ASP.NET Core Application to Amazon Web Services
