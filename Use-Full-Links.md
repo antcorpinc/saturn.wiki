@@ -1,3 +1,7 @@
+Tip from Stephen Fluin ***
+Here's your #Angular performance tip of the day. MEASURE YOUR BUNDLES:
+ng build --prod --source-map
+npx source-map-explorer dist/*/main*js
 
 Handling Observables with NgIf and the Async Pipe
 https://toddmotto.com/angular-ngif-async-pipe
