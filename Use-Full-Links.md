@@ -1,3 +1,5 @@
+Art to remember / forget ***
+https://www.pluralsight.com/resource-center/infographics/discover-the-science-behind-forgetting-and-conquer-it
 Sample of using async pipe in html for http calls --Min 13:00 Stephen Fluin ***
 https://www.youtube.com/watch?v=Ad3fj9V7s6A&feature=youtu.be&a=
 
