@@ -1,3 +1,5 @@
+Handling Observables with NgIf and the Async Pipe
+https://toddmotto.com/angular-ngif-async-pipe
 Art to remember / forget ***
 https://www.pluralsight.com/resource-center/infographics/discover-the-science-behind-forgetting-and-conquer-it
 Sample of using async pipe in html for http calls --Min 13:00 Stephen Fluin ***
