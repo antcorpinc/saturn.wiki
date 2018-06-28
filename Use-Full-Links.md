@@ -1,3 +1,5 @@
+Understanding Angular Structural Directives
+https://netbasal.com/understanding-angular-structural-directives-659acd0f67e
 Observables are “just functions”, but also collections… How do I name them?
 https://medium.com/@benlesh/observables-are-just-functions-but-also-collections-how-do-i-name-them-918c5ce2f64
 Writing APIs in ASP.NET Core 2.1 with the ApiController Attribute
