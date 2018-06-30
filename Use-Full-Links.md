@@ -1,3 +1,5 @@
+angular-consume-asp-net-core-signalr-values-in-an-angular-application
+https://egghead.io/lessons/angular-consume-asp-net-core-signalr-values-in-an-angular-application
 Tip from Stephen Fluin ***
 Here's your #Angular performance tip of the day. MEASURE YOUR BUNDLES:
 ng build --prod --source-map
