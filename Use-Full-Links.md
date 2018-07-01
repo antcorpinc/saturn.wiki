@@ -1,3 +1,5 @@
+Asp.net core signal R and angular
+https://github.com/FabianGosebrink/ASPNETCore-Angular-SignalR-Typescript
 ASP.NET CORE + ANGULAR PHOTO BOOTH APP
 https://davidpine.net/blog/photo-booth/
 angular-consume-asp-net-core-signalr-values-in-an-angular-application
