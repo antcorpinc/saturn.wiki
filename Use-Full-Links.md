@@ -1,3 +1,5 @@
+ASP.NET CORE + ANGULAR PHOTO BOOTH APP
+https://davidpine.net/blog/photo-booth/
 angular-consume-asp-net-core-signalr-values-in-an-angular-application
 https://egghead.io/lessons/angular-consume-asp-net-core-signalr-values-in-an-angular-application
 Tip from Stephen Fluin ***
