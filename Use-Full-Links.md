@@ -1,3 +1,5 @@
+Deploying an ASP.NET Core Application to Microsoft Azure
+https://itnext.io/deploying-an-asp-net-core-application-to-microsoft-azure-a3a1481fba78
 Asp.net core signal R and angular
 https://github.com/FabianGosebrink/ASPNETCore-Angular-SignalR-Typescript
 https://speakerdeck.com/fabiangosebrink/real-time-web-applications-with-angular-and-asp-dot-net-core-signalr
