@@ -1,3 +1,5 @@
+Migrating to Entity Framework Core Seed Data
+https://rehansaeed.com/migrating-to-entity-framework-core-seed-data/
 Deploying an ASP.NET Core Application to Microsoft Azure
 https://itnext.io/deploying-an-asp-net-core-application-to-microsoft-azure-a3a1481fba78
 Asp.net core signal R and angular
