@@ -1,4 +1,4 @@
-Angular Cachine --> See angular Air on angular caching ***
+Angular Caching --> See angular Air on angular caching ***
 Migrating to Entity Framework Core Seed Data
 https://rehansaeed.com/migrating-to-entity-framework-core-seed-data/
 Deploying an ASP.NET Core Application to Microsoft Azure
