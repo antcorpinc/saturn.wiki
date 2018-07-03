@@ -1,3 +1,5 @@
+PWA using Angular ***
+https://www.youtube.com/watch?v=xmiX0N4RGFQ
 Angular Caching --> See angular Air on angular caching ***
 Migrating to Entity Framework Core Seed Data
 https://rehansaeed.com/migrating-to-entity-framework-core-seed-data/
