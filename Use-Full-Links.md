@@ -1,3 +1,5 @@
+RxJS: Eight Operators Worth Getting to Know
+https://netbasal.com/rxjs-eight-operators-worth-getting-to-know-2b6c18e601d
 PWA using Angular ***
 https://www.youtube.com/watch?v=xmiX0N4RGFQ
 Angular Caching --> See angular Air on angular caching ***
