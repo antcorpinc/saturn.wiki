@@ -1,3 +1,5 @@
+Using global tool "dotnet outdated" to check for the latest NuGet package updates
+https://tattoocoder.com/using-global-tool-dotnet-outdated-to-check-for-the-latest-nuget-package-updates/
 RxJS: Eight Operators Worth Getting to Know
 https://netbasal.com/rxjs-eight-operators-worth-getting-to-know-2b6c18e601d
 PWA using Angular ***
