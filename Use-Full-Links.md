@@ -1,3 +1,5 @@
+Deploying an ASP.NET Core Application to Amazon Web Services
+https://itnext.io/deploying-an-asp-net-core-application-to-amazon-web-services-c0d1be48d44b
 Making Javascript tolerable - TypeScript
 https://www.youtube.com/watch?v=L7IY9vKO2Bw&feature=youtu.be
 Using global tool "dotnet outdated" to check for the latest NuGet package updates
