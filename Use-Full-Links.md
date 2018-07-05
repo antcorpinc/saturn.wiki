@@ -1,3 +1,5 @@
+Making Javascript tolerable - TypeScript
+https://www.youtube.com/watch?v=L7IY9vKO2Bw&feature=youtu.be
 Using global tool "dotnet outdated" to check for the latest NuGet package updates
 https://tattoocoder.com/using-global-tool-dotnet-outdated-to-check-for-the-latest-nuget-package-updates/
 RxJS: Eight Operators Worth Getting to Know
