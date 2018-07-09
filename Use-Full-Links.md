@@ -1,3 +1,6 @@
+Enabling source maps
+https://developers.google.com/web/tools/chrome-devtools/javascript/source-maps
+
 Q&A with Brock Allen: Top Tips for Securing ASP.NET Core
 https://visualstudiomagazine.com/articles/2018/07/09/aspnet-security-tips.aspx
 The Extensive Guide to Creating Streams in RxJS
