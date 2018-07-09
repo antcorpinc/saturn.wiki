@@ -1,4 +1,4 @@
-Enabling source maps
+Enabling source maps in chrome dev
 https://developers.google.com/web/tools/chrome-devtools/javascript/source-maps
 
 Q&A with Brock Allen: Top Tips for Securing ASP.NET Core
