@@ -1,3 +1,5 @@
+Cleaner API Code with ResultFilter and ValueTuple
+https://github.com/KevinDockx/CleanCodeResultFilterSample
 Optimally Configuring Entity Framework Core
 https://rehansaeed.com/optimally-configuring-entity-framework-core/
 Deploying an ASP.NET Core Application to Amazon Web Services
