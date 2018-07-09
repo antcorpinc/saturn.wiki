@@ -1,3 +1,5 @@
+Latest Chrome EV version
+https://www.google.com/chrome/browser/canary.html
 Enabling source maps in chrome dev
 https://developers.google.com/web/tools/chrome-devtools/javascript/source-maps
 
