@@ -1,3 +1,5 @@
+Q&A with Brock Allen: Top Tips for Securing ASP.NET Core
+https://visualstudiomagazine.com/articles/2018/07/09/aspnet-security-tips.aspx
 The Extensive Guide to Creating Streams in RxJS
 https://blog.angularindepth.com/the-extensive-guide-to-creating-streams-in-rxjs-aaa02baaff9a
 Cleaner API Code with ResultFilter and ValueTuple
