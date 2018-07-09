@@ -1,3 +1,5 @@
+The Extensive Guide to Creating Streams in RxJS
+https://blog.angularindepth.com/the-extensive-guide-to-creating-streams-in-rxjs-aaa02baaff9a
 Cleaner API Code with ResultFilter and ValueTuple
 https://github.com/KevinDockx/CleanCodeResultFilterSample
 Optimally Configuring Entity Framework Core
