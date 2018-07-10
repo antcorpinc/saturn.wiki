@@ -1,3 +1,5 @@
+Memory Management in JS
+https://github.com/captainsafia/memory-management-in-js/blob/master/memory-management-in-js.ipynb
 Health monitoring in asp.net core
 https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/implement-resilient-applications/monitor-app-health
 Latest Chrome EV version
