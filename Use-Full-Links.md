@@ -1,3 +1,5 @@
+Health monitoring in asp.net core
+https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/implement-resilient-applications/monitor-app-health
 Latest Chrome EV version
 https://www.google.com/chrome/browser/canary.html
 Enabling source maps in chrome dev
