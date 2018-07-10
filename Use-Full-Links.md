@@ -1,3 +1,6 @@
+Clearing Memory
+https://github.com/angular/angular/issues/13725
+
 Memory Management in JS
 https://github.com/captainsafia/memory-management-in-js/blob/master/memory-management-in-js.ipynb
 Health monitoring in asp.net core
