@@ -1,3 +1,5 @@
+Overriding externally set headers and HTTP status codes in ASP.NET Core
+https://andrewlock.net/adding-validation-to-strongly-typed-configuration-objects-in-asp-net-core/
 Edit and produce videos in browser in angular
 https://app.clipchamp.com/
 Adding validation to strongly typed configuration objects in ASP.NET Core
