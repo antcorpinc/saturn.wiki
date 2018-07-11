@@ -1,3 +1,5 @@
+Edit and produce videos in browser in angular
+https://app.clipchamp.com/
 Adding validation to strongly typed configuration objects in ASP.NET Core
 https://andrewlock.net/adding-validation-to-strongly-typed-configuration-objects-in-asp-net-core/
 Clearing Memory
