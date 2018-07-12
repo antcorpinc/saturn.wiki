@@ -1,3 +1,5 @@
+Angular Top 10 Articles for the Past Month (v.July 2018)
+https://medium.mybridge.co/angular-top-10-articles-for-the-past-month-v-july-2018-d166b4667a4b
 Overriding externally set headers and HTTP status codes in ASP.NET Core
 https://andrewlock.net/adding-validation-to-strongly-typed-configuration-objects-in-asp-net-core/
 Edit and produce videos in browser in angular
