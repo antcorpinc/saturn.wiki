@@ -1,3 +1,5 @@
+Authentication and authorization in ASP.NET Core SignalR
+https://docs.microsoft.com/en-us/aspnet/core/signalr/authn-and-authz?view=aspnetcore-2.1
 preventing memory leaks in angular
 https://www.youtube.com/watch?v=1pCulBaw2sI
 Angular Top 10 Articles for the Past Month (v.July 2018)
