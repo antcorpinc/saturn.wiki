@@ -1,3 +1,5 @@
+Angular Elements, Part I: A Dynamic Dashboard In Four Steps With Web Components
+https://www.softwarearchitekt.at/post/2018/07/13/angular-elements-part-i-a-dynamic-dashboard-in-four-steps-with-web-components.aspx
 Using Elasticsearch with ASP.NET Core and Docker
 https://miroslavpopovic.com/posts/2018/07/elasticsearch-with-aspnet-core-and-docker
 Authentication and authorization in ASP.NET Core SignalR
