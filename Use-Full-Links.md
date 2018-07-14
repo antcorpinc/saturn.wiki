@@ -1,3 +1,8 @@
+Memory Leak links ***
+https://developers.google.com/web/tools/chrome-devtools/memory-problems/heap-snapshots
+https://developers.google.com/web/tools/chrome-devtools/memory-problems/#narrow-down-causes-of-memory-leaks
+
+
 Angular Elements, Part I: A Dynamic Dashboard In Four Steps With Web Components
 https://www.softwarearchitekt.at/post/2018/07/13/angular-elements-part-i-a-dynamic-dashboard-in-four-steps-with-web-components.aspx
 Using Elasticsearch with ASP.NET Core and Docker
