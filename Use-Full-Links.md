@@ -1,3 +1,5 @@
+Using Elasticsearch with ASP.NET Core and Docker
+https://miroslavpopovic.com/posts/2018/07/elasticsearch-with-aspnet-core-and-docker
 Authentication and authorization in ASP.NET Core SignalR
 https://docs.microsoft.com/en-us/aspnet/core/signalr/authn-and-authz?view=aspnetcore-2.1
 preventing memory leaks in angular
