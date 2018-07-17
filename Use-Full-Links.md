@@ -1,3 +1,5 @@
+7 Tips for Troubleshooting ASP.NET Core Startup Errors
+https://odetocode.com/blogs/scott/archive/2018/07/16/7-tips-for-troubleshooting-asp-net-core-startup-errors.aspx
 Memory Leak links ***
 https://developers.google.com/web/tools/chrome-devtools/memory-problems/heap-snapshots
 https://developers.google.com/web/tools/chrome-devtools/memory-problems/#narrow-down-causes-of-memory-leaks
