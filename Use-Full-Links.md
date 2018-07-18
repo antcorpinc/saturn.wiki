@@ -1,3 +1,5 @@
+Build Real-time Applications with ASP.NET Core SignalR
+https://www.codemag.com/article/1807061?platform=hootsuite
 Object.assign() vs Object Spread { … } In Angular Ngrx Reducers
 https://medium.com/@tomastrajan/object-assign-vs-object-spread-in-angular-ngrx-reducers-3d62ecb4a4b0
 The Complete Illustrated Flexbox Tutorial
