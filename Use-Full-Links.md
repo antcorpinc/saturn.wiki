@@ -1,3 +1,5 @@
+SQl Operations Studio
+https://blog.verslu.is/tools/sql-operations-studio-first-look/
 Build Real-time Applications with ASP.NET Core SignalR
 https://www.codemag.com/article/1807061?platform=hootsuite
 Object.assign() vs Object Spread { … } In Angular Ngrx Reducers
