@@ -1,3 +1,5 @@
+Optimally Configuring Entity Framework Core
+https://rehansaeed.com/optimally-configuring-entity-framework-core/
 .NET Core Code Coverage as a Global Tool with coverlet
 https://www.hanselman.com/blog/NETCoreCodeCoverageAsAGlobalToolWithCoverlet.aspx
 Building the Google Photos Web UI
