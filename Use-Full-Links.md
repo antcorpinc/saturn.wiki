@@ -1,3 +1,6 @@
+Angular Performance - Change Detection
+https://blog.thoughtram.io/angular/2016/02/22/angular-2-change-detection-explained.html#performance
+https://blog.angular-university.io/how-does-angular-2-change-detection-really-work/
 Optimally Configuring Entity Framework Core
 https://rehansaeed.com/optimally-configuring-entity-framework-core/
 .NET Core Code Coverage as a Global Tool with coverlet
