@@ -1,3 +1,5 @@
+.NET Core Code Coverage as a Global Tool with coverlet
+https://www.hanselman.com/blog/NETCoreCodeCoverageAsAGlobalToolWithCoverlet.aspx
 Building the Google Photos Web UI
 https://medium.com/google-design/google-photos-45b714dfbed1
 One-way template expression binding mechanism in Angular
