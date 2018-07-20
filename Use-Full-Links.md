@@ -1,3 +1,7 @@
+Building the Google Photos Web UI
+https://medium.com/google-design/google-photos-45b714dfbed1
+One-way template expression binding mechanism in Angular
+https://blog.angularindepth.com/one-way-template-expression-binding-mechanism-in-angular-5867b0dd7cb9
 Boosting Performance With The New updateOn Option in Angular v5
 https://netbasal.com/boosting-performance-with-the-new-updateon-option-in-angular-v5-18857279ace2
 unsubscribing routes
