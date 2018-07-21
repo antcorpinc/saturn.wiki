@@ -1,3 +1,5 @@
+Entity Framework Core – validating data and catching SQL errors
+https://www.thereformedprogrammer.net/entity-framework-core-validating-data-and-catching-sql-errors/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=ASP.NET%20Weekly
 Unit Testing in ASP.NET Core Web API
 https://code-maze.com/unit-testing-aspnetcore-web-api/
 Angular Performance - Change Detection
