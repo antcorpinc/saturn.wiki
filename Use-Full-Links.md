@@ -5,7 +5,8 @@ https://code-maze.com/unit-testing-aspnetcore-web-api/
 Angular Performance - Change Detection
 https://blog.thoughtram.io/angular/2016/02/22/angular-2-change-detection-explained.html#performance
 https://blog.angular-university.io/how-does-angular-2-change-detection-really-work/
-https://www.youtube.com/watch?v=CUxD91DWkGM
+https://www.youtube.com/watch?v=CUxD91DWkGM   ***
+https://github.com/thoughtram/angular2-change-detection-demos 
 Optimally Configuring Entity Framework Core
 https://rehansaeed.com/optimally-configuring-entity-framework-core/
 .NET Core Code Coverage as a Global Tool with coverlet
