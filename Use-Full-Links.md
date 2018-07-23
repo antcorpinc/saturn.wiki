@@ -1,3 +1,5 @@
+The Extensive Guide to Creating Streams in RxJS
+https://blog.angularindepth.com/the-extensive-guide-to-creating-streams-in-rxjs-aaa02baaff9a
 Clean Architecture - Steve Ardalis ***
 https://www.youtube.com/watch?v=k8cZUW4MS3I
 Entity Framework Core – validating data and catching SQL errors
