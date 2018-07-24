@@ -14,6 +14,7 @@ https://www.thereformedprogrammer.net/entity-framework-core-validating-data-and-
 Unit Testing in ASP.NET Core Web API
 https://code-maze.com/unit-testing-aspnetcore-web-api/
 Angular Performance - Change Detection
+https://blog.angularindepth.com/boosting-performance-of-angular-applications-with-manual-change-detection-42cb396110fb
 https://blog.angularindepth.com/everything-you-need-to-know-about-change-detection-in-angular-8006c51d206f
 https://blog.thoughtram.io/angular/2016/02/22/angular-2-change-detection-explained.html#performance
 https://blog.angular-university.io/how-does-angular-2-change-detection-really-work/
