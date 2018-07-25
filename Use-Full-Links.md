@@ -1,3 +1,5 @@
+Counting Who's Online... with SignalR!
+https://mailchi.mp/ardalis/dev-tip-1379121
 Reusing Angular code across mutiple apps
 https://www.youtube.com/watch?v=0N589xX2ZQw
 
