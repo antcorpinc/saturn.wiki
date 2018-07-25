@@ -1,3 +1,6 @@
+Reusing Angular code across mutiple apps
+https://www.youtube.com/watch?v=0N589xX2ZQw
+
 Using Angular Forms with ag-Grid
 https://medium.com/ag-grid/using-angular-forms-with-ag-grid-1efe00265535
 Angular CDK Tables
