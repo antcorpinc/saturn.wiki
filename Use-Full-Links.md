@@ -1,3 +1,5 @@
+Working with DOM in Angular: unexpected consequences and optimization techniques
+https://blog.angularindepth.com/working-with-dom-in-angular-unexpected-consequences-and-optimization-techniques-682ac09f6866
 Counting Who's Online... with SignalR!
 https://mailchi.mp/ardalis/dev-tip-1379121
 Reusing Angular code across mutiple apps
