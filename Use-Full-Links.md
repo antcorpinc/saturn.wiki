@@ -1,3 +1,5 @@
+ Angular for Designers w/ Stephen Fluin
+https://www.youtube.com/watch?v=Sld8hxW4VLY
 Working with DOM in Angular: unexpected consequences and optimization techniques
 https://blog.angularindepth.com/working-with-dom-in-angular-unexpected-consequences-and-optimization-techniques-682ac09f6866
 Counting Who's Online... with SignalR!
