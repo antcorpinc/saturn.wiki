@@ -1,3 +1,5 @@
+SQL Server on Linux or in Docker plus cross-platform SQL Operations Studio
+https://www.hanselman.com/blog/SQLServerOnLinuxOrInDockerPlusCrossplatformSQLOperationsStudio.aspx
 RxJS with Ben Lesh, Tracy Lee, and Jay Phelps
 https://devchat.tv/adv-in-angular/aia-199-rxjs-with-ben-lesh-tracy-lee-and-jay-phelps
 Introducing the New KeyValuePipe in Angular
