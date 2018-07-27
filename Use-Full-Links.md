@@ -1,3 +1,5 @@
+Introducing the New KeyValuePipe in Angular
+https://netbasal.com/introducing-the-new-keyvaluepipe-in-angular-435ac2205c72
  Angular for Designers w/ Stephen Fluin
 https://www.youtube.com/watch?v=Sld8hxW4VLY
 Working with DOM in Angular: unexpected consequences and optimization techniques
