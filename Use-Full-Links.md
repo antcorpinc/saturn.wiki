@@ -1,3 +1,5 @@
+EF Core Samples - Julier Lerman
+https://www.codemag.com/article/1807071?utm_source=twitter&utm_medium=social-owned&utm_campaign=sm-articles
 EF Core Power Tools
 https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
 SQL Server on Linux or in Docker plus cross-platform SQL Operations Studio
