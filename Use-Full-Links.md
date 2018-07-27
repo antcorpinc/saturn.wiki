@@ -1,3 +1,5 @@
+EF Core Power Tools
+https://marketplace.visualstudio.com/items?itemName=ErikEJ.EFCorePowerTools
 SQL Server on Linux or in Docker plus cross-platform SQL Operations Studio
 https://www.hanselman.com/blog/SQLServerOnLinuxOrInDockerPlusCrossplatformSQLOperationsStudio.aspx
 RxJS with Ben Lesh, Tracy Lee, and Jay Phelps
