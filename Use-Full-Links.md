@@ -1,3 +1,5 @@
+Solving first world problems with .NET Core and SignalR | Liam Elliott
+https://tv.ssw.com/7477/solving-first-world-problems-with-net-core-and-signalr-liam-elliott?WT.mc_id=link-twitter-jeliknes
 EF Core Samples - Julier Lerman
 https://www.codemag.com/article/1807071?utm_source=twitter&utm_medium=social-owned&utm_campaign=sm-articles
 EF Core Power Tools
