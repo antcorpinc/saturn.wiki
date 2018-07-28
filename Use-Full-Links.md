@@ -1,3 +1,5 @@
+Angular Elements, Part I: A Dynamic Dashboard In Four Steps With Web Components
+https://www.softwarearchitekt.at/post/2018/07/13/angular-elements-part-i-a-dynamic-dashboard-in-four-steps-with-web-components.aspx
 Solving first world problems with .NET Core and SignalR | Liam Elliott
 https://tv.ssw.com/7477/solving-first-world-problems-with-net-core-and-signalr-liam-elliott?WT.mc_id=link-twitter-jeliknes
 EF Core Samples - Julier Lerman
