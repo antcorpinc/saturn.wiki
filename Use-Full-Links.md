@@ -1,3 +1,5 @@
+Qualities of good leader - google
+https://www.inc.com/justin-bariso/google-spent-a-decade-researching-what-makes-a-great-boss-they-came-up-with-these-10-things.html
 Angular Elements, Part I: A Dynamic Dashboard In Four Steps With Web Components
 https://www.softwarearchitekt.at/post/2018/07/13/angular-elements-part-i-a-dynamic-dashboard-in-four-steps-with-web-components.aspx
 Solving first world problems with .NET Core and SignalR | Liam Elliott
