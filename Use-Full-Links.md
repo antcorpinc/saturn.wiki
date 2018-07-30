@@ -1,3 +1,5 @@
+Observable details
+https://netbasal.com/whos-afraid-of-observables-bde0dc4f48cc
 Qualities of good leader - google
 https://www.inc.com/justin-bariso/google-spent-a-decade-researching-what-makes-a-great-boss-they-came-up-with-these-10-things.html
 Angular Elements, Part I: A Dynamic Dashboard In Four Steps With Web Components
