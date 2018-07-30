@@ -1,3 +1,5 @@
+How to manually bootstrap an Angular application
+https://blog.angularindepth.com/how-to-manually-bootstrap-an-angular-application-9a36ccf86429
 Observable details
 https://netbasal.com/whos-afraid-of-observables-bde0dc4f48cc
 Qualities of good leader - google
