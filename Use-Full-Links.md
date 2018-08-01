@@ -1,3 +1,5 @@
+Angular Elements, Part I: A Dynamic Dashboard In Four Steps With Web Components
+https://www.softwarearchitekt.at/post/2018/07/13/angular-elements-part-i-a-dynamic-dashboard-in-four-steps-with-web-components.aspx
 How to manually bootstrap an Angular application
 https://blog.angularindepth.com/how-to-manually-bootstrap-an-angular-application-9a36ccf86429
 Observable details
