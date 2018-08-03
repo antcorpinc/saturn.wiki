@@ -1,3 +1,5 @@
+Implementing advanced DOM manipulation scenarios - Maxim NgWizard Koretskyi
+https://www.youtube.com/watch?v=vz9cNCkaPsY&index=2&list=WL
 https://swissangular.com/2018/08/01/weekly-2018-08-01/
 AngularLocalizationAspNetCore
 https://github.com/damienbod/AngularLocalizationAspNetCore
