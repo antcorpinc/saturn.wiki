@@ -1,3 +1,4 @@
+https://swissangular.com/2018/08/01/weekly-2018-08-01/
 AngularLocalizationAspNetCore
 https://github.com/damienbod/AngularLocalizationAspNetCore
 Angular Elements, Part I: A Dynamic Dashboard In Four Steps With Web Components
