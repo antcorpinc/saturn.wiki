@@ -1,3 +1,5 @@
+Adding Serilog to the ASP.NET Core Generic Host
+https://andrewlock.net/adding-serilog-to-the-asp-net-core-generic-host/
 Dynamic Nested Reactive Forms 
 https://medium.com/@joshblf/dynamic-nested-reactive-forms-in-angular-654c1d4a769a
 angular-search-experience
