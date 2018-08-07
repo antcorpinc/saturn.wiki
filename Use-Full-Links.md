@@ -1,3 +1,6 @@
+Best ear plugs
+https://www.t3.com/features/best-ear-plugs
+
 Adding Serilog to the ASP.NET Core Generic Host
 https://andrewlock.net/adding-serilog-to-the-asp-net-core-generic-host/
 Dynamic Nested Reactive Forms 
