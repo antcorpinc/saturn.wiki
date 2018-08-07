@@ -1,3 +1,5 @@
+angular-search-experience
+https://github.com/sfeir-open-source/angular-search-experience
 The Science of Color Contrast — An Expert Designer’s Guide
 https://medium.muz.li/the-science-of-color-contrast-an-expert-designers-guide-33e84c41d156
 Learn to combine RxJs sequences with super intuitive interactive diagrams
