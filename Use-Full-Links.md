@@ -1,3 +1,5 @@
+This one line of Javascript made FT.com 10 times slower
+https://medium.com/ft-product-technology/this-one-line-of-javascript-made-ft-com-10-times-slower-5afb02bfd93f
 Best ear plugs
 https://www.t3.com/features/best-ear-plugs
 
