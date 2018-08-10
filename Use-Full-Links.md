@@ -1,3 +1,6 @@
+Angular Console
+https://angularconsole.com/
+
 Sample UI application
 https://www.uplabs.com/collections
 This one line of Javascript made FT.com 10 times slower
