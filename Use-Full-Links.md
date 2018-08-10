@@ -1,3 +1,6 @@
+Angular Performance ***
+https://kuncevic.github.io/presentations/how-to-improve-the-performance-of-a-single-page-application.html#/links
+https://github.com/kuncevic/angular-modular-project-structure
 Angular Console
 https://angularconsole.com/
 
