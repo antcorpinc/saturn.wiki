@@ -1,3 +1,5 @@
+Angular Whats Coming
+https://slides.com/wassimchegham/angular-whats-coming-next-ng-talks-english/#/
 Angular Forms
 https://docs.google.com/presentation/d/1Zlu-9Gpz29t9j4gn8GCDwC5FPz2oAR0jKpqLuP1_K7M/edit
 https://github.com/juristr/superforms-talk
