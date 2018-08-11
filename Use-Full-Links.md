@@ -1,3 +1,7 @@
+Angular Forms
+https://docs.google.com/presentation/d/1Zlu-9Gpz29t9j4gn8GCDwC5FPz2oAR0jKpqLuP1_K7M/edit
+https://github.com/juristr/superforms-talk
+https://formly-js.github.io/ngx-formly/
 Angular Performance ***
 https://kuncevic.github.io/presentations/how-to-improve-the-performance-of-a-single-page-application.html#/links
 https://github.com/kuncevic/angular-modular-project-structure
