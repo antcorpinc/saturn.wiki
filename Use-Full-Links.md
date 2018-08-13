@@ -1,3 +1,5 @@
+Seeding Related Entities in EF Core 2.1's HasData()
+https://wildermuth.com/2018/08/12/Seeding-Related-Entities-in-EF-Core-2-1-s-HasData()
 ASP.NET Core - What's New in ASP.NET Core 2.1
 https://msdn.microsoft.com/magazine/mt829706?MC=WebDev&MC=ASPNET&MC=Vstudio&MC=JavaScript&MC=MobileDev
 Practical RxJS In The Wild 🦁— Requests with concatMap() vs mergeMap() vs forkJoin()
