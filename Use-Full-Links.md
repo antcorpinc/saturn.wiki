@@ -1,3 +1,5 @@
+ASP.NET Core - What's New in ASP.NET Core 2.1
+https://msdn.microsoft.com/magazine/mt829706?MC=WebDev&MC=ASPNET&MC=Vstudio&MC=JavaScript&MC=MobileDev
 Practical RxJS In The Wild 🦁— Requests with concatMap() vs mergeMap() vs forkJoin()
 https://blog.angularindepth.com/practical-rxjs-in-the-wild-requests-with-concatmap-vs-mergemap-vs-forkjoin-11e5b2efe293
 Angular Whats Coming
