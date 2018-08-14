@@ -1,3 +1,5 @@
+Angular Console
+https://www.youtube.com/watch?v=d2K2Cp8BJx0&feature=youtu.be
 Seeding Related Entities in EF Core 2.1's HasData()
 https://wildermuth.com/2018/08/12/Seeding-Related-Entities-in-EF-Core-2-1-s-HasData()
 ASP.NET Core - What's New in ASP.NET Core 2.1
