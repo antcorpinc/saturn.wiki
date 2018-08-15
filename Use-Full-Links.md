@@ -1,3 +1,5 @@
+Angular Performance
+https://www.youtube.com/watch?v=WP-d5CCuS60&feature=youtu.be
 6 best practices for develpoing angular apps
 https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81 
 Angular Console
