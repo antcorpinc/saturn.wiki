@@ -1,3 +1,5 @@
+Bottom app bar, inset FAB & branded components → Check out how we used #MaterialDesign in the @Google I/O 2018 app–now open source!
+https://android-developers.googleblog.com/2018/08/google-releases-source-for-google-io.html
 Why Developers Become Frustrated And Companies Can’t Find Talent
 https://codeburst.io/why-developers-become-frustrated-and-companies-cant-find-talent-c4114d8b72ac
 Angular Performance
