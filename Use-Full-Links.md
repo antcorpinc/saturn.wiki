@@ -1,3 +1,5 @@
+Why Developers Become Frustrated And Companies Can’t Find Talent
+https://codeburst.io/why-developers-become-frustrated-and-companies-cant-find-talent-c4114d8b72ac
 Angular Performance
 https://www.youtube.com/watch?v=WP-d5CCuS60&feature=youtu.be
 6 best practices for develpoing angular apps
