@@ -1,3 +1,5 @@
+Where To Store Angular Configurations
+https://davembush.github.io/where-to-store-angular-configurations/
 IMPLEMENTING A MULTI-TENANT OIDC AZURE AD EXTERNAL LOGIN FOR IDENTITYSERVER4
 https://damienbod.com/2018/08/15/implementing-a-multi-tenant-oidc-azure-ad-external-login-for-identityserver4/
 Free For Students 
