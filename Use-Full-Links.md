@@ -1,3 +1,5 @@
+Compile-time vs. Runtime configuration of your Angular App
+https://juristr.com/blog/2018/01/ng-app-runtime-config/
 Where To Store Angular Configurations
 https://davembush.github.io/where-to-store-angular-configurations/
 IMPLEMENTING A MULTI-TENANT OIDC AZURE AD EXTERNAL LOGIN FOR IDENTITYSERVER4
