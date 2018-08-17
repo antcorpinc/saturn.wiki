@@ -1,3 +1,5 @@
+DevOps with ASP.NET Core and Azure
+https://docs.microsoft.com/en-us/aspnet/core/azure/devops/?view=aspnetcore-2.1&WT.mc_id=-twitter-scottha
 Compile-time vs. Runtime configuration of your Angular App
 https://juristr.com/blog/2018/01/ng-app-runtime-config/
 Where To Store Angular Configurations
