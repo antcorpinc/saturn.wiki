@@ -1,3 +1,5 @@
+Testing Secure WebApi's
+https://ardalis.com/test-secure-web-apis-with-visual-studio-web-tests
 DevOps with ASP.NET Core and Azure
 https://docs.microsoft.com/en-us/aspnet/core/azure/devops/?view=aspnetcore-2.1&WT.mc_id=-twitter-scottha
 Compile-time vs. Runtime configuration of your Angular App
