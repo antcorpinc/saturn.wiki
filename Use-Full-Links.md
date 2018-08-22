@@ -1,3 +1,5 @@
+Using UseClass, UseFactory, UseValue & UseExisting with treeshakable providers in Angular
+https://blog.angularindepth.com/insiders-guide-into-interceptors-and-httpclient-mechanics-in-angular-103fbdb397bf
 Insider’s guide into interceptors and HttpClient mechanics in Angular
 https://blog.angularindepth.com/insiders-guide-into-interceptors-and-httpclient-mechanics-in-angular-103fbdb397bf
 Testing Secure WebApi's
