@@ -1,3 +1,5 @@
+Insider’s guide into interceptors and HttpClient mechanics in Angular
+https://blog.angularindepth.com/insiders-guide-into-interceptors-and-httpclient-mechanics-in-angular-103fbdb397bf
 Testing Secure WebApi's
 https://ardalis.com/test-secure-web-apis-with-visual-studio-web-tests
 DevOps with ASP.NET Core and Azure
