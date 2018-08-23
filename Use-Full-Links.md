@@ -1,3 +1,6 @@
+Carousel reference --> Rick Strahl(tweet)
+http://kenwheeler.github.io/slick/
+https://uppy.io/
 Using UseClass, UseFactory, UseValue & UseExisting with treeshakable providers in Angular
 https://blog.angularindepth.com/insiders-guide-into-interceptors-and-httpclient-mechanics-in-angular-103fbdb397bf
 Insider’s guide into interceptors and HttpClient mechanics in Angular
