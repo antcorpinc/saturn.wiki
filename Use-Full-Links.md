@@ -1,3 +1,5 @@
+Angular Progress Bars
+https://malcoded.com/posts/angular-progress-bars
 Tools for Performance
 https://progressivetooling.com/
 
