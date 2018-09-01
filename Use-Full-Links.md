@@ -1,3 +1,5 @@
+A plain English introduction to JSON web tokens (JWT): what it is and what it isn’t
+https://medium.com/ag-grid/a-plain-english-introduction-to-json-web-tokens-jwt-what-it-is-and-what-it-isnt-8076ca679843
 Building a CachedRepository in ASPNET Core
 https://ardalis.com/building-a-cachedrepository-in-aspnet-core
 Angular Progress Bars
