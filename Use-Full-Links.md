@@ -1,3 +1,5 @@
+Hosting asp.net core as windows service
+https://elanderson.net/2018/09/host-asp-net-core-application-as-a-windows-service/
 A plain English introduction to JSON web tokens (JWT): what it is and what it isn’t
 https://medium.com/ag-grid/a-plain-english-introduction-to-json-web-tokens-jwt-what-it-is-and-what-it-isnt-8076ca679843
 Building a CachedRepository in ASPNET Core
