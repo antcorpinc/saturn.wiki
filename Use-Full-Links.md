@@ -1,3 +1,5 @@
+Juri Strumpflohner - Supercharge your Angular forms!
+https://www.youtube.com/watch?v=XYFrWkzHVxw
 Hosting asp.net core as windows service
 https://elanderson.net/2018/09/host-asp-net-core-application-as-a-windows-service/
 A plain English introduction to JSON web tokens (JWT): what it is and what it isn’t
