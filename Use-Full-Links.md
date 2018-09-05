@@ -1,3 +1,5 @@
+Javacript Testing
+https://www.cypress.io/
 Juri Strumpflohner - Supercharge your Angular forms!
 https://www.youtube.com/watch?v=XYFrWkzHVxw
 Hosting asp.net core as windows service
