@@ -1,5 +1,6 @@
 RxJs6.0  changes 
 https://www.academind.com/learn/javascript/rxjs-6-what-changed/
+https://auth0.com/blog/whats-new-in-rxjs-6/
 
 Javacript Testing
 https://www.cypress.io/
