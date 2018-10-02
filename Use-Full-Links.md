@@ -1,3 +1,5 @@
+The Difference Between Smart and Dumb Components
+https://www.youtube.com/watch?v=r9vhfsnOb9o&feature=youtu.be&a=
 Logging SQL and Change-Tracking Events in EF Core
 https://msdn.microsoft.com/en-us/magazine/mt149362?author=Julie%20Lerman
 Angular Flex-Layout: Flexbox and Grid Layout for Angular Component
