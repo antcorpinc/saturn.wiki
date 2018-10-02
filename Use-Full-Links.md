@@ -1,3 +1,5 @@
+Top Angular CLI Flags You Should Know
+https://www.youtube.com/watch?v=QgN2UiH4NB0&feature=youtu.be&a=
 5 tips for javascript conditions
 https://scotch.io/tutorials/5-tips-to-write-better-conditionals-in-javascript
 The Difference Between Smart and Dumb Components
