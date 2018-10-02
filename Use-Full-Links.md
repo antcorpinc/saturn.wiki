@@ -1,3 +1,5 @@
+Logging SQL and Change-Tracking Events in EF Core
+https://msdn.microsoft.com/en-us/magazine/mt149362?author=Julie%20Lerman
 Angular Flex-Layout: Flexbox and Grid Layout for Angular Component
 https://blog.angularindepth.com/angular-flex-layout-flexbox-and-grid-layout-for-angular-component-6e7c24457b63
 CREATING PDF FILES IN ASP.NET CORE
