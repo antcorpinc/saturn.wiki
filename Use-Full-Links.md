@@ -1,3 +1,5 @@
+5 tips for javascript conditions
+https://scotch.io/tutorials/5-tips-to-write-better-conditionals-in-javascript
 The Difference Between Smart and Dumb Components
 https://www.youtube.com/watch?v=r9vhfsnOb9o&feature=youtu.be&a=
 Logging SQL and Change-Tracking Events in EF Core
