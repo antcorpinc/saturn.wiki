@@ -1,3 +1,5 @@
+CREATING PDF FILES IN ASP.NET CORE
+https://damienbod.com/2018/09/30/creating-pdf-files-in-asp-net-core/
 subscribe() vs | async Pipe
 https://medium.com/@tomastrajan/angular-question-rxjs-subscribe-vs-async-pipe-in-component-templates-c956c8c0c794
 Angular  Data Table
