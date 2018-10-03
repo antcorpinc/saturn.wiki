@@ -1,3 +1,5 @@
+Adding decorated classes to the ASP.NET Core DI container using Scrutor
+https://andrewlock.net/adding-decorated-classes-to-the-asp.net-core-di-container-using-scrutor/
 PWA slides https://slides.com/webmax/workbox-frameworks/#/
 Tools for Development - Ardalis
 https://ardalis.com/tools-used
