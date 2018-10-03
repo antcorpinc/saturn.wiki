@@ -1,3 +1,4 @@
+PWA slides https://slides.com/webmax/workbox-frameworks/#/
 Tools for Development - Ardalis
 https://ardalis.com/tools-used
 Top Angular CLI Flags You Should Know
