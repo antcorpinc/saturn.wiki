@@ -1,4 +1,5 @@
-
+ Who’s Afraid of Observables?
+https://netbasal.com/whos-afraid-of-observables-bde0dc4f48cc
 Adding decorated classes to the ASP.NET Core DI container using Scrutor
 https://andrewlock.net/adding-decorated-classes-to-the-asp.net-core-di-container-using-scrutor/
 PWA slides https://slides.com/webmax/workbox-frameworks/#/
