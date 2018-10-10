@@ -1,3 +1,6 @@
+Javascript best practices
+Replacing switch statements with Object literals
+https://toddmotto.com/deprecating-the-switch-statement-for-object-literals/
 The Fastest Data Access Possible with Compiled Procs
 https://visualstudiomagazine.com/articles/2018/09/01/fastest-data-access.aspx
 Drag and Drop in angular material
