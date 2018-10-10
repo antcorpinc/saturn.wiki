@@ -1,3 +1,5 @@
+The Fastest Data Access Possible with Compiled Procs
+https://visualstudiomagazine.com/articles/2018/09/01/fastest-data-access.aspx
 Drag and Drop in angular material
 https://blog.angularindepth.com/exploring-drag-and-drop-with-the-angular-material-cdk-2e0237857290 
 Who’s Afraid of Observables?
