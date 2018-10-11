@@ -1,3 +1,5 @@
+Angular Flex Layout: The Masquerade
+https://blog.angularindepth.com/angular-flex-layout-the-masquerade-58fb58d0ab45
 Error Handling & Angular
 https://medium.com/@aleixsuau/error-handling-angular-859d529fa53a
 Javascript best practices
