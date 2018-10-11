@@ -1,3 +1,5 @@
+Error Handling & Angular
+https://medium.com/@aleixsuau/error-handling-angular-859d529fa53a
 Javascript best practices
 Replacing switch statements with Object literals
 https://toddmotto.com/deprecating-the-switch-statement-for-object-literals/
