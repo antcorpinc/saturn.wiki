@@ -1,3 +1,5 @@
+Replace Logo with Icon on Smaller Screens
+https://ardalis.com/replace-logo-with-icon-on-smaller-screens
 Angular Flex Layout: The Masquerade
 https://blog.angularindepth.com/angular-flex-layout-the-masquerade-58fb58d0ab45
 Error Handling & Angular
