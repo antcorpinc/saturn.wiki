@@ -1,3 +1,5 @@
+D3 Data Visualizations with Aysegul Yonet
+https://www.youtube.com/results?search_query=Aysegul+Yonet
 Replace Logo with Icon on Smaller Screens
 https://ardalis.com/replace-logo-with-icon-on-smaller-screens
 Angular Flex Layout: The Masquerade
