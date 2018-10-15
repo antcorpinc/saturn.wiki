@@ -1,3 +1,5 @@
+Improve Angular’s performance through memoization and TypeScript decorators
+https://blog.angularindepth.com/how-to-improve-angular-performance-by-just-adding-just-8-characters-877bde708ddd
 D3 Data Visualizations with Aysegul Yonet
 https://www.youtube.com/results?search_query=Aysegul+Yonet
 Replace Logo with Icon on Smaller Screens
