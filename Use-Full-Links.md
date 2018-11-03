@@ -1,3 +1,6 @@
+Egghead Lesson: Avoid memory leaks when subscribing to RxJS Observables in Angular Components
+https://juristr.com/blog/2018/10/videolesson-avoid-memory-leaks/
+
 Configuring named options using IConfigureNamedOptions and ConfigureAll
 https://andrewlock.net/configuring-named-options-using-iconfigurenamedoptions-and-configureall/
 IMPLEMENTING USER MANAGEMENT WITH ASP.NET CORE IDENTITY AND CUSTOM CLAIMS
