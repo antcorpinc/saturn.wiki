@@ -1,3 +1,5 @@
+Diagnosing .NET Core ThreadPool Starvation with PerfView (Why my service is not saturating all cores or seems to stall)
+https://blogs.msdn.microsoft.com/vancem/2018/10/16/diagnosing-net-core-threadpool-starvation-with-perfview-why-my-service-is-not-saturating-all-cores-or-seems-to-stall/
 Entity Framework Core: Logging
 https://elanderson.net/2018/10/entity-framework-core-logging/
 The Ultimate Answer To The Very Common Angular Question: subscribe() vs | async Pipe
