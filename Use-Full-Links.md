@@ -1,3 +1,5 @@
+D3 Data Visualizations with Aysegul Yonet - Real Talk JavaScript Ep 2
+https://johnpapa.net/rtjs0002/
 Take your Reactive forms out of your Templates!
 https://www.youtube.com/watch?v=M3oy79r1KgE&feature=youtu.be&t=4063
 Diagnosing .NET Core ThreadPool Starvation with PerfView (Why my service is not saturating all cores or seems to stall)
