@@ -1,3 +1,5 @@
+Fine grained change detection with Angular
+https://juristr.com/blog/2016/04/angular2-change-detection/
 RxJS: How to Use Type Guards with Observables
 https://blog.angularindepth.com/rxjs-how-to-use-type-guards-with-observables-11cc4d4f380f
 
