@@ -1,3 +1,7 @@
+Configuring named options using IConfigureNamedOptions and ConfigureAll
+https://andrewlock.net/configuring-named-options-using-iconfigurenamedoptions-and-configureall/
+IMPLEMENTING USER MANAGEMENT WITH ASP.NET CORE IDENTITY AND CUSTOM CLAIMS
+https://damienbod.com/2018/10/30/implementing-user-management-with-asp-net-core-identity-and-custom-claims/
 Content Projection With Slots In Angular Elements (>=7)
 https://www.softwarearchitekt.at/post/2018/10/31/content-projection-with-slots-in-angular-elements-7.aspx
 Tools used by ardalis (Steve Smith)
