@@ -1,3 +1,9 @@
+Content Projection With Slots In Angular Elements (>=7)
+https://www.softwarearchitekt.at/post/2018/10/31/content-projection-with-slots-in-angular-elements-7.aspx
+Tools used by ardalis (Steve Smith)
+https://ardalis.com/tools-used
+Angular Reactive Forms - Todd motto
+https://www.youtube.com/watch?v=cWZDKihoMWM
 Customize Material Components for your product
 https://www.youtube.com/watch?v=3VUMl_l-_fI
 Improve Angular’s performance through memoization and TypeScript decorators
