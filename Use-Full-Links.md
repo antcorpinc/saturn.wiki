@@ -1,3 +1,5 @@
+Take your Reactive forms out of your Templates!
+https://www.youtube.com/watch?v=M3oy79r1KgE&feature=youtu.be&t=4063
 Diagnosing .NET Core ThreadPool Starvation with PerfView (Why my service is not saturating all cores or seems to stall)
 https://blogs.msdn.microsoft.com/vancem/2018/10/16/diagnosing-net-core-threadpool-starvation-with-perfview-why-my-service-is-not-saturating-all-cores-or-seems-to-stall/
 Entity Framework Core: Logging
