@@ -1,3 +1,7 @@
+Clean Up Your Angular Form Template
+https://netbasal.com/angular-clean-up-your-form-template-646faa164b1b
+Show form errors on submit in Angular
+https://netbasal.com/show-form-errors-on-submit-in-angular-a6a10cd3e04b
 Egghead Lesson: Avoid memory leaks when subscribing to RxJS Observables in Angular Components
 https://juristr.com/blog/2018/10/videolesson-avoid-memory-leaks/
 
