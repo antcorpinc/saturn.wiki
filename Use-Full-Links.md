@@ -1,3 +1,6 @@
+The dangers and gotchas of using scoped services in IConfigureOptions
+https://andrewlock.net/the-dangers-and-gotchas-of-using-scoped-services-when-configuring-options-in-asp-net-core/
+
 Fine grained change detection with Angular
 https://juristr.com/blog/2016/04/angular2-change-detection/
 RxJS: How to Use Type Guards with Observables
