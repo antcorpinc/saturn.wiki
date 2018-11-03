@@ -1,3 +1,6 @@
+RxJS: How to Use Type Guards with Observables
+https://blog.angularindepth.com/rxjs-how-to-use-type-guards-with-observables-11cc4d4f380f
+
 Clean Up Your Angular Form Template
 https://netbasal.com/angular-clean-up-your-form-template-646faa164b1b
 Show form errors on submit in Angular
