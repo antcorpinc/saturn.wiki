@@ -1,3 +1,5 @@
+The Ultimate Answer To The Very Common Angular Question: subscribe() vs | async Pipe
+https://blog.angularindepth.com/angular-question-rxjs-subscribe-vs-async-pipe-in-component-templates-c956c8c0c794
 The dangers and gotchas of using scoped services in IConfigureOptions
 https://andrewlock.net/the-dangers-and-gotchas-of-using-scoped-services-when-configuring-options-in-asp-net-core/
 
