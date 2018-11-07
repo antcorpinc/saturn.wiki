@@ -3,6 +3,8 @@ Track 1 Day1 -- MOve ahead for some time to see the videos
 https://www.youtube.com/watch?time_continue=5304&v=YMXAZFiX3kw
 Track 2 Day 1
 https://www.youtube.com/watch?v=OEOrgR1g3Ks
+Track2 day2
+https://www.youtube.com/watch?v=3kEgYd_A0j4
 
 Angular material
 https://docs.google.com/presentation/d/1JYDT8R0wYBWg3BQV7FTsGq22TVYotE35Nvg1Da8RTcM/edit#slide=id.g46c5974fc4_0_136
