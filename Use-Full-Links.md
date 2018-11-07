@@ -1,3 +1,5 @@
+Updating Asp.Net Identity
+https://docs.microsoft.com/en-us/aspnet/core/security/authentication/add-user-data?view=aspnetcore-2.1&tabs=visual-studio
 Angular connect 2018 
 Track 1 Day1 -- MOve ahead for some time to see the videos
 https://www.youtube.com/watch?time_continue=5304&v=YMXAZFiX3kw
