@@ -1,4 +1,7 @@
 Angular connect 2018 
+Track 2 Day 1
+https://www.youtube.com/watch?v=OEOrgR1g3Ks
+
 Angular material
 https://docs.google.com/presentation/d/1JYDT8R0wYBWg3BQV7FTsGq22TVYotE35Nvg1Da8RTcM/edit#slide=id.g46c5974fc4_0_136
 https://github.com/DevVersion/ng-trello
