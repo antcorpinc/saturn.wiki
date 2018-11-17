@@ -1,3 +1,5 @@
+Angular Animations(It has code in the link)
+http://slides.yearofmoo.com/ng4-animations-preview/demo/
 Angular + D3
 https://www.youtube.com/watch?v=EMmkp9_5jlU
 and the code is at 
