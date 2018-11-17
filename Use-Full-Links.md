@@ -1,4 +1,6 @@
-Angular Conenct 2018 videos
+Angular Vikings
+https://www.youtube.com/channel/UCImlZXX470Pl8N_CUy3E2Zw/videos
+Angular Connect 2018 videos
 https://www.youtube.com/channel/UCzrskTiT_ObAk3xBkVxMz5g/videos
 Updating Asp.Net Identity
 https://docs.microsoft.com/en-us/aspnet/core/security/authentication/add-user-data?view=aspnetcore-2.1&tabs=visual-studio
