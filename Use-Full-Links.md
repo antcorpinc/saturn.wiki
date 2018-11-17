@@ -1,3 +1,5 @@
+Angular + D3
+https://www.youtube.com/watch?v=EMmkp9_5jlU
 Angular Vikings
 https://www.youtube.com/channel/UCImlZXX470Pl8N_CUy3E2Zw/videos
 Angular Connect 2018 videos
