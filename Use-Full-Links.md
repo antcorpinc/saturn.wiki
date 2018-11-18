@@ -1,3 +1,5 @@
+Simplifying dependency injection for IConfigureOptions with the ConfigureOptions() helper
+https://andrewlock.net/simplifying-dependency-injection-for-iconfigureoptions-with-the-configureoptions-helper/
 Event Emitters in Angular 
 https://netbasal.com/event-emitters-in-angular-13e84ee8d28c
 How to Read the RxJS 6 Sources Part 1: Understanding of() and Subscriptions
