@@ -1,3 +1,5 @@
+Parsing in C#
+https://vimeo.com/album/5474847/video/299411016
 Building C# 8.0
 https://blogs.msdn.microsoft.com/dotnet/2018/11/12/building-c-8-0/
 Simplifying dependency injection for IConfigureOptions with the ConfigureOptions() helper
