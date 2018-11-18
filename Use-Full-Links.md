@@ -1,3 +1,5 @@
+Event Emitters in Angular 
+https://netbasal.com/event-emitters-in-angular-13e84ee8d28c
 How to Read the RxJS 6 Sources Part 1: Understanding of() and Subscriptions
 https://blog.angularindepth.com/how-to-read-the-rxjs-6-sources-part-1-understanding-of-and-subscriptions-694e7d9def6b
 Theming Angular
