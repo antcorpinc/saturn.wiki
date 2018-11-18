@@ -1,3 +1,5 @@
+ASP.NET Core 2.2 Health Checks Explained
+https://blog.elmah.io/asp-net-core-2-2-health-checks-explained/
 Entity framework reverse engineering
 https://docs.microsoft.com/en-us/ef/core/managing-schemas/scaffolding
 Entity Framework Core 2.1: Heck Yes, It’s Production Ready!
