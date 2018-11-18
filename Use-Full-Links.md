@@ -1,3 +1,6 @@
+Dynamic Nested Menus --UPdated to ng 7
+https://stackblitz.com/edit/dynamic-nested-sidenav-menu?file=app%2Fapp-routing.module.ts
+
 .NET Core Service Provider Gotchas and Less-Known Features
 https://weblogs.asp.net/ricardoperes/net-core-service-provider-gotchas-and-less-known-features?utm_campaign=ASP.NET%20Weekly&utm_medium=email&utm_source=Revue%20newsletter
 
