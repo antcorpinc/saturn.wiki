@@ -1,3 +1,5 @@
+EntityFrameworkCore Logging in ASP.NET Core
+https://wildermuth.com/2018/11/07/EntityFrameworkCore-Logging-in-ASP-NET-Core
 Using Angular Route Guards to Limit Access by Roles
 https://www.prestonlamb.com/blog/using-angular-route-guards-to-limit-access-by-roles
 Parsing in C#
