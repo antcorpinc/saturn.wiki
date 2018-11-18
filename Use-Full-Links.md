@@ -1,3 +1,5 @@
+Building C# 8.0
+https://blogs.msdn.microsoft.com/dotnet/2018/11/12/building-c-8-0/
 Simplifying dependency injection for IConfigureOptions with the ConfigureOptions() helper
 https://andrewlock.net/simplifying-dependency-injection-for-iconfigureoptions-with-the-configureoptions-helper/
 Event Emitters in Angular 
