@@ -1,3 +1,5 @@
+Complete Angular Connect LInks
+https://nitayneeman.com/posts/all-talks-from-angular-connect-over-the-years-2015-and-2018/
 Angular Animations(It has code in the link)
 http://slides.yearofmoo.com/ng4-animations-preview/demo/
 Angular + D3
