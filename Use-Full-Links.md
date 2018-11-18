@@ -1,3 +1,5 @@
+Angular Performance Checklist
+https://github.com/mgechev/angular-performance-checklist
 Dynamic Nested Menus --UPdated to ng 7
 https://stackblitz.com/edit/dynamic-nested-sidenav-menu?file=app%2Fapp-routing.module.ts
 
