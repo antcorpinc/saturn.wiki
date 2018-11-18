@@ -1,3 +1,5 @@
+Using Angular Route Guards to Limit Access by Roles
+https://www.prestonlamb.com/blog/using-angular-route-guards-to-limit-access-by-roles
 Parsing in C#
 https://vimeo.com/album/5474847/video/299411016
 Building C# 8.0
