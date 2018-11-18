@@ -1,3 +1,5 @@
+Entity Framework Core 2.1: Heck Yes, It’s Production Ready!
+https://www.codemag.com/Article/1807071/Entity-Framework-Core-2.1-Heck-Yes-It%E2%80%99s-Production-Ready
 Angular Performance Checklist
 https://github.com/mgechev/angular-performance-checklist
 Dynamic Nested Menus --UPdated to ng 7
