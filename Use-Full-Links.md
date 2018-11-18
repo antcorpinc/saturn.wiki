@@ -1,3 +1,5 @@
+Angular Animations
+https://www.slideshare.net/sulco/animating-angular-applications
 EntityFrameworkCore Logging in ASP.NET Core
 https://wildermuth.com/2018/11/07/EntityFrameworkCore-Logging-in-ASP-NET-Core
 Using Angular Route Guards to Limit Access by Roles
