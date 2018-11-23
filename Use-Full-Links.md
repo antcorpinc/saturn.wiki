@@ -1,3 +1,5 @@
+Front end development and change detection
+https://www.youtube.com/watch?v=1i8klHov3vA&feature=youtu.be&a=
 A Netflix Web Performance Case Study
 https://medium.com/dev-channel/a-netflix-web-performance-case-study-c0bcde26a9d9
 Angular Animations
