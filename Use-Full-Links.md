@@ -1,3 +1,7 @@
+Angular Lazy Loading -Also has info to identify device type + borwser type
+https://www.youtube.com/watch?v=cMs5rvc7KqM
+https://www.youtube.com/watch?v=JnrZoKHZ7uM
+
 Front end development and change detection
 https://www.youtube.com/watch?v=1i8klHov3vA&feature=youtu.be&a=
 A Netflix Web Performance Case Study
