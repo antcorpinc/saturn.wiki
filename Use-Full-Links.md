@@ -1,3 +1,5 @@
+ng vikings ***
+https://www.youtube.com/watch?v=cMs5rvc7KqM
 ng conf 2018 ***
 https://www.youtube.com/watch?v=abqiKjkeaRE&list=PL18cI3TmfldZh-LRbu5Uc-rDvoYlyGLqz
 Rxjs Observables -- Ward Bell
