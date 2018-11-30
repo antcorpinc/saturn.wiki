@@ -1,3 +1,7 @@
+ng conf 2018 ***
+https://www.youtube.com/watch?v=abqiKjkeaRE&list=PL18cI3TmfldZh-LRbu5Uc-rDvoYlyGLqz
+Rxjs Observables -- Ward Bell
+https://www.youtube.com/watch?v=q--U25yPTrA&index=31&list=PL18cI3TmfldZh-LRbu5Uc-rDvoYlyGLqz
 Angular Preloading Strategies
 https://vsavkin.com/angular-router-preloading-modules-ba3c75e424cb
 https://medium.com/@adrianfaciu/custom-preloading-strategy-for-angular-modules-b3b5c873681a
