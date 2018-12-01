@@ -1,4 +1,5 @@
 Angular Animations
+https://coryrylan.com/blog/introduction-to-angular-router-animations
 https://www.youtube.com/watch?v=Oh9wj-1p2BM
 http://slides.yearofmoo.com/ng-conf-2017-slides/#/0/0/
 yom.nu/ng-conf-2017-demo
