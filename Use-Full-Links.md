@@ -4,6 +4,10 @@ http://slides.yearofmoo.com/ng-conf-2017-slides/#/0/0/
 yom.nu/ng-conf-2017-demo
 yom.nu/ng-conf-2017-code
 https://github.com/matsko/ng4-animations-preview
+angular animations - angular connect 2017
+https://www.youtube.com/watch?v=rnTK9meY5us
+ and the source code is at 
+https://www.yearofmoo.com/2017/06/new-wave-of-animation-features.html
 ng vikings ***
 https://www.youtube.com/watch?v=cMs5rvc7KqM
 ng conf 2018 ***
