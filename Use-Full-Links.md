@@ -1,3 +1,8 @@
+Angular Animations
+https://www.youtube.com/watch?v=Oh9wj-1p2BM
+http://slides.yearofmoo.com/ng-conf-2017-slides/#/0/0/
+yom.nu/ng-conf-2017-demo
+yom.nu/ng-conf-2017-code
 ng vikings ***
 https://www.youtube.com/watch?v=cMs5rvc7KqM
 ng conf 2018 ***
