@@ -1,3 +1,5 @@
+Angular and RxJS by Stephen Fluin
+https://www.youtube.com/watch?v=aYurQaN3RoE&t=10s
 Virtual Scroll with Angular CDK - Whats new in V7 - stephen fluin
 Angular Animations
 https://coryrylan.com/blog/introduction-to-angular-router-animations
