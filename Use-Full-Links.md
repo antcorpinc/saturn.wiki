@@ -1,3 +1,5 @@
+angular guards 
+https://juristr.com/blog/2018/11/better-route-guard-redirects/
 Angular and RxJS by Stephen Fluin
 https://www.youtube.com/watch?v=aYurQaN3RoE&t=10s
 Virtual Scroll with Angular CDK - Whats new in V7 - stephen fluin
