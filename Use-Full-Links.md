@@ -3,6 +3,7 @@ https://juristr.com/blog/2018/11/better-route-guard-redirects/
 Angular and RxJS by Stephen Fluin
 https://www.youtube.com/watch?v=aYurQaN3RoE&t=10s
 Virtual Scroll with Angular CDK - Whats new in V7 - stephen fluin
+https://www.youtube.com/watch?v=0HZWMCees20&t=3s
 Angular Animations
 https://coryrylan.com/blog/introduction-to-angular-router-animations
 https://www.youtube.com/watch?v=Oh9wj-1p2BM
