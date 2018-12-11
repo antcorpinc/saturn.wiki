@@ -1,3 +1,5 @@
+Reactive Forms and async |
+https://coryrylan.com/blog/using-angular-forms-with-async-data
 angular guards 
 https://juristr.com/blog/2018/11/better-route-guard-redirects/
 Angular and RxJS by Stephen Fluin
