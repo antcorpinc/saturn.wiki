@@ -1,3 +1,5 @@
+Deep dive into content projection - Eudes Petonnet
+https://stackblitz.com/edit/ng-conf-2018-content-projection
 Reactive Forms and async |
 https://coryrylan.com/blog/using-angular-forms-with-async-data
 angular guards 
