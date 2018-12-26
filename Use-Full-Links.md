@@ -1,3 +1,5 @@
+Angular best practices
+https://malcoded.com/posts/angular-best-of-2018
 Deep dive into content projection - Eudes Petonnet
 https://www.youtube.com/watch?v=PTwKhxLZ3jI&t=746s
 https://stackblitz.com/edit/ng-conf-2018-content-projection
