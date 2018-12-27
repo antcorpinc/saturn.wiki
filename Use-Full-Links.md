@@ -1,3 +1,5 @@
+PWA video
+https://angulartraining.teachable.com/courses/376760/lectures/5839078
 Migration from ASP.NET Core 2.1 to 2.2
 https://itnext.io/migration-from-asp-net-core-2-1-to-2-2-9f16c6995064
 Angular best practices
