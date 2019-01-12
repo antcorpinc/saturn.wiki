@@ -1,3 +1,5 @@
+Projections in Entity Framework
+https://benjii.me/2018/01/expression-projection-magic-entity-framework-core/
 PWA video
 https://angulartraining.teachable.com/courses/376760/lectures/5839078
 Migration from ASP.NET Core 2.1 to 2.2
