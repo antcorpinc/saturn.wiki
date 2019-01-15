@@ -1,3 +1,5 @@
+ngAtlanta
+https://www.youtube.com/channel/UCxaWFaZmr4VnHXRAfikUMdA
 Projections in Entity Framework
 https://benjii.me/2018/01/expression-projection-magic-entity-framework-core/
 PWA video
