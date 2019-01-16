@@ -1,3 +1,6 @@
+Recursive LArge Reactive ng forms
+https://www.youtube.com/watch?v=JKxU53CxA-s&index=20&list=PLFMi8sXIcHF_6p2zwttrXmDBU6ZDhPA0F
+
 ngAtlanta
 https://www.youtube.com/channel/UCxaWFaZmr4VnHXRAfikUMdA
 Projections in Entity Framework
