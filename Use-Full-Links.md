@@ -1,3 +1,5 @@
+Angular File Uploader with image cropper
+https://www.npmjs.com/package/ngx-awesome-uploader
 Context menus in angular
 https://netbasal.com/context-menus-made-easy-with-angular-cdk-963797e679fc
 Recursive LArge Reactive ng forms
