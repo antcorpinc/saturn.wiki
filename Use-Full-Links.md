@@ -1,3 +1,5 @@
+NDC London 2019
+https://speakerdeck.com/davidfowl/scaling-asp-dot-net-core-applications
 Angular File Uploader with image cropper
 https://www.npmjs.com/package/ngx-awesome-uploader
 Context menus in angular
