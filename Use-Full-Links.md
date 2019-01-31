@@ -2,6 +2,8 @@ NDC London 2019
 https://speakerdeck.com/davidfowl/scaling-asp-dot-net-core-applications
 Angular File Uploader with image cropper
 https://www.npmjs.com/package/ngx-awesome-uploader
+Sample of adding CroppperOptions for the above
+[cropperOptions]="{aspectRatio:'4/3'}"
 Context menus in angular
 https://netbasal.com/context-menus-made-easy-with-angular-cdk-963797e679fc
 Recursive LArge Reactive ng forms
