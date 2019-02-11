@@ -1,3 +1,9 @@
+Google Analytics with Tag Manager and Angula
+https://fluin.io/blog/google-analytics-with-tag-manager-and-angular
+PASSING JAVASCRIPT VALUES TO ASP.NET CORE VIEW COMPONENTS
+https://damienbod.com/2019/01/24/passing-javascript-values-to-asp-net-core-view-components/
+Cheat Sheet: OAuth for Browser-Based Applications (e.g. a JavaScript SPA)
+https://www.scottbrady91.com/OAuth/Cheat-Sheet-OAuth-for-Browser-Based-Applications
 Clean Architecture ASp.net core
 https://www.youtube.com/watch?v=_lwCVE_XgqI&feature=youtu.be
 and code for the above
