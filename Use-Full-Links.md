@@ -1,3 +1,7 @@
+Clean Architecture ASp.net core
+https://www.youtube.com/watch?v=_lwCVE_XgqI&feature=youtu.be
+and code for the above
+https://github.com/JasonGT/NorthwindTraders
 Anguar File Uploader
 https://www.npmjs.com/package/ngx-awesome-uploader
 
