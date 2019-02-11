@@ -1,3 +1,8 @@
+Logging in EF Core 2.2 Has a Simpler Syntax–More like ASP.NET Core
+http://thedatafarm.com/data-access/logging-in-ef-core-2-2-has-a-simpler-syntax-more-like-asp-net-core/
+Sample code for my "EF Core 2: Getting Started" course released Feb 2018
+Julie lerman updated the above to ef core 2.2
+https://github.com/julielerman/PluralsightEFCore2GettingStarted
 ngVikings 2018
 https://confpad.io/#/2018-03-01-ngvikings-2018
 Moving your ASP.NET applications to the Microsoft Cloud
