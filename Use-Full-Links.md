@@ -1,3 +1,25 @@
+Anguar File Uploader
+https://www.npmjs.com/package/ngx-awesome-uploader
+
+JavaScript ES6 LINQ Equivalents
+https://ardalis.com/javascript-es6-linq-equivalents
+Host ASP.NET Core SignalR in background services
+https://docs.microsoft.com/en-us/aspnet/core/signalr/background-services?view=aspnetcore-2.2
+Build a Video Chat App with ASP.NET Core, Angular, and Twilio
+https://www.twilio.com/blog/video-chat-app-asp-net-core-angular-twilio
+Throttling notifications from multiple users with RxJS
+https://blog.angularindepth.com/throttling-notifications-from-multiple-users-with-rxjs-4d90473f34aa
+
+What to consider when choosing colors for data visualization
+https://blog.datawrapper.de/colors/
+Expecting the Unexpected — Best practices for Error handling in Angular
+https://blog.angularindepth.com/expecting-the-unexpected-best-practices-for-error-handling-in-angular-21c3662ef9e4
+
+
+
+
+Display Server Side Validation Errors with Angular
+https://juristr.com/blog/2019/02/display-server-side-validation-errors-with-angular/
 The Ultimate Guide to Asynchronous Programming in C# and http://ASP.NET 
 https://exceptionnotfound.net/asynchronous-programming-in-asp-net-csharp-ultimate-guide/
 Free Public Api's - Todd Motto
