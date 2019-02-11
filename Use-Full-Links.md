@@ -1,3 +1,5 @@
+Automated date based versioning for ASP.NET Core assemblies using Azure DevOps
+https://gunnarpeipman.com/aspnet/date-based-versioning/?WT.mc_id=link-twitter-jeliknes
 Logging in EF Core 2.2 Has a Simpler Syntax–More like ASP.NET Core
 http://thedatafarm.com/data-access/logging-in-ef-core-2-2-has-a-simpler-syntax-more-like-asp-net-core/
 Sample code for my "EF Core 2: Getting Started" course released Feb 2018
