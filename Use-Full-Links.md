@@ -1,3 +1,13 @@
+ngVikings 2018
+https://confpad.io/#/2018-03-01-ngvikings-2018
+Moving your ASP.NET applications to the Microsoft Cloud
+https://blogs.msdn.microsoft.com/premier_developer/2019/01/14/moving-your-asp-net-applications-to-the-microsoft-cloud/
+Angular: Nested Reactive Forms Using ControlValueAccessors(CVAs)
+https://blog.angularindepth.com/angular-nested-reactive-forms-using-cvas-b394ba2e5d0d
+Did You Just Screw Up the UI? with Ryan Burgess of Netflix
+https://realtalkjavascript.simplecast.fm/ab884884
+5 Things I wish I knew about the CDK's Drag & Drop
+https://fluin.io/blog/things-I-wish-I-knew-about-CDK-drag-drop
 Google Analytics with Tag Manager and Angula
 https://fluin.io/blog/google-analytics-with-tag-manager-and-angular
 PASSING JAVASCRIPT VALUES TO ASP.NET CORE VIEW COMPONENTS
