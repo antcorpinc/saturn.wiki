@@ -1,3 +1,14 @@
+The Ultimate Guide to Asynchronous Programming in C# and http://ASP.NET 
+https://exceptionnotfound.net/asynchronous-programming-in-asp-net-csharp-ultimate-guide/
+Free Public Api's - Todd Motto
+https://github.com/toddmotto/public-apis
+AspNetCore-Developer-Roadmap - Tools and Tech
+https://github.com/MoienTajik/AspNetCore-Developer-Roadmap
+Explore Angular Router's runGuardsAndResolvers
+https://juristr.com/blog/2019/01/Explore-Angular-Routers-runGuardsAndResolvers/
+
+Native or PWA? How to Choose the Right Approach for Mobile App Development
+https://blog.ionicframework.com/native-or-pwa-how-to-choose-the-right-approach-for-mobile-app-development/?utm_medium=social&utm_campaign=pwa+blog+post&utm_source=Twitter
 NDC London 2019
 https://speakerdeck.com/davidfowl/scaling-asp-dot-net-core-applications
 Angular File Uploader with image cropper
