@@ -1,3 +1,5 @@
+The Founder’s Guide to Understanding Investors
+https://www.atrium.co/blog/startup-investors/
 Automated date based versioning for ASP.NET Core assemblies using Azure DevOps
 https://gunnarpeipman.com/aspnet/date-based-versioning/?WT.mc_id=link-twitter-jeliknes
 Logging in EF Core 2.2 Has a Simpler Syntax–More like ASP.NET Core
