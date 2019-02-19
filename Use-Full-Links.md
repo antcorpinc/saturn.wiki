@@ -1,3 +1,5 @@
+ndclondon2019
+https://www.youtube.com/channel/UCTdw38Cw6jcm0atBPA39a0Q/videos
 Development workflow for Docker apps
 https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/docker-application-development-process/docker-app-development-workflow
 The Founder’s Guide to Understanding Investors
