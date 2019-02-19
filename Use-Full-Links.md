@@ -1,3 +1,5 @@
+Development workflow for Docker apps
+https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/docker-application-development-process/docker-app-development-workflow
 The Founder’s Guide to Understanding Investors
 https://www.atrium.co/blog/startup-investors/
 Automated date based versioning for ASP.NET Core assemblies using Azure DevOps
