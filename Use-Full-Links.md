@@ -226,6 +226,8 @@ Angular Reactive Forms - Todd motto
 https://www.youtube.com/watch?v=cWZDKihoMWM
 Customize Material Components for your product using theme
 https://www.youtube.com/watch?v=3VUMl_l-_fI
+CAse studies for the above
+https://material.io/design/material-studies/about-our-material-studies.html
 Improve Angular’s performance through memoization and TypeScript decorators
 https://blog.angularindepth.com/how-to-improve-angular-performance-by-just-adding-just-8-characters-877bde708ddd
 D3 Data Visualizations with Aysegul Yonet
