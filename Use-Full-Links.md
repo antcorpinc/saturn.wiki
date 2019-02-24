@@ -224,7 +224,7 @@ Tools used by ardalis (Steve Smith)
 https://ardalis.com/tools-used
 Angular Reactive Forms - Todd motto
 https://www.youtube.com/watch?v=cWZDKihoMWM
-Customize Material Components for your product
+Customize Material Components for your product using theme
 https://www.youtube.com/watch?v=3VUMl_l-_fI
 Improve Angular’s performance through memoization and TypeScript decorators
 https://blog.angularindepth.com/how-to-improve-angular-performance-by-just-adding-just-8-characters-877bde708ddd
