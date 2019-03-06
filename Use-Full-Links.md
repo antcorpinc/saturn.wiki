@@ -1,4 +1,7 @@
-
+Load Balancing in Identity Server
+https://leastprivilege.com/2017/10/09/new-in-identityserver4-v2-simplified-configuration-behind-load-balancers-or-reverse-proxies/
+sample for above
+services.AddIdentityServer(options => options.PublicOrigin = "https://identity.example.com")
 ndclondon2019
 https://www.youtube.com/channel/UCTdw38Cw6jcm0atBPA39a0Q/videos
 Development workflow for Docker apps
