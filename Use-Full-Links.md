@@ -1,3 +1,6 @@
+Common Deactivate guard
+https://scotch.io/courses/routing-angular-2-applications/candeactivate
+https://github.com/scotch-io/angular2-routing-course
 XSRF needed or not
 https://odetocode.com/blogs/scott/archive/2017/02/06/anti-forgery-tokens-and-asp-net-core-apis.aspx
 https://damienbod.com/2017/05/09/anti-forgery-validation-with-asp-net-core-mvc-and-angular/
