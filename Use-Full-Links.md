@@ -9,6 +9,7 @@ https://leastprivilege.com/2017/10/09/new-in-identityserver4-v2-simplified-confi
 sample for above
 services.AddIdentityServer(options => options.PublicOrigin = "https://identity.example.com")
 https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/proxy-load-balancer?view=aspnetcore-2.2
+https://github.com/IdentityServer/IdentityServer4/issues/1299
 ndclondon2019
 https://www.youtube.com/channel/UCTdw38Cw6jcm0atBPA39a0Q/videos
 Development workflow for Docker apps
