@@ -1,3 +1,5 @@
+When Identity Server(STS) and Web are used in Load balancer make sure that the load balancer for Web and STS has sticky
+session enabled.
 Common Deactivate guard
 https://scotch.io/courses/routing-angular-2-applications/candeactivate
 https://github.com/scotch-io/angular2-routing-course
