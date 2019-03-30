@@ -1,4 +1,6 @@
- Use Your ASP.NET Core App as an Executable
+Angular — Understanding Angular lifecycle hooks with a Sample Project
+https://medium.com/bhargav-bachina-angular-training/angular-understanding-angular-lifecycle-hooks-with-a-sample-project-375a61882478 
+Use Your ASP.NET Core App as an Executable
 https://odetocode.com/blogs/scott/archive/2019/03/27/net-core-opinion-12-use-your-asp-net-core.aspx
 Used @twilio + @Azure
 https://docs.microsoft.com/en-us/azure/twilio-dotnet-how-to-use-for-voice-sms?WT.mc_id=twiliodemo-social-chcondon
