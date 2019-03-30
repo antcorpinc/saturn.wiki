@@ -1,3 +1,7 @@
+RxJS Operators - Multicasting Operators - Real World Use Cases
+https://www.youtube.com/watch?v=Uw6BTu_RFnY
+First docs on the new IdentityServer/SPA templates in http://ASP.NET  Core 3.0
+https://docs.microsoft.com/en-us/aspnet/core/security/authentication/identity-api-authorization?view=aspnetcore-3.0
 Try Device Flow with IdentityServer4
 https://leastprivilege.com/2019/02/08/try-device-flow-with-identityserver4/
 Angular Reactive Forms: Tips and Tricks
