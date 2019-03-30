@@ -1,3 +1,9 @@
+Try Device Flow with IdentityServer4
+https://leastprivilege.com/2019/02/08/try-device-flow-with-identityserver4/
+Angular Reactive Forms: Tips and Tricks
+https://netbasal.com/angular-reactive-forms-tips-and-tricks-bb0c85400b58
+Stripe API with ASP.NET Core - Part 1 Setup and Configuration
+https://ml-software.ch/posts/stripe-api-with-asp-net-core-part-1
 Entity Framework Core: Show Parameter Values in Logging
 https://itnext.io/entity-framework-core-show-parameter-values-in-logging-5ac58b6a4929
  SVGs with Angular in this Performance Playground
