@@ -1,3 +1,7 @@
+ASP.NET CORE OAUTH DEVICE FLOW CLIENT WITH IDENTITYSERVER4
+https://damienbod.com/2019/02/20/asp-net-core-oauth-device-flow-client-with-identityserver4/
+Docker — from the beginning, Part I
+https://itnext.io/docker-from-the-beginning-part-i-ae809b84f89f
 When Identity Server(STS) and Web are used in Load balancer make sure that the load balancer for Web and STS has sticky
 session enabled.
 Common Deactivate guard
@@ -63,12 +67,24 @@ What to consider when choosing colors for data visualization
 https://blog.datawrapper.de/colors/
 Expecting the Unexpected — Best practices for Error handling in Angular
 https://blog.angularindepth.com/expecting-the-unexpected-best-practices-for-error-handling-in-angular-21c3662ef9e4
-
-
-
-
+The Best Way To Unsubscribe RxJS Observables In The Angular Applications
+https://blog.angularindepth.com/the-best-way-to-unsubscribe-rxjs-observable-in-the-angular-applications-d8f9aa42f6a0
+Securing Web Applications and APIs with http://ASP.NET  Core 2.2 and 3.0 (Identity Server)
+https://www.youtube.com/watch?v=rh4fn2ZWFvo
+Building Clients for OpenID Connect/OAuth 2-based Systems (Identity Server)
+https://www.youtube.com/watch?v=-T0arpzOcgw&feature=youtu.be
 Display Server Side Validation Errors with Angular
 https://juristr.com/blog/2019/02/display-server-side-validation-errors-with-angular/
+Key event filtering (with key.enter)
+You can filter keyboard events by key name using the syntax: (EventName.KeyName) = "HandlerExpr"
+Examples:
+🔸 (keydown.control) = "invokeOnCtrlDown()"
+🔸 (keyup.esc) = "invokeOnEscUp()"
+🔸 (keydown.2) = "invokeOn2Down()"
+https://angular.io/guide/user-input#key-event-filtering-with-keyenter
+
+RxJS Advanced Patterns: Operating Heavily Dynamic UI's
+https://www.youtube.com/watch?v=ZaUxIX_Q0R4
 Debug Angular apps in production without revealing source maps
 https://blog.angularindepth.com/debug-angular-apps-in-production-without-revealing-source-maps-ab4a235edd85
 Reactive Angular Animations,  Frontend Dev Love
