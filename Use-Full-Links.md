@@ -1,3 +1,5 @@
+Entity Framework Core: Show Parameter Values in Logging
+https://itnext.io/entity-framework-core-show-parameter-values-in-logging-5ac58b6a4929
  SVGs with Angular in this Performance Playground
 https://angularperformanceplayground.com/app/graph
 The Ease Of Using Higher Order Operators - Michael Hladky| ng-India 2019
