@@ -1,3 +1,11 @@
+Using EF Core's InMemory Provider To Store A "Database" In Memory
+https://exceptionnotfound.net/ef-core-inmemory-asp-net-core-store-database/
+The difference between NgDoCheck and AsyncPipe in OnPush components
+https://blog.angularindepth.com/the-difference-between-ngdocheck-and-asyncpipe-in-onpush-components-4918ec4b29d4
+Scope and claims design in IdentityServer
+https://brockallen.com/2019/02/25/scope-and-claims-design-in-identityserver/
+RXJS Subjects - Real World Use Cases - Async Subject, BehaviorSubject, Subject, and ReplaySubject
+https://www.youtube.com/watch?v=p6LjHxHvKi0
 "What you need to know about http://ASP.NET  Core 2.2" w/ @davidfowl
 & @DamianEdwards
 https://www.youtube.com/watch?time_continue=446&v=c8AIAEPKM2Q
