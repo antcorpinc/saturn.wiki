@@ -1,3 +1,9 @@
+Creating a not-empty GUID validation attribute and a not-default validation attribute
+https://andrewlock.net/creating-an-empty-guid-validation-attribute/
+Learn how to conditionally add styles to a DOM element in Angular
+https://juristr.com/blog/2016/01/learning-ng2-dynamic-styles/
+ASP.NET Core Identity Series – OAuth 2.0, OpenID Connect & IdentityServer
+https://chsakell.com/2019/03/11/asp-net-core-identity-series-oauth-2-0-openid-connect-identityserver/
 Angular Reactive Forms: Tips and Tricks
 https://netbasal.com/angular-reactive-forms-tips-and-tricks-bb0c85400b58
 SECURITY EXPERIMENTS WITH GRPC AND ASP.NET CORE 3.0
