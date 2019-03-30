@@ -69,6 +69,14 @@ https://blog.angularindepth.com/expecting-the-unexpected-best-practices-for-erro
 
 Display Server Side Validation Errors with Angular
 https://juristr.com/blog/2019/02/display-server-side-validation-errors-with-angular/
+Debug Angular apps in production without revealing source maps
+https://blog.angularindepth.com/debug-angular-apps-in-production-without-revealing-source-maps-ab4a235edd85
+Reactive Angular Animations,  Frontend Dev Love
+https://docs.google.com/presentation/d/1QxhLZf33XvCEIWvoXAAsdJSWaPHteI0Zb6-PLMmgNh4/edit#slide=id.g4cae059276_0_0
+AUTO GENERATED .NET API CLIENTS USING NSWAG AND SWASHBUCKLE SWAGGER
+https://damienbod.com/2019/02/13/auto-generated-net-api-clients-using-nswag-and-swashbuckle-swagger/
+Try Device Flow with IdentityServer4
+https://leastprivilege.com/2019/02/08/try-device-flow-with-identityserver4/
 The Ultimate Guide to Asynchronous Programming in C# and http://ASP.NET 
 https://exceptionnotfound.net/asynchronous-programming-in-asp-net-csharp-ultimate-guide/
 Free Public Api's - Todd Motto
