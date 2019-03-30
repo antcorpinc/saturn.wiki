@@ -1,3 +1,6 @@
+"What you need to know about http://ASP.NET  Core 2.2" w/ @davidfowl
+& @DamianEdwards
+https://www.youtube.com/watch?time_continue=446&v=c8AIAEPKM2Q
 ASP.NET CORE OAUTH DEVICE FLOW CLIENT WITH IDENTITYSERVER4
 https://damienbod.com/2019/02/20/asp-net-core-oauth-device-flow-client-with-identityserver4/
 Docker — from the beginning, Part I
