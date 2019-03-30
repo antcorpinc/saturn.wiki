@@ -1,3 +1,15 @@
+Compile-time vs. Runtime configuration of your Angular App
+https://juristr.com/blog/2018/01/ng-app-runtime-config/
+A step-by-step guide to integrating a third party widget with Angular
+https://blog.angularindepth.com/a-step-by-step-guide-to-integrating-a-third-party-widget-with-angular-99c2fed174a4
+Bitmasks: A very esoteric (and impractical) way of managing booleans
+https://dev.to/zenmumbler/comment/6e2a
+The 7 Best Data Visualization Tools Available Today
+https://www.forbes.com/sites/bernardmarr/2017/07/20/the-7-best-data-visualization-tools-in-2017/#61405ee06c30
+Fully functional WhatsApp Clone using Angular, GraphQL, Apollo, TypeScript and PostgreSQL
+https://medium.com/the-guild/fully-functional-whatsapp-clone-using-angular-graphql-apollo-typescript-and-postgresql-5479d83baaa4
+Content Projection with Angular
+https://medium.com/disney-streaming/content-projection-with-angular-dbc61c6c181
 Using EF Core's InMemory Provider To Store A "Database" In Memory
 https://exceptionnotfound.net/ef-core-inmemory-asp-net-core-store-database/
 The difference between NgDoCheck and AsyncPipe in OnPush components
