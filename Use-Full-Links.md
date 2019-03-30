@@ -1,3 +1,19 @@
+Angular Reactive Forms: Tips and Tricks
+https://netbasal.com/angular-reactive-forms-tips-and-tricks-bb0c85400b58
+SECURITY EXPERIMENTS WITH GRPC AND ASP.NET CORE 3.0
+https://damienbod.com/2019/03/06/security-experiments-with-grpc-and-asp-net-core-3-0/
+Real-time web applications with ASP.NET Core SignalR
+https://www.youtube.com/watch?v=YwezzKWrFuo&feature=youtu.be
+Tips and tricks for ASP.NET Core applications
+https://dusted.codes/advanced-tips-and-tricks-for-aspnet-core-applications
+Steve GORDON: Docker for .NET Developers @ Update Conference Prague 2018
+https://www.youtube.com/watch?v=maF64dFUJzs
+Episode 21: Dynamically Generated Forms in Angular with Raul Jimenez
+https://realtalkjavascript.simplecast.fm/2eb4cc14
+Scope and claims design in IdentityServer
+https://brockallen.com/2019/02/25/scope-and-claims-design-in-identityserver/
+Getting Started with .NET Core on Linux
+https://www.youtube.com/watch?v=G4zztfPZ-1I
 Add HTTPS To Any Site For Free
 https://ardalis.com/add-https-to-any-site-for-free
 Decision table: .NET frameworks to use for Docker
