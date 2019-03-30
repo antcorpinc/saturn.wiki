@@ -1,3 +1,7 @@
+ Use Your ASP.NET Core App as an Executable
+https://odetocode.com/blogs/scott/archive/2019/03/27/net-core-opinion-12-use-your-asp-net-core.aspx
+Used @twilio + @Azure
+https://docs.microsoft.com/en-us/azure/twilio-dotnet-how-to-use-for-voice-sms?WT.mc_id=twiliodemo-social-chcondon
 RxJS Operators - Multicasting Operators - Real World Use Cases
 https://www.youtube.com/watch?v=Uw6BTu_RFnY
 First docs on the new IdentityServer/SPA templates in http://ASP.NET  Core 3.0
