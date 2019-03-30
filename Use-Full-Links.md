@@ -1,3 +1,7 @@
+ SVGs with Angular in this Performance Playground
+https://angularperformanceplayground.com/app/graph
+The Ease Of Using Higher Order Operators - Michael Hladky| ng-India 2019
+https://www.youtube.com/watch?v=My6fBeYRKyA
 Creating a not-empty GUID validation attribute and a not-default validation attribute
 https://andrewlock.net/creating-an-empty-guid-validation-attribute/
 Learn how to conditionally add styles to a DOM element in Angular
