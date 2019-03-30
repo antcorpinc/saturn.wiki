@@ -1,3 +1,9 @@
+Add HTTPS To Any Site For Free
+https://ardalis.com/add-https-to-any-site-for-free
+Decision table: .NET frameworks to use for Docker
+https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/net-core-net-framework-containers/container-framework-choice-factors?WT.mc_id=twitter-social-shboyer
+Applying the Builder Pattern to Improve an Angular Service
+https://ardalis.com/applying-the-builder-pattern-to-improve-an-angular-service
 Compile-time vs. Runtime configuration of your Angular App
 https://juristr.com/blog/2018/01/ng-app-runtime-config/
 A step-by-step guide to integrating a third party widget with Angular
