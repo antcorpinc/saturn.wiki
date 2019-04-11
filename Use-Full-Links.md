@@ -77,7 +77,8 @@ Docker — from the beginning, Part I
 https://itnext.io/docker-from-the-beginning-part-i-ae809b84f89f
 When Identity Server(STS) and Web are used in Load balancer make sure that the load balancer for Web and STS has sticky
 session enabled.
-Common Deactivate guard
+Common Deactivate guard -- Don't use the below as confirm is Js function which does not behave consistently across browser
+.And using dialog box which is async doesn't work properly
 https://scotch.io/courses/routing-angular-2-applications/candeactivate
 https://github.com/scotch-io/angular2-routing-course
 XSRF needed or not
