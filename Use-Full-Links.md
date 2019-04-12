@@ -83,7 +83,7 @@ https://scotch.io/courses/routing-angular-2-applications/candeactivate
 https://github.com/scotch-io/angular2-routing-course
 Common Deactivate guard - use this
 https://medium.com/@tobias.ljungstrom/how-to-use-a-custom-dialogue-with-the-candeactivate-route-guard-in-angular-385616470b6a
-
+Sample implementation for contact.component in B2b
 XSRF needed or not
 https://odetocode.com/blogs/scott/archive/2017/02/06/anti-forgery-tokens-and-asp-net-core-apis.aspx
 https://damienbod.com/2017/05/09/anti-forgery-validation-with-asp-net-core-mvc-and-angular/
