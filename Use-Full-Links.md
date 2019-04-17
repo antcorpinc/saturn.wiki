@@ -232,6 +232,8 @@ Rxjs Observables -- Ward Bell
 https://www.youtube.com/watch?v=q--U25yPTrA&index=31&list=PL18cI3TmfldZh-LRbu5Uc-rDvoYlyGLqz
 and the code link is 
 https://github.com/SanderElias/rxjs-in-ng-angular_berlin
+Identifying Browsers
+https://developer.mozilla.org/en-US/docs/Web/API/Window/navigator
 Angular Preloading Strategies
 https://vsavkin.com/angular-router-preloading-modules-ba3c75e424cb
 https://medium.com/@adrianfaciu/custom-preloading-strategy-for-angular-modules-b3b5c873681a
