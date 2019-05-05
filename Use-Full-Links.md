@@ -1,3 +1,44 @@
+Great example of using (link: http://ASP.NET) ASP.NET Core and Angular by 
+@RickStrahl
+ https://github.com/RickStrahl/AlbumViewerVNext
+
+Dynamic filtering with RxJs and Angular forms
+https://blog.angulartraining.com/dynamic-filtering-with-rxjs-and-angular-forms-a-tutorial-6daa3c44076a
+Using strongly-typed entity IDs to avoid primitive obsession (Part 1)
+https://andrewlock.net/using-strongly-typed-entity-ids-to-avoid-primitive-obsession-part-1/
+Effective Structure Scaffolding With Angular Schematics
+https://www.youtube.com/watch?v=yvr9l-tRA0s&t=37s
+https://github.com/anfibiacreativa/frontendddevlove-angular-schematics
+https://blog.angularindepth.com/effective-automated-scaffolding-with-angular-schematics-c61d6640b7d5
+Stripe API with ASP.NET Core - Part 2 Subscription handling
+https://ml-software.ch/posts/stripe-api-with-asp-net-core-part-2
+Uploading large files with streaming
+https://docs.microsoft.com/en-us/aspnet/core/mvc/models/file-uploads?view=aspnetcore-2.2#uploading-large-files-with-streaming
+Routing to Angular Material Dialogs
+https://medium.com/ngconf/routing-to-angular-material-dialogs-c3fb7231c177
+Identity Server - Brock 
+https://onedrive.live.com/?authkey=%21ACOF_Kk2-CV98fs&id=1965DB52C0BCA35%212129&cid=01965DB52C0BCA35
+Native image lazy-loading for the web
+https://addyosmani.com/blog/lazy-loading/
+Using the Iterator Pattern in JavaScrip
+https://blog.codewithdan.com/using-the-iterator-pattern-in-javascript/
+Exploring C# 8
+https://www.youtube.com/watch?v=ZtDHRPBU-lc
+Front End PWA
+https://speakerdeck.com/christianliebel/frontend-der-zukunft-progressive-web-apps-fur-net-entwickler-52418789-d092-4bf2-9e4d-c001b320f31b
+https://github.com/thinktecture/ddf-2019-frontend-pwa
+OfflinePWA
+https://github.com/jschwarty/offlinepwa
+Build, Run, & Continuously Deploy Docker Containers to Azure App Service
+https://www.youtube.com/watch?v=O5aXcmKc1HU&__s=wdgebohyrhv9pxa7bijf
+Visual Studio 2019 Launch: Build amazing web apps with .NET Core
+https://www.youtube.com/watch?v=vcjj5pT0bSQ
+.NET Core Workers as Windows Services
+https://devblogs.microsoft.com/aspnet/net-core-workers-as-windows-services/?utm_source=jeliknes&utm_medium=twitter&utm_campaign=link&WT.mc_id=link-twitter-jeliknes
+How I Write Online Articles
+https://dev.to/azure/how-i-write-online-articles-1lfb
+Microservices Using ASP.NET Core
+https://www.c-sharpcorner.com/article/microservice-using-asp-net-core/
 Angular — Understanding Angular lifecycle hooks with a Sample Project
 https://medium.com/bhargav-bachina-angular-training/angular-understanding-angular-lifecycle-hooks-with-a-sample-project-375a61882478 
 Use Your ASP.NET Core App as an Executable
