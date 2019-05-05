@@ -1,3 +1,15 @@
+ASP.NET Core 3.0 Configuration Factsheet
+https://www.red-gate.com/simple-talk/dotnet/net-development/asp-net-core-3-0-configuration-factsheet/
+Verifying your Database Deployment with Azure DevOps
+https://channel9.msdn.com/Shows/DevOps-Lab/Verifying-your-Database-Deployment-with-Azure-DevOps
+exploring Angular Lifecycle Hooks – OnDestroy
+https://ultimatecourses.com/blog/exploring-angular-lifecycle-hooks-ondestroy
+How to Call the Azure REST APIs with Postman In No Time Flat
+https://blog.jongallant.com/2019/04/azure-rest-apis-postman-in-no-time-flat/?
+.NET application migration using Azure App Services and Azure Container Services
+https://azure.microsoft.com/en-us/blog/net-application-migration-using-azure-app-services-and-azure-container-services/?WT.mc_id=social-twitter-shboyer
+Thinking in nested streams with RxJS
+https://medium.com/@rangleio/thinking-in-nested-streams-with-rxjs-8e7d51ce4775
 Sustainable Angular Architectures With Strategic Design And Monorepos
 https://www.softwarearchitekt.at/post/2019/03/04/sustainable-angular-architectures-with-strategic-design-and-monorepos-part-2-implementation.aspx
 Comprehensive list of built-in utility types in TypeScript
