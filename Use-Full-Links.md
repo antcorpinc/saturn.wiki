@@ -1,3 +1,19 @@
+Using .NET and Docker Together – DockerCon 2019 Update
+https://devblogs.microsoft.com/dotnet/using-net-and-docker-together-dockercon-2019-update/?WT.mc_id=social-twitter-shboyer
+RickStrahl/AlbumViewerVNext -angular 8
+https://github.com/RickStrahl/AlbumViewerVNext
+Animating Angular’s *ngIf and *ngFor
+https://medium.com/ngconf/animating-angulars-ngif-and-ngfor-32a6ff26ed2d
+Comparing the Identity Providers (IDP’s) that I use
+https://medium.com/the-new-control-plane/comparing-the-identity-providers-idps-that-i-use-f57aac756c70
+Upgrading an Existing Angular Application to CLI 7.3 for Conditional Polyfills
+https://medium.com/ngconf/upgrading-an-existing-angular-application-to-cli-7-3-for-conditional-polyfills-fcc483e453a9
+ng add
+https://ngadd.com/
+.NET Core 3.0 SDK Projects: Controlling Output Folders and Content
+https://weblog.west-wind.com/posts/2019/Apr/30/NET-Core-30-SDK-Projects-Controlling-Output-Folders-and-Content
+Stacks vs. Queues In JavaScript
+https://dev.to/emmawedekind/stacks-vs-queues-in-javascript-4d1o?utm_source=digest_mailer&utm_medium=email&utm_campaign=digest_email
 ASP.NET Core 3.0 Configuration Factsheet
 https://www.red-gate.com/simple-talk/dotnet/net-development/asp-net-core-3-0-configuration-factsheet/
 Verifying your Database Deployment with Azure DevOps
