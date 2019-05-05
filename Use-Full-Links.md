@@ -1,3 +1,27 @@
+Sustainable Angular Architectures With Strategic Design And Monorepos
+https://www.softwarearchitekt.at/post/2019/03/04/sustainable-angular-architectures-with-strategic-design-and-monorepos-part-2-implementation.aspx
+Comprehensive list of built-in utility types in TypeScript
+https://codewithstyle.info/Comprehensive-list-of-useful-built-in-types-in-TypeScript/
+Compile-time vs. Runtime configuration of your Angular App
+https://juristr.com/blog/2018/01/ng-app-runtime-config/#how-does-the-app-initializer-work
+Recommended VS Code Extensions for Angular 
+https://dev.to/azure/recommended-vs-code-extensions-for-angular-developers-c59?utm_source=t.co&utm_medium=referral
+A Deep Dive into Angular's NgOnDestroy
+https://wesleygrimes.com/angular/2019/03/29/making-upgrades-to-angular-ngondestroy.html
+Demystifying CI and Delivering Web Apps to the Cloud
+https://realtalkjavascript.simplecast.fm/2b38e7f2
+How to find all objects in a SQL Server Schema
+https://ardalis.com/how-to-find-all-objects-in-a-sql-server-schema
+Avoid Referencing Infrastructure in Visual Studio Solutions
+https://ardalis.com/avoid-referencing-infrastructure-in-visual-studio-solutions
+Rxjs Magic
+https://slides.com/nataliatepluhina/rxjs-magic#/
+Ardalis - Adding Features to an ASP.NET Core App Hosted in Azure (devbetter.com)
+https://www.youtube.com/watch?v=NfZUeqF7Ex0
+Testing Angular with Cypress.io | Joe Eames | AngularConnect 2018
+https://www.youtube.com/watch?v=eZyD-8qglWY
+Encrypting Identity Tokens in IdentityServer4
+https://www.scottbrady91.com/Identity-Server/Encrypting-Identity-Tokens-in-IdentityServer4
 Great example of using (link: http://ASP.NET) ASP.NET Core and Angular by 
 @RickStrahl
  https://github.com/RickStrahl/AlbumViewerVNext
