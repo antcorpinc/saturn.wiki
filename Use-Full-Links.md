@@ -1,3 +1,5 @@
+ng vikings 2019
+https://www.youtube.com/playlist?list=PLVI0Ut22uwY5n8nKfDZeUb14tNksI4ny4
 Using .NET and Docker Together – DockerCon 2019 Update
 https://devblogs.microsoft.com/dotnet/using-net-and-docker-together-dockercon-2019-update/?WT.mc_id=social-twitter-shboyer
 RickStrahl/AlbumViewerVNext -angular 8
