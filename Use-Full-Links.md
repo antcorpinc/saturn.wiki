@@ -1,3 +1,5 @@
+Angular Animations
+https://slides.com/eladbezalel/advanced-angular-animations#/6/20
 ng vikings 2019
 https://www.youtube.com/playlist?list=PLVI0Ut22uwY5n8nKfDZeUb14tNksI4ny4
 Using .NET and Docker Together – DockerCon 2019 Update
