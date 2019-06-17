@@ -1,3 +1,6 @@
+Routing to auxilliary/secondary angular child routes -- Look at the parent in the activated route
+https://www.bennadel.com/blog/3351-closing-secondary-router-outlet-views-from-within-the-named-route-view-components-in-angular-4-4-4.htm
+
 Angular Animations
 https://slides.com/eladbezalel/advanced-angular-animations#/6/20
 ng vikings 2019
