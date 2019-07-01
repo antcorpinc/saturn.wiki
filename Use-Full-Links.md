@@ -1,5 +1,6 @@
 breadcrumb in angular
 https://medium.com/@bo.vandersteene/angular-5-breadcrumb-c225fd9df5cf
+https://github.com/bovandersteene/ngx-breadcrumb
 Routing to auxilliary/secondary angular child routes -- Look at the parent in the activated route
 https://www.bennadel.com/blog/3351-closing-secondary-router-outlet-views-from-within-the-named-route-view-components-in-angular-4-4-4.htm
 
