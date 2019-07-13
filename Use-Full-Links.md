@@ -1,3 +1,5 @@
+Angular Kiev Conference
+https://blog.angularindepth.com/videos-from-angular-in-depth-2019-conference-are-available-now-c8554b695cbb
 breadcrumb in angular
 https://medium.com/@bo.vandersteene/angular-5-breadcrumb-c225fd9df5cf
 https://github.com/bovandersteene/ngx-breadcrumb
