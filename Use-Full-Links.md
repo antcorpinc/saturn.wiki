@@ -1,3 +1,11 @@
+Getting error on identity server post login ..
+First check the date time is correct on users machine
+Was able to replicate on home laptop when date time was not correct
+Error on console is 
+No matching state found in storage at oidc-client.min.js:3
+and resolution is
+https://github.com/IdentityModel/oidc-client-js/issues/832
+
 Angular Kiev Conference
 https://blog.angularindepth.com/videos-from-angular-in-depth-2019-conference-are-available-now-c8554b695cbb
 breadcrumb in angular
