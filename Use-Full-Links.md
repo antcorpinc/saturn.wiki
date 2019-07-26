@@ -236,7 +236,6 @@ https://fluin.io/blog/things-I-wish-I-knew-about-CDK-drag-drop
 Google Analytics with Tag Manager and Angula
 https://fluin.io/blog/google-analytics-with-tag-manager-and-angular
 https://developers.google.com/analytics/devguides/collection/gtagjs/migration#track_events
-https://scotch.io/tutorials/integrating-google-analytics-with-angular-2
 PASSING JAVASCRIPT VALUES TO ASP.NET CORE VIEW COMPONENTS
 https://damienbod.com/2019/01/24/passing-javascript-values-to-asp-net-core-view-components/
 Cheat Sheet: OAuth for Browser-Based Applications (e.g. a JavaScript SPA)
