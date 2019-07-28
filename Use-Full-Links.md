@@ -1,3 +1,16 @@
+Automatically Detect Expiring HTTPS SSL Certificates
+https://ardalis.com/automatically-detect-expiring-https-ssl-certificates
+Supercharging ASP.NET Core API with OData
+https://devblogs.microsoft.com/odata/supercharging-asp-net-core-api-with-odata/?utm_campaign=ASP.NET%20Weekly&utm_medium=email&utm_source=Revue%20newsletter
+How bad is it if I don't unsubscribe from my #RxJS Subscriptions?
+https://www.youtube.com/watch?time_continue=268&v=PjHIqx0w4do
+ASP.NET DevOps
+https://channel9.msdn.com/Tags/asp.net-devops?WT.mc_id=ondotnet-twitter-cephilli
+Using .NET and Docker Together – DockerCon 2019 Update
+https://devblogs.microsoft.com/dotnet/using-net-and-docker-together-dockercon-2019-update/?WT.mc_id=social-twitter-shboyer
+Updated my AlbumViewer #aspnetcore #angular sample to Angular 8 (RC).  No major incident there - the version upgrades are getting easier especially with (link: https://update.angular.io/) update.angular.io.
+Also swapped out Cookie authentication for token based auth in this update.
+https://github.com/RickStrahl/AlbumViewerVNext
 Animating Angular’s *ngIf and *ngFor
 https://medium.com/ngconf/animating-angulars-ngif-and-ngfor-32a6ff26ed2d
 https://medium.com/ngconf/upgrading-an-existing-angular-application-to-cli-7-3-for-conditional-polyfills-fcc483e453a9
