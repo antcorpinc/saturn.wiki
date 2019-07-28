@@ -1,3 +1,11 @@
+GitHub Pull Request Checklist
+https://ardalis.com/github-pull-request-checklist#disqus_thread
+Build an Infinite Scroll Component in Angular
+https://netbasal.com/build-an-infinite-scroll-component-in-angular-a9c16907a94d
+Turn TypeScript objects into CRUD APIs
+https://github.com/nestjsx/crud
+Angular Vienna, Architecting large angular solutions, May 2019
+https://www.youtube.com/watch?v=hozkdCsP2fs
 RxJS Operators - Real World Use Cases - AngularMix
 https://www.slideshare.net/ladyleet/rxjs-operators-real-world-use-cases-angularmix
 Advanced Angular Animations
