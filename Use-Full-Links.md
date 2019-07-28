@@ -1,3 +1,10 @@
+Rxjs multicast
+https://blog.angularindepth.com/rxjs-calling-publish-with-a-selector-3ab48f052a4b
+https://blog.angularindepth.com/rxjs-whats-changed-with-sharereplay-65c098843e95
+https://blog.angularindepth.com/rxjs-how-to-use-refcount-73a0c6619a4e
+https://blog.angularindepth.com/rxjs-understanding-the-publish-and-share-operators-16ea2f446635
+Microservices with .NET
+https://dotnet.microsoft.com/apps/aspnet/microservices
 Angular & RxJS: Detecting Memory Leaks
 https://itnext.io/angular-rxjs-detecting-memory-leaks-bdd312a070a0
 Strategic Domain-Driven Design: The missing link paving the way to your monorepo-based Angular architecture @NgVikings2019
