@@ -1,3 +1,23 @@
+Angular Animations Workshop
+https://slides.com/thomasburleson/angular-animations/fullscreen
+https://stackblitz.com/edit/ngconf-2109-animations-gsap?embed=1&file=index.ts&hideNavigation=1&view=preview
+Push-Based Architectures in angular
+https://slides.com/thomasburleson/reactive-angular-rxjs-facades/fullscreen#/
+Attaching Authorization Token Headers in Angular
+https://www.youtube.com/watch?v=OoIL3JDWCd8
+Where to store JWT token in Angular App
+https://www.youtube.com/watch?v=tabtTvOKEmA
+All the Web talks from Google I/O 2019:
+https://www.youtube.com/playlist?list=PLNYkxOF6rcIATmAmz7HcCzongGvQEtx8i
+ASPNETCore-Angular-SignalR-Typescript
+https://github.com/FabianGosebrink/ASPNETCore-Angular-SignalR-Typescript
+Improve your Docker workflow with this VS Code extension
+https://dev.to/azure/improve-your-docker-workflow-with-this-vs-code-extension-j60
+Exploring Angular Lifecycle Hooks – OnDestroy:
+https://ultimatecourses.com/blog/exploring-angular-lifecycle-hooks-ondestroy
+
+UPDATING MICROSOFT ACCOUNT LOGINS IN ASP.NET CORE WITH OPENID CONNECT AND AZURE ACTIVE DIRECTORY
+https://damienbod.com/2019/05/17/updating-microsoft-account-logins-in-asp-net-core-with-openid-connect-and-azure-active-directory/
 Add HTTPS To Any Site For Free
 https://ardalis.com/add-https-to-any-site-for-free
 @GoogleFonts now let's you control web font loading using `font-display`. Say hello to the `display` parameter
