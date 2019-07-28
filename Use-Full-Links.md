@@ -1,3 +1,27 @@
+Strategic Domain-Driven Design: The missing link paving the way to your monorepo-based Angular architecture @NgVikings2019
+https://speakerdeck.com/manfredsteyer/strategic-domain-driven-design-the-missing-link-paving-the-way-to-your-monorepo-based-angular-architecture-at-ngvikings2019
+https://github.com/manfredsteyer/ddd
+Customize #Angular #Material Theme
+https://www.nikhilwalvekar.com/ng-mat-theme-generator/
+https://github.com/walvekarnikhil/ng-mat-theme-generator
+Localization for ASP.Net Core 2.2
+https://ngohungphuc.wordpress.com/2019/05/25/localization-for-asp-net-core-2-2/
+Angular template syntax highlighting for 
+@code
+https://marketplace.visualstudio.com/items?itemName=ghaschel.vscode-angular-html
+
+Pass ASP.NET Core Appsettings Values to Angular
+https://elanderson.net/2017/10/pass-asp-net-core-appsettings-values-to-angular/
+ngAir 205 - Push-Based Architectures with RxJS with Thomas Burleson
+https://www.youtube.com/watch?v=HnNytR32Otk
+Developing a Dockerized Asp.Net Core Application Using Visual Studio Code
+https://medium.com/@waelkdouh/developing-a-dockerized-asp-net-core-application-using-visual-studio-code-6ccfc59d6f6
+Most Of Your Modal Windows Should Be Directly Accessible By Route In Angular 7.2.15
+https://www.bennadel.com/blog/3620-most-of-your-modal-windows-should-be-directly-accessible-by-route-in-angular-7-2-15.htm?utm_content=bufferfdabf&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
+How Netflix Thinks of DevOps
+https://www.youtube.com/watch?v=UTKIT6STSVM&feature=youtu.be
+Theming Angular apps with CSS Custom Properties
+https://coryrylan.com/blog/theming-angular-apps-with-css-custom-properties
 Angular Animations Workshop
 https://slides.com/thomasburleson/angular-animations/fullscreen
 https://stackblitz.com/edit/ngconf-2109-animations-gsap?embed=1&file=index.ts&hideNavigation=1&view=preview
