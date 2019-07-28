@@ -1,3 +1,5 @@
+Working with Angular forms in an enterprise environment
+https://blog.angularindepth.com/working-with-angular-forms-in-an-enterprise-environment-8279df4ae6fd
 Automatically Detect Expiring HTTPS SSL Certificates
 https://ardalis.com/automatically-detect-expiring-https-ssl-certificates
 Supercharging ASP.NET Core API with OData
