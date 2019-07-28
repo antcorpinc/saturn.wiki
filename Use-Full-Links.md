@@ -1,3 +1,13 @@
+Animating Angular’s *ngIf and *ngFor
+https://medium.com/ngconf/animating-angulars-ngif-and-ngfor-32a6ff26ed2d
+https://medium.com/ngconf/upgrading-an-existing-angular-application-to-cli-7-3-for-conditional-polyfills-fcc483e453a9
+https://medium.com/the-new-control-plane/comparing-the-identity-providers-idps-that-i-use-f57aac756c70
+Upgrading an Existing Angular Application to CLI 7.3 for Conditional Polyfills
+https://medium.com/ngconf/upgrading-an-existing-angular-application-to-cli-7-3-for-conditional-polyfills-fcc483e453a9
+ng add
+https://ngadd.com/
+Controlling Output Folders and Content
+https://weblog.west-wind.com/posts/2019/Apr/30/NET-Core-30-SDK-Projects-Controlling-Output-Folders-and-Content
 Getting error on identity server post login ..
 First check the date time is correct on users machine
 Was able to replicate on home laptop when date time was not correct
