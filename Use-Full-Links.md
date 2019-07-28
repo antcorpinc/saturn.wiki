@@ -1,3 +1,5 @@
+Angular & RxJS: Detecting Memory Leaks
+https://itnext.io/angular-rxjs-detecting-memory-leaks-bdd312a070a0
 Strategic Domain-Driven Design: The missing link paving the way to your monorepo-based Angular architecture @NgVikings2019
 https://speakerdeck.com/manfredsteyer/strategic-domain-driven-design-the-missing-link-paving-the-way-to-your-monorepo-based-angular-architecture-at-ngvikings2019
 https://github.com/manfredsteyer/ddd
