@@ -1,3 +1,17 @@
+RxJS Operators - Real World Use Cases - AngularMix
+https://www.slideshare.net/ladyleet/rxjs-operators-real-world-use-cases-angularmix
+Advanced Angular Animations
+https://slides.com/eladbezalel/advanced-angular-animations#/
+Observables compared to promises
+https://angular.io/guide/comparing-observables
+Becoming the ASP.NET Architect
+https://channel9.msdn.com/Shows/Careers-Behind-the-Code/Becoming-the-ASPNET-Architect-with-David-Fowler
+Microservices and more in .NET Core 3.0
+https://channel9.msdn.com/Shows/On-NET/Microservices-and-more-in-NET-Core-30?WT.mc_id=ondotnet-twitter-cephilli
+Serializing a PascalCase Newtonsoft.Json JObject to camelCase
+https://andrewlock.net/serializing-a-pascalcase-newtonsoft-json-jobject-to-camelcase/
+DateTime.Now: No, no...
+https://dev.to/lbugnion/datetime-now-no-no-1013
 Augmenting IPrincipal when using IdentityServer authentication middleware in ASP.NET Core
 https://rimdev.io/augmenting-principal-identityserver-net-core/
 Rxjs multicast
