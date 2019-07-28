@@ -1,3 +1,5 @@
+Augmenting IPrincipal when using IdentityServer authentication middleware in ASP.NET Core
+https://rimdev.io/augmenting-principal-identityserver-net-core/
 Rxjs multicast
 https://blog.angularindepth.com/rxjs-calling-publish-with-a-selector-3ab48f052a4b
 https://blog.angularindepth.com/rxjs-whats-changed-with-sharereplay-65c098843e95
