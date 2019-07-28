@@ -1,3 +1,19 @@
+Add HTTPS To Any Site For Free
+https://ardalis.com/add-https-to-any-site-for-free
+@GoogleFonts now let's you control web font loading using `font-display`. Say hello to the `display` parameter
+https://font-display.glitch.me/
+The Three Building Blocks of Elite Angular Teams
+https://christianlydemann.com/the-three-building-blocks-of-elite-angular-teams/
+HANDLING ACCESS TOKENS FOR PRIVATE APIS IN ASP.NET CORE
+https://damienbod.com/2019/05/10/handling-access-tokens-for-private-apis-in-asp-net-core/
+Securing ASPNET Core Apps and API using identity server 4
+https://onedrive.live.com/?authkey=%21AEWl77gZtfI1Xkw&id=1965DB52C0BCA35%212137&cid=01965DB52C0BCA35
+RxJS - Advanced Patterns
+Operating Heavily Dynamic UIs
+https://docs.google.com/presentation/d/1v7asZdpshSk6xUGITvJhpvTnvDjdQT8O3QHsxk0lkM0/edit
+https://www.youtube.com/watch?v=XKfhGntZROQ
+Accessing DOM elements in Angular Directives — event.target vs ElementRef
+https://blog.angularindepth.com/accessing-dom-elements-in-angular-directives-event-target-vs-elementref-9dd606b17840
 Working with Angular forms in an enterprise environment
 https://blog.angularindepth.com/working-with-angular-forms-in-an-enterprise-environment-8279df4ae6fd
 Automatically Detect Expiring HTTPS SSL Certificates
