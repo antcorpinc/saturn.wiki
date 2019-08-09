@@ -1,3 +1,7 @@
+Identity Server Handling Error implicit flow
+https://www.scottbrady91.com/OpenID-Connect/Silent-Refresh-Refreshing-Access-Tokens-when-using-the-Implicit-Flow
+https://mderriey.com/2016/08/21/openid-connect-and-js-applications-with-oidc-client-js/
+
 GitHub Pull Request Checklist
 https://ardalis.com/github-pull-request-checklist#disqus_thread
 Build an Infinite Scroll Component in Angular
