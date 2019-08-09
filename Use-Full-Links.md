@@ -1,3 +1,7 @@
+How to test the token expiry method in implicit flow
+--> In Auth set the Identity and Access Token lifetime to say 120S
+--> Stop the Auth
+--> Now when renewal happens it will give error
 Identity Server Handling Error implicit flow
 https://www.scottbrady91.com/OpenID-Connect/Silent-Refresh-Refreshing-Access-Tokens-when-using-the-Implicit-Flow
 https://mderriey.com/2016/08/21/openid-connect-and-js-applications-with-oidc-client-js/
