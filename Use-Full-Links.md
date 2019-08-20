@@ -1,3 +1,7 @@
+5 things to do after angular new - Stephen fluin
+https://fluin.io/blog/5-things-to-do-after-ng-new
+Managing Key-Value Constants in TypeScript
+https://dev.to/angular/managing-key-value-constants-in-typescript-221g
 Angular Resolver Service Error Handling
 PS -->Angular Routing by Deborah Kurata -->Resolver Error Handling
 PS --> Angular Http Communication --Retrieving Data with resolvers
