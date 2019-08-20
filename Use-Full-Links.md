@@ -1,3 +1,5 @@
+Angular Resolver Service Error Handling
+PS -->Angular Routing by Deborah Kurata -->Resolver Error Handling
 How to test the token expiry method in implicit flow
 --> In Auth set the Identity and Access Token lifetime to say 120S
 --> Stop the Auth
