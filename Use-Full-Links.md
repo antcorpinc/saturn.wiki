@@ -498,6 +498,7 @@ https://vsavkin.com/angular-router-preloading-modules-ba3c75e424cb
 https://medium.com/@adrianfaciu/custom-preloading-strategy-for-angular-modules-b3b5c873681a
 Angular Preloading Strategies - Lazy Loading -Also has info to identify device type + borwser type
 https://www.youtube.com/watch?v=cMs5rvc7KqM
+https://github.com/chaosmonster/lazy-strategy
 https://www.youtube.com/watch?v=JnrZoKHZ7uM
 
 Front end development and change detection
