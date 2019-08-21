@@ -1,3 +1,5 @@
+Angular Window reference
+https://juristr.com/blog/2016/09/ng2-get-window-ref/
 Progressive Web Apps with Angular
 https://github.com/Apress/progressive-web-apps-with-Angular
 Choosing a JavaScript Framework
