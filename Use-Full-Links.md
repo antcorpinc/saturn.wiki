@@ -1,3 +1,5 @@
+Choosing a JavaScript Framework
+https://www.majidhajian.com/blog/which-one-should-i-choose-angular-2-vue-js-react-js-and-ember-js
 5 things to do after angular new - Stephen fluin
 https://fluin.io/blog/5-things-to-do-after-ng-new
 Managing Key-Value Constants in TypeScript
