@@ -1,3 +1,5 @@
+Angular Auto Focus
+https://www.codementor.io/yomateo/auto-focus-with-angular-7-the-directive-osfcl7rrv
 Angular Window reference
 https://juristr.com/blog/2016/09/ng2-get-window-ref/
 Progressive Web Apps with Angular
