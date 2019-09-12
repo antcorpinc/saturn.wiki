@@ -1,3 +1,5 @@
+ML.Net youtube list
+https://www.youtube.com/playlist?list=PL1rZQsJPBU2TwElfOzqOsUW1yuxKNA091
 Angular Auto Focus
 https://www.codementor.io/yomateo/auto-focus-with-angular-7-the-directive-osfcl7rrv
 Angular component communication - Deborah Kurata -- View Child module
