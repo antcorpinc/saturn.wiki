@@ -1,3 +1,5 @@
+Microservices Pitfalls
+https://itnext.io/microservices-c8b5dbdd58b8
 Public Speaking by Scott Hanselman
 https://speakinghacks.com/
 ML.Net youtube list
