@@ -1,3 +1,5 @@
+Public Speaking by Scott Hanselman
+https://speakinghacks.com/
 ML.Net youtube list
 https://www.youtube.com/playlist?list=PL1rZQsJPBU2TwElfOzqOsUW1yuxKNA091
 Angular Auto Focus
