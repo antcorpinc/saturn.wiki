@@ -1,3 +1,5 @@
+Dynamically get the currentLocale
+https://github.com/angular/angular/issues/11400
 Microservices Pitfalls
 https://itnext.io/microservices-c8b5dbdd58b8
 Public Speaking by Scott Hanselman
