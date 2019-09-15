@@ -1,3 +1,6 @@
+Get all Navigation Properties
+https://www.w3schools.com/jsref/prop_nav_language.asp
+
 Dynamically get the currentLocale
 https://github.com/angular/angular/issues/11400
 Microservices Pitfalls
