@@ -1,6 +1,7 @@
 Get all Navigation Properties
 https://www.w3schools.com/jsref/prop_nav_language.asp
-
+Localization and Internationalization
+https://www.youtube.com/watch?v=GRHyyjjJeKo
 Dynamically get the currentLocale
 https://angular.io/guide/i18n#setting-up-the-locale-of-your-app
 https://angular.io/api/common/DecimalPipe#description
