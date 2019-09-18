@@ -1,3 +1,5 @@
+Deploying Dockerized .NET Apps Without Being a DevOps Guru
+https://blog.docker.com/2019/08/deploy-dockerized-apps-without-being-a-devops-guru/
 Get all Navigation Properties
 https://www.w3schools.com/jsref/prop_nav_language.asp
 Localization and Internationalization
