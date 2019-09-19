@@ -1,3 +1,5 @@
+Request for Desktop -- Used as workaround when responsive is not implemented(Should not be used for responsive websites)
+https://stackoverflow.com/questions/11702453/how-does-chromes-request-desktop-site-option-work
 Deploying Dockerized .NET Apps Without Being a DevOps Guru
 https://blog.docker.com/2019/08/deploy-dockerized-apps-without-being-a-devops-guru/
 Get all Navigation Properties
