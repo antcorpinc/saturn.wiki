@@ -1,3 +1,5 @@
+Tools for picking colors
+https://material.io/design/color/the-color-system.html#tools-for-picking-colors
 Request for Desktop -- Used as workaround when responsive is not implemented(Should not be used for responsive websites)
 https://stackoverflow.com/questions/11702453/how-does-chromes-request-desktop-site-option-work
 Deploying Dockerized .NET Apps Without Being a DevOps Guru
