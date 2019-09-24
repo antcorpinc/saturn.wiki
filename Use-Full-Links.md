@@ -1,3 +1,5 @@
+.Net conf 2019 links
+https://www.youtube.com/playlist?list=PLReL099Y5nRd04p81Q7p5TtyjCrj9tz1t
 Tools for picking colors
 https://material.io/design/color/the-color-system.html#tools-for-picking-colors
 Request for Desktop -- Used as workaround when responsive is not implemented(Should not be used for responsive websites)
