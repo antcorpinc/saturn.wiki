@@ -1,3 +1,5 @@
+Angular Vienna
+https://vimeo.com/grusp
 Ml.Net Links
 https://channel9.msdn.com/Series/MLNET/
 .Net conf 2019 links
