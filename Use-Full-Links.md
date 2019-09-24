@@ -1,3 +1,5 @@
+Ml.Net Links
+https://channel9.msdn.com/Series/MLNET/
 .Net conf 2019 links
 https://www.youtube.com/playlist?list=PLReL099Y5nRd04p81Q7p5TtyjCrj9tz1t
 Tools for picking colors
