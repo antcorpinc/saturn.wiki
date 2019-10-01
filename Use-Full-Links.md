@@ -1,3 +1,5 @@
+Code for the book Progressive Web Apps with Angular
+https://github.com/Apress/progressive-web-apps-with-Angular
 Michael Prentice - Composing Accessible UI's With Angular Material Components
 https://www.youtube.com/watch?v=OU6z3IKmyNI
 Angular Vienna
