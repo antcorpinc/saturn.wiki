@@ -1,3 +1,7 @@
+PWA  references
+https://www.youtube.com/watch?v=k5qeXE73zgA
+https://slides.com/mhadaily/things-in-pwa-era#/0/70
+https://www.pwawithangular.com/
 Code for the book Progressive Web Apps with Angular
 https://github.com/Apress/progressive-web-apps-with-Angular
 Michael Prentice - Composing Accessible UI's With Angular Material Components
