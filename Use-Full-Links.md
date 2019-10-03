@@ -1,3 +1,6 @@
+Identity server 4 clock skew -- Issue when the client clock is out of sync , then we are unable to login . In that case we can use the below , although it is not recommended
+disable_iat_offset_validation 
+https://github.com/damienbod/angular-auth-oidc-client/blob/master/API_DOCUMENTATION.md
 PWA  references
 https://www.youtube.com/watch?v=k5qeXE73zgA
 https://slides.com/mhadaily/things-in-pwa-era#/0/70
