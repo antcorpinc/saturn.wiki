@@ -1,5 +1,9 @@
 D3 and angular
 https://www.youtube.com/watch?v=3i8voRuZL70
+Code at
+https://github.com/Yonet/data-story-slides
+Slides
+https://yonet.github.io/data-story-slides/#/1
 Identity server 4 clock skew -- Issue when the client clock is out of sync , then we are unable to login . In that case we can use the below , although it is not recommended
 disable_iat_offset_validation 
 https://github.com/damienbod/angular-auth-oidc-client/blob/master/API_DOCUMENTATION.md
