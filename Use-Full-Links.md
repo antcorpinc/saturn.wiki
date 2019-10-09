@@ -1,3 +1,5 @@
+Measuring angular app performance using the Chrome Dev Tools
+https://www.youtube.com/watch?v=4RzpYxurU88
 Angular Material Samples
 https://github.com/tomastrajan/angular-ngrx-material-starter
 Media queries in angular material
