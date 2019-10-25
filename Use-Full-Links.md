@@ -1,4 +1,15 @@
-Identity Server 4 login issue if login screen kept open for too long and user tries to login
+Identity Server 4 login issue if login screen kept open for too long and user tries to login.this scenario can be tested
+by adding the below for testing only in the AddOpenIdConnect options
+options.RemoteAuthenticationTimeout = TimeSpan.FromSeconds(15); // By default it is 15 mins-- Do not set in PROD just for testing 
+The below is added for handling as mentioned in the above link
+options.Events.OnRemoteFailure = RemoteAuthFail;
+ private Task RemoteAuthFail(RemoteFailureContext context) {
+              context.Response.Redirect("/Home/Index");
+               context.HandleResponse();
+         //   Console.WriteLine("Inside RemoteAuthFail");
+            return Task.CompletedTask;
+        }
+
 https://github.com/IdentityServer/IdentityServer4/issues/720
 Measuring angular app performance using the Chrome Dev Tools
 https://www.youtube.com/watch?v=4RzpYxurU88
