@@ -1,4 +1,4 @@
-Identity Server 4 login issue if login screen kept open for too long and user tries to login.this scenario can be tested
+Identity Server 4 login issue if login screen kept open for too long(By default more than 15 mins) and user tries to login.this scenario can be tested
 by adding the below for testing only in the AddOpenIdConnect options
 options.RemoteAuthenticationTimeout = TimeSpan.FromSeconds(15); // By default it is 15 mins-- Do not set in PROD just for testing 
 The below is added for handling as mentioned in the above link
@@ -9,7 +9,8 @@ options.Events.OnRemoteFailure = RemoteAuthFail;
          //   Console.WriteLine("Inside RemoteAuthFail");
             return Task.CompletedTask;
         }
-
+The testing scenario for above is login to app (hybrid flow app) then log off then on the login screen wait for sometime then login - You will get  in the browser address bar this http://qa.mgadmin.com/signin-oidc and with the 500 error
+This page isn’t working . HTTP ERROR 500. The above fix will redirect to auth and it should work.
 https://github.com/IdentityServer/IdentityServer4/issues/720
 Measuring angular app performance using the Chrome Dev Tools
 https://www.youtube.com/watch?v=4RzpYxurU88
