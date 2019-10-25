@@ -1,3 +1,5 @@
+Identity Server 4 login issue if login screen kept open for too long and user tries to login
+https://github.com/IdentityServer/IdentityServer4/issues/720
 Measuring angular app performance using the Chrome Dev Tools
 https://www.youtube.com/watch?v=4RzpYxurU88
 Angular Material Samples
