@@ -1,3 +1,6 @@
+Setting up reverse proxy in IIS
+https://www.sapho.com/documentation/how-to-configure-microsoft-iis-http-server-as-a-reverse-proxy-for-sapho-server-running-on-apache-tomcat/
+https://blogs.msdn.microsoft.com/friis/2016/08/25/setup-iis-with-url-rewrite-as-a-reverse-proxy-for-real-world-apps/
 Identity Server 4 login issue if login screen kept open for too long(By default more than 15 mins) and user tries to login.this scenario can be tested
 by adding the below for testing only in the AddOpenIdConnect options
 options.RemoteAuthenticationTimeout = TimeSpan.FromSeconds(15); // By default it is 15 mins-- Do not set in PROD just for testing 
