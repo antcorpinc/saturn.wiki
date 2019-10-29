@@ -1,3 +1,5 @@
+Tool to measure pixels
+getpixelsnap.com
 Setting up reverse proxy in IIS
 https://www.sapho.com/documentation/how-to-configure-microsoft-iis-http-server-as-a-reverse-proxy-for-sapho-server-running-on-apache-tomcat/
 https://blogs.msdn.microsoft.com/friis/2016/08/25/setup-iis-with-url-rewrite-as-a-reverse-proxy-for-real-world-apps/
