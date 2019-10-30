@@ -1,3 +1,5 @@
+Asp.net core with multiple angular apps
+https://www.infoq.com/articles/Angular-Core-3/
 Tool to measure pixels
 getpixelsnap.com
 Setting up reverse proxy in IIS
