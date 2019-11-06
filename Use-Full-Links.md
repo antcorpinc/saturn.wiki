@@ -1,3 +1,5 @@
+EF Core 3.0
+https://www.codemag.com/Article/1911062/Entity-Framework-Core-3.0-A-Foundation-for-the-Future
 PWA with angular CLI
 https://web.dev/creating-pwa-with-angular-cli/
 ASync and Subscribe when to use
