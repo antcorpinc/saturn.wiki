@@ -1,3 +1,5 @@
+ASP.NET Core Performance Best Practices
+https://docs.microsoft.com/en-us/aspnet/core/performance/performance-best-practices?view=aspnetcore-3.0
 EF Core 3.0
 https://www.codemag.com/Article/1911062/Entity-Framework-Core-3.0-A-Foundation-for-the-Future
 PWA with angular CLI
