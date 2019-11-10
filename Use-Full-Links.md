@@ -1,5 +1,7 @@
 Angular YouTube player
 https://stackblitz.com/edit/youtube-player-demo?file=src/app/cdk-clipboard-overview-example.ts
+https://github.com/angular/components/blob/master/src/youtube-player/README.md
+https://dev.to/phenomnominal/the-new-angular-youtube-player-component-2cn6
 NDC sydney 2019
 https://www.youtube.com/channel/UCTdw38Cw6jcm0atBPA39a0Q/videos
 ASP.NET Core Performance Best Practices
