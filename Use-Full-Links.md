@@ -1,3 +1,5 @@
+Angular YouTube player
+https://stackblitz.com/edit/youtube-player-demo?file=src/app/cdk-clipboard-overview-example.ts
 NDC sydney 2019
 https://www.youtube.com/channel/UCTdw38Cw6jcm0atBPA39a0Q/videos
 ASP.NET Core Performance Best Practices
