@@ -1,3 +1,5 @@
+NDC sydney 2019
+https://www.youtube.com/channel/UCTdw38Cw6jcm0atBPA39a0Q/videos
 ASP.NET Core Performance Best Practices
 https://docs.microsoft.com/en-us/aspnet/core/performance/performance-best-practices?view=aspnetcore-3.0
 EF Core 3.0
