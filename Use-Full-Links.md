@@ -1,3 +1,5 @@
+Angular Clipboard Service
+https://timdeschryver.dev/posts/use-the-new-angular-clipboard-cdk-to-interact-with-the-clipboard
 Angular YouTube player
 https://stackblitz.com/edit/youtube-player-demo?file=src/app/cdk-clipboard-overview-example.ts
 https://github.com/angular/components/blob/master/src/youtube-player/README.md
