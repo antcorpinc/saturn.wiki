@@ -1,3 +1,6 @@
+How to skip some Angular http interceptors in some service?
+- create HttpClient factory that will allows us to exclude interceptors from the interceptors chain
+https://ng-run.com/edit/BOtpvITkYp9lwxiYyJNG?open=app%2Fapi%2Fhttp-client.factory.ts
 IHostingEnvironment vs IHostEnvironment - obsolete types in .NET Core 3.0
 Upgrading to ASP.NET Core 3.0 - Part 2
 https://andrewlock.net/ihostingenvironment-vs-ihost-environment-obsolete-types-in-net-core-3/
