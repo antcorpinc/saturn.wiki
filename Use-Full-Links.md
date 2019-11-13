@@ -1,3 +1,6 @@
+IHostingEnvironment vs IHostEnvironment - obsolete types in .NET Core 3.0
+Upgrading to ASP.NET Core 3.0 - Part 2
+https://andrewlock.net/ihostingenvironment-vs-ihost-environment-obsolete-types-in-net-core-3/
 Strategies for Cache-Busting Translation Files in Angular - INternationalization
 https://netbasal.com/strategies-for-cache-busting-translation-files-in-angular-86143ee14c3c
 Angular Clipboard Service
