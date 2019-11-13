@@ -1,3 +1,5 @@
+Strategies for Cache-Busting Translation Files in Angular - INternationalization
+https://netbasal.com/strategies-for-cache-busting-translation-files-in-angular-86143ee14c3c
 Angular Clipboard Service
 https://timdeschryver.dev/posts/use-the-new-angular-clipboard-cdk-to-interact-with-the-clipboard
 Angular YouTube player
