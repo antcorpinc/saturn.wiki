@@ -1,3 +1,5 @@
+HttpConnection Pooling in .net core
+https://www.stevejgordon.co.uk/httpclient-connection-pooling-in-dotnet-core
 Google Maps in angular
 https://blog.angularindepth.com/google-maps-is-now-an-angular-component-821ec61d2a0
 How to skip some Angular http interceptors in some service?
