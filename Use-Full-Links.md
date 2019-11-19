@@ -1,3 +1,5 @@
+Google Maps in angular
+https://blog.angularindepth.com/google-maps-is-now-an-angular-component-821ec61d2a0
 How to skip some Angular http interceptors in some service?
 - create HttpClient factory that will allows us to exclude interceptors from the interceptors chain
 https://ng-run.com/edit/BOtpvITkYp9lwxiYyJNG?open=app%2Fapi%2Fhttp-client.factory.ts
