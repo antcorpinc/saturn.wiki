@@ -1,3 +1,5 @@
+UI tips
+https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886
 HttpConnection Pooling in .net core
 https://www.stevejgordon.co.uk/httpclient-connection-pooling-in-dotnet-core
 Google Maps in angular
