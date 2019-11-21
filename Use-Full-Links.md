@@ -1,3 +1,5 @@
+ASp.net core rate limiting for IP and client
+https://github.com/stefanprodan/AspNetCoreRateLimit/wiki
 UI tips
 https://medium.com/refactoring-ui/7-practical-tips-for-cheating-at-design-40c736799886
 HttpConnection Pooling in .net core
