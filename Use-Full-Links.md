@@ -1,3 +1,5 @@
+Async Await - NDC Oslo
+https://codetraveler.io/ndcoslo-asyncawait/
 ASp.net core rate limiting for IP and client
 https://github.com/stefanprodan/AspNetCoreRateLimit/wiki
 UI tips
