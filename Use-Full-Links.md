@@ -1395,6 +1395,10 @@ File Uploads with Angular Reactive Forms
 https://medium.com/@amcdnl/file-uploads-with-angular-reactive-forms-960fd0b34cb5
 Diagnosing issues in ASP.NET Core Applications - David Fowler & Damian Edwards - NDC london 2018 ***
 https://www.youtube.com/watch?v=RYI0DHoIVaA
+Code for the above at
+https://github.com/davidfowl/NdcLondon2018
+and the blocking code detector for the above at
+https://github.com/benaadams/ben.blockingdetector
 Logging and Using Services in Startup in ASPNET Core Apps
 https://ardalis.com/logging-and-using-services-in-startup-in-aspnet-core-apps
 Advanced Validation with Angular Reactive Forms
