@@ -1,3 +1,5 @@
+Updating an ASP.NET Core 2.2 Web Site to .NET Core 3.1 LTS
+https://www.hanselman.com/blog/UpdatingAnASPNETCore22WebSiteToNETCore31LTS.aspx
 angular ngbe2019
 https://www.youtube.com/playlist?list=PL9pV_RwZceNg1jtLA2fuE3SNAEApuna0o
 Async Await - NDC Oslo
