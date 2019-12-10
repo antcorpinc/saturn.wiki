@@ -1,3 +1,5 @@
+angular ngbe2019
+https://www.youtube.com/channel/UCnMfZM2S3QgbFvOyet5PMmQ/videos
 Async Await - NDC Oslo
 https://codetraveler.io/ndcoslo-asyncawait/
 ASp.net core rate limiting for IP and client
