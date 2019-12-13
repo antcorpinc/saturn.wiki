@@ -1,3 +1,5 @@
+Collect Payments With Angular, Stripe Checkout, and Firebase
+https://angularfirebase.com/lessons/collect-payments-with-angular-stripe-checkout-and-firebase/
 ConfigureAwait FAQ
 https://devblogs.microsoft.com/dotnet/configureawait-faq/
 Updating an ASP.NET Core 2.2 Web Site to .NET Core 3.1 LTS
