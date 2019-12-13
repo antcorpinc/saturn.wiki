@@ -1,3 +1,5 @@
+ConfigureAwait FAQ
+https://devblogs.microsoft.com/dotnet/configureawait-faq/
 Updating an ASP.NET Core 2.2 Web Site to .NET Core 3.1 LTS
 https://www.hanselman.com/blog/UpdatingAnASPNETCore22WebSiteToNETCore31LTS.aspx
 angular ngbe2019
