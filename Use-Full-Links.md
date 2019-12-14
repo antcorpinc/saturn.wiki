@@ -1,3 +1,5 @@
+Configuring the free TLS/SSL certificates on Azure App Service
+https://dev.to/azure/configuring-the-free-tls-ssl-certificates-on-azure-app-service-j2a?__s=wdgebohyrhv9pxa7bijf
 Collect Payments With Angular, Stripe Checkout, and Firebase
 https://angularfirebase.com/lessons/collect-payments-with-angular-stripe-checkout-and-firebase/
 ConfigureAwait FAQ
