@@ -1,3 +1,5 @@
+How YOU can make your .NET programs more responsive with async/await in .NET Core, C# and VS Code
+https://dev.to/dotnet/how-you-can-make-your-net-programs-faster-with-asynchronous-code-in-net-core-c-and-vs-code-471c
 Configuring the free TLS/SSL certificates on Azure App Service
 https://dev.to/azure/configuring-the-free-tls-ssl-certificates-on-azure-app-service-j2a?__s=wdgebohyrhv9pxa7bijf
 Collect Payments With Angular, Stripe Checkout, and Firebase
