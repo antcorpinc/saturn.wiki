@@ -1,3 +1,5 @@
+Github strong password
+https://help.github.com/en/github/authenticating-to-github/creating-a-strong-password
 Creating Your Own Build/Test with GitHub Actions
 https://www.youtube.com/watch?v=nNw5H31nuU0
 How YOU can make your .NET programs more responsive with async/await in .NET Core, C# and VS Code
