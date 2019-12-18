@@ -1,3 +1,5 @@
+EF Core power tools 
+https://github.com/ErikEJ/EFCorePowerTools
 Big Data AI London 2019
 https://www.youtube.com/channel/UCFbY6n5Ge7PJ98AtnMcD2eA/videos
 Github strong password
