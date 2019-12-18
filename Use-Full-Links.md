@@ -1,3 +1,5 @@
+Big Data AI London 2019
+https://www.youtube.com/channel/UCFbY6n5Ge7PJ98AtnMcD2eA/videos
 Github strong password
 https://help.github.com/en/github/authenticating-to-github/creating-a-strong-password
 Creating Your Own Build/Test with GitHub Actions
