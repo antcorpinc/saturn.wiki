@@ -1,3 +1,5 @@
+A technique for building high-performance databases with EF Core
+https://www.thereformedprogrammer.net/a-technique-for-building-high-performance-databases-with-ef-core/
 EF Core power tools 
 https://github.com/ErikEJ/EFCorePowerTools
 Big Data AI London 2019
