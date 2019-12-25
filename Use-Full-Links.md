@@ -1,3 +1,5 @@
+Memory Leaks in asp.net core
+https://docs.microsoft.com/en-us/aspnet/core/performance/memory?view=aspnetcore-3.1
 Load Balancer in Identity Server 4 with DataProtection
 https://github.com/IdentityServer/IdentityServer4/issues/2205
 A technique for building high-performance databases with EF Core
