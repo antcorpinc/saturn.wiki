@@ -1,3 +1,5 @@
+Angular Material matInput control with thousands separator
+https://medium.com/angular-in-depth/angular-material-matinput-control-with-thousands-separation-ebcbb7b027f4
 Memory Leaks in asp.net core
 https://docs.microsoft.com/en-us/aspnet/core/performance/memory?view=aspnetcore-3.1
 Load Balancer in Identity Server 4 with DataProtection
