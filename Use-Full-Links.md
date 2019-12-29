@@ -1,3 +1,5 @@
+creating free svg icons
+https://vectr.com/
 Angular Material matInput control with thousands separator
 https://medium.com/angular-in-depth/angular-material-matinput-control-with-thousands-separation-ebcbb7b027f4
 Memory Leaks in asp.net core
