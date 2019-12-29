@@ -1,3 +1,5 @@
+Log Requests and Responses in ASP.NET Core 3
+https://elanderson.net/2019/12/log-requests-and-responses-in-asp-net-core-3/
 Synchronize multiple SQL Databases with EntityFramework and Linq
 https://www.jamoin.de/synchronize-multiple-sql-databases-with-entityframework-and-linq/
 creating free svg icons
