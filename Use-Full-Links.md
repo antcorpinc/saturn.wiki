@@ -1,3 +1,5 @@
+Reducing log verbosity with Serilog RequestLogging
+https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-reducing-log-verbosity/
 SqlConnection.ConnectionString Property
 https://docs.microsoft.com/en-us/dotnet/api/system.data.sqlclient.sqlconnection.connectionstring?view=netframework-4.8&viewFallbackFrom=netcore-3.1
 Log Requests and Responses in ASP.NET Core 3
