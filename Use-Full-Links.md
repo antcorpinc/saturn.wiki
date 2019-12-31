@@ -1,3 +1,5 @@
+SqlConnection.ConnectionString Property
+https://docs.microsoft.com/en-us/dotnet/api/system.data.sqlclient.sqlconnection.connectionstring?view=netframework-4.8&viewFallbackFrom=netcore-3.1
 Log Requests and Responses in ASP.NET Core 3
 https://elanderson.net/2019/12/log-requests-and-responses-in-asp-net-core-3/
 Synchronize multiple SQL Databases with EntityFramework and Linq
