@@ -1,3 +1,5 @@
+Runtime environment configuration with Angular
+https://labs.thisdot.co/blog/runtime-environment-configuration-with-angular
 Reducing log verbosity with Serilog RequestLogging
 https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-reducing-log-verbosity/
 SqlConnection.ConnectionString Property
