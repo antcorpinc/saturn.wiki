@@ -1,3 +1,6 @@
+Publishing Local Nuget Packages
+https://help.github.com/en/github/managing-packages-with-github-packages/configuring-dotnet-cli-for-use-with-github-packages
+https://docs.microsoft.com/en-us/nuget/hosting-packages/overview 
 Runtime environment configuration with Angular
 https://labs.thisdot.co/blog/runtime-environment-configuration-with-angular
 Reducing log verbosity with Serilog RequestLogging
