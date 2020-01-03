@@ -1,4 +1,5 @@
 Publishing Local Nuget Packages
+https://docs.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-visual-studio?tabs=netcore-cli
 https://help.github.com/en/github/managing-packages-with-github-packages/configuring-dotnet-cli-for-use-with-github-packages
 https://docs.microsoft.com/en-us/nuget/hosting-packages/overview 
 Runtime environment configuration with Angular
