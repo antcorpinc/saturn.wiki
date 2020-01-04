@@ -1,3 +1,12 @@
+Microservices in .net core
+https://app.pluralsight.com/player?course=devintersection-azureai-session-28&author=microsoft-azureai&name=3d5eb546-0422-4170-89ee-71cc1df76124&clip=0&mode=live
+Code for the above
+https://github.com/paulyuk/BlazingMicroPizzas
+Other references for the above
+https://dotnet.microsoft.com/learn/aspnet/microservices-architecture
+https://12factor.net/
+https://github.com/cncf/trailmap
+
 Publishing Local Nuget Packages
 https://docs.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-visual-studio?tabs=netcore-cli
 https://help.github.com/en/github/managing-packages-with-github-packages/configuring-dotnet-cli-for-use-with-github-packages
