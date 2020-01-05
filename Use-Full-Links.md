@@ -2,6 +2,7 @@ Data Access Migration Toolkit used to migrate from Sql in premise to Azure Sql
 https://marketplace.visualstudio.com/items?itemName=ms-databasemigration.data-access-migration-toolkit
 Microservices in .net core
 https://app.pluralsight.com/player?course=devintersection-azureai-session-28&author=microsoft-azureai&name=3d5eb546-0422-4170-89ee-71cc1df76124&clip=0&mode=live
+code -https://github.com/dotnet-architecture/eShopOnContainers
 Code for the above
 https://github.com/paulyuk/BlazingMicroPizzas
 Other references for the above
