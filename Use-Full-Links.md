@@ -1,3 +1,10 @@
+Browser Back Button event capture in angular
+@HostListener('window:popstate', ['$event'])
+  onPopstate(event) {
+    alert('pop State - Component');
+    console.log(event);
+    console.log(JSON.stringify(event.state));
+  }
 Data Access Migration Toolkit used to migrate from Sql in premise to Azure Sql
 https://marketplace.visualstudio.com/items?itemName=ms-databasemigration.data-access-migration-toolkit
 Microservices in .net core
