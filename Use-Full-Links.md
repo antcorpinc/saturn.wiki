@@ -1,3 +1,7 @@
+Git Clone in Visual Code
+Open the Code terminal . Go to the folder where you want the code to be cloned 
+Ex. c\github\ronithomas1 and then execute the git clone command as below sample
+https://stackoverflow.com/questions/33263491/how-do-i-connect-to-my-existing-git-repo-using-visual-studio-code
 Browser Back Button event capture in angular
 @HostListener('window:popstate', ['$event'])
   onPopstate(event) {
