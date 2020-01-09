@@ -1,3 +1,7 @@
+My Desktop Setup
+https://www.centinosystems.com/blog/community/my-desktop-setup/
+Angular animations
+https://medium.com/ngconf/animating-angular-route-transitions-ef02b871cc30
 Git Clone in Visual Code
 Open the Code terminal . Go to the folder where you want the code to be cloned 
 Ex. c\github\ronithomas1 and then execute the git clone command as below sample
