@@ -1,3 +1,5 @@
+Building Microservices with gRPC and .NET
+https://www.youtube.com/watch?v=4anDV0zBIZw
 EF Core 3.1 breaks left join with no navigation property
 https://blog.johnnyreilly.com/2020/01/ef-core-31-breaks-left-join-with-no-navigation-property.html
 My Desktop Setup
