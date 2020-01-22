@@ -1,3 +1,5 @@
+Excluding health check endpoints from Serilog request logging
+https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-excluding-health-check-endpoints-from-serilog-request-logging/
 Color picking
 https://material.io/design/color/the-color-system.html#tools-for-picking-colors
 Publishing to Nuget Library
