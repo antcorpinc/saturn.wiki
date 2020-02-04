@@ -1,3 +1,6 @@
+
+Clean Architecture with ASP.NET Core 3.0 - Jason Taylor - NDC Sydney 2019
+https://www.youtube.com/watch?v=5OtUm1BLmG0&t=1966s
 Angular and CSS Grid: Get ready to fall in love | Bill Odom
 https://www.youtube.com/watch?v=lh6n0JxXD_g
 Excluding health check endpoints from Serilog request logging
