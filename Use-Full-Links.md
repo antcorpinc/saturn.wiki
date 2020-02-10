@@ -1,4 +1,5 @@
-
+Practical Asp.Net Core samples
+https://www.hanselman.com/blog/HundredsOfPracticalASPNETCoreSamplesToLearnTheFundamentals.aspx
 Clean Architecture with ASP.NET Core 3.0 - Jason Taylor - NDC Sydney 2019
 https://www.youtube.com/watch?v=5OtUm1BLmG0&t=1966s
 https://jasontaylor.dev/
