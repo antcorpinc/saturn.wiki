@@ -1,3 +1,5 @@
+CREATE CERTIFICATES FOR IDENTITYSERVER4 SIGNING USING .NET CORE
+https://damienbod.com/2020/02/10/create-certificates-for-identityserver4-signing-using-net-core/
 Practical Asp.Net Core samples
 https://www.hanselman.com/blog/HundredsOfPracticalASPNETCoreSamplesToLearnTheFundamentals.aspx
 Clean Architecture with ASP.NET Core 3.0 - Jason Taylor - NDC Sydney 2019
