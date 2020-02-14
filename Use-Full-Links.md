@@ -1,3 +1,5 @@
+Angular 9 improvements
+https://auth0.com/blog/angular-9-whats-new/#L7---The-Legendary-Journey-of-Entry-Components
 CREATE CERTIFICATES FOR IDENTITYSERVER4 SIGNING USING .NET CORE
 https://damienbod.com/2020/02/10/create-certificates-for-identityserver4-signing-using-net-core/
 Practical Asp.Net Core samples
