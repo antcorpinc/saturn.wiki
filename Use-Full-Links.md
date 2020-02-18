@@ -1,3 +1,5 @@
+Lazy loading modules by angular  cli
+https://angular.io/guide/lazy-loading-ngmodules
 Angular 9 improvements
 https://auth0.com/blog/angular-9-whats-new/#L7---The-Legendary-Journey-of-Entry-Components
 CREATE CERTIFICATES FOR IDENTITYSERVER4 SIGNING USING .NET CORE
