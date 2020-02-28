@@ -1,5 +1,6 @@
 Angular scaleability
 https://github.com/duluca/lemon-mart
+https://www.youtube.com/watch?v=j5NQ19DGBxM
 Lazy loading modules by angular  cli
 https://angular.io/guide/lazy-loading-ngmodules
 Angular 9 improvements
