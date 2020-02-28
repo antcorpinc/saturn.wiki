@@ -16,6 +16,7 @@ Angular and CSS Grid: Get ready to fall in love | Bill Odom
 https://www.youtube.com/watch?v=lh6n0JxXD_g
 and the code is at
 https://github.com/wnodom/css-grid-playground
+https://github.com/wnodom/spacewalk
 Excluding health check endpoints from Serilog request logging
 https://andrewlock.net/using-serilog-aspnetcore-in-asp-net-core-3-excluding-health-check-endpoints-from-serilog-request-logging/
 Color picking
