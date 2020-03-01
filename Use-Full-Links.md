@@ -1,4 +1,6 @@
-angular performance 
+angular performance
+https://www.youtube.com/watch?v=Tlmx1PbP8Qw
+angular tips
 https://www.youtube.com/watch?v=2ZFgcTOcnUg
 Angular scaleability
 https://github.com/duluca/lemon-mart
