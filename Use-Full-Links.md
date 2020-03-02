@@ -1,3 +1,6 @@
+angular route changes to scroll to the top
+RouterModule.forRoot(routes, {scrollPositionRestoration:'enabled'})
+https://angular.io/api/router/ExtraOptions#scrollPositionRestoration
 angular performance
 https://www.youtube.com/watch?v=Tlmx1PbP8Qw
 angular tips
