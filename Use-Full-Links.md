@@ -1,3 +1,5 @@
+Avoiding Microservice Megadisasters - Jimmy Bogard
+https://www.youtube.com/watch?v=gfh-VCTwMw8&feature=youtu.be
 angular route changes to scroll to the top
 RouterModule.forRoot(routes, {scrollPositionRestoration:'enabled'})
 https://angular.io/api/router/ExtraOptions#scrollPositionRestoration
