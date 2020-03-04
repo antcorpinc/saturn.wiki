@@ -1,3 +1,6 @@
+Upcoming SameSite Cookie Changes in ASP.NET and ASP.NET Core - issues with chrome 80 and above
+https://devblogs.microsoft.com/aspnet/upcoming-samesite-cookie-changes-in-asp-net-and-asp-net-core/
+https://www.thinktecture.com/en/identity/samesite/prepare-your-identityserver/
 Creating a custom ErrorHandlerMiddleware function
 https://andrewlock.net/creating-a-custom-error-handler-middleware-function/
 Avoiding Microservice Megadisasters - Jimmy Bogard
