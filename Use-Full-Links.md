@@ -1,3 +1,5 @@
+Creating a custom ErrorHandlerMiddleware function
+https://andrewlock.net/creating-a-custom-error-handler-middleware-function/
 Avoiding Microservice Megadisasters - Jimmy Bogard
 https://www.youtube.com/watch?v=gfh-VCTwMw8&feature=youtu.be
 angular route changes to scroll to the top
