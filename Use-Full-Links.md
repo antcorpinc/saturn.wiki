@@ -1,4 +1,5 @@
 Upcoming SameSite Cookie Changes in ASP.NET and ASP.NET Core - issues with chrome 80 and above
+Also note all sites needs to run on https
 https://devblogs.microsoft.com/aspnet/upcoming-samesite-cookie-changes-in-asp-net-and-asp-net-core/
 https://www.thinktecture.com/en/identity/samesite/prepare-your-identityserver/
 Creating a custom ErrorHandlerMiddleware function
