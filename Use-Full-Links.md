@@ -1,7 +1,7 @@
 Show/Hide elements in angular
 https://stackoverflow.com/questions/45281776/visibilityhidden-in-angular-2/45286163
 Displaying Template Data in UI
-Use the pre tag
+Use the **pre **tag
 https://www.w3schools.com/tags/tag_pre.asp . 
 Upcoming SameSite Cookie Changes in ASP.NET and ASP.NET Core - issues with chrome 80 and above
 Also note all sites needs to run on https
