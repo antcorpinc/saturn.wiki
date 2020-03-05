@@ -1,9 +1,10 @@
 Show/Hide elements in angular
 https://stackoverflow.com/questions/45281776/visibilityhidden-in-angular-2/45286163
 Displaying Template Data in UI
-Use the <pre> tag. Sample below
+Use the <pre> tag.Ex
 <mat-tree-node *matTreeNodeDef="let node" matTreeNodePadding>
-         <!-- <pre> {{node | json}}</pre> -->
+  <pre> {{node | json}}
+https://www.w3schools.com/tags/tag_pre.asp . 
 Upcoming SameSite Cookie Changes in ASP.NET and ASP.NET Core - issues with chrome 80 and above
 Also note all sites needs to run on https
 https://devblogs.microsoft.com/aspnet/upcoming-samesite-cookie-changes-in-asp-net-and-asp-net-core/
