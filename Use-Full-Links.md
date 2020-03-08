@@ -1,3 +1,5 @@
+Angular interview questions
+https://medium.com/@sourabhhsethii/angular-interview-questions-6df8ab17f357
 Show/Hide elements in angular
 https://stackoverflow.com/questions/45281776/visibilityhidden-in-angular-2/45286163
 Displaying Template Data in UI
