@@ -1,5 +1,30 @@
 images with mat select
 https://stackoverflow.com/questions/49365847/angular-material-put-image-on-selected-value-of-mat-select
+Also some samples - PS Ref Ajden Towfeek angular material
+ <mat-form-field>
+      <mat-select placeholder="Avatar" [(ngModel)]="user.avatar">
+        <mat-select-trigger>
+          <mat-icon svgIcon="{{user.avatar}}"></mat-icon> {{ user.avatar }}
+        </mat-select-trigger>
+        <mat-option *ngFor="let avatar of avatars" [value]="avatar">
+          <mat-icon svgIcon="{{avatar}}"></mat-icon> {{ avatar }}
+        </mat-option>
+      </mat-select>
+    </mat-form-field>
+// Replace the ngModel with FormControlName with initial selected value
+Similarly another sample
+<mat-form-field>
+  <mat-label>Favorite food</mat-label>
+  <mat-select  [(value)]="selectedFood">
+     <mat-select-trigger>
+         <mat-icon>add</mat-icon>  {{selectedFood}}
+        </mat-select-trigger>
+    <mat-option *ngFor="let food of foods" [value]="food.value">
+      <mat-icon>add</mat-icon>{{food.viewValue}}
+    </mat-option>
+  </mat-select>
+</mat-form-field>
+
 Angular interview questions
 https://medium.com/@sourabhhsethii/angular-interview-questions-6df8ab17f357
 Show/Hide elements in angular
