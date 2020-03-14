@@ -1,3 +1,5 @@
+Json in Entity Framework and Sql
+https://github.com/microsoft/sql-server-samples/blob/master/samples/features/json/Entity-Framework/sql-scripts/setup.sql
 Css ***
 https://pod.link/thecsspodcast
 images with mat select
