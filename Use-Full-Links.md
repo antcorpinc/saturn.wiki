@@ -1,3 +1,5 @@
+angular forms
+https://medium.com/@tomastrajan/angular-reactive-sub-forms-type-safe-without-duplication-dbd24225e1e8
 Json in Entity Framework and Sql
 https://github.com/microsoft/sql-server-samples/blob/master/samples/features/json/Entity-Framework/sql-scripts/setup.sql
 https://github.com/microsoft/sql-server-samples/blob/master/samples/features/json/Entity-Framework/Models/Models.cs
