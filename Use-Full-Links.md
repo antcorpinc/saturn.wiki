@@ -1,3 +1,5 @@
+Identity specification set to false - Used when you want to turn off identity for integer columns
+https://stackoverflow.com/questions/14829911/identity-specification-set-to-false
 angular forms
 https://medium.com/@tomastrajan/angular-reactive-sub-forms-type-safe-without-duplication-dbd24225e1e8
 Json in Entity Framework and Sql
