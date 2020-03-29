@@ -1,3 +1,7 @@
+Html To pdf generator in .net core
+https://odetocode.com/blogs/scott/archive/2018/02/14/pdf-generation-in-azure-functions-v2.aspx
+https://github.com/rdvojmoc/DinkToPdf
+https://fizzylogic.nl/2017/08/03/how-to-generate-pdf-documents-in-asp-net-core/
 Identity specification set to false - Used when you want to turn off identity for integer columns
 https://stackoverflow.com/questions/14829911/identity-specification-set-to-false
 angular forms
