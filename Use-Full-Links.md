@@ -1,4 +1,5 @@
 Html To pdf generator in .net core
+The below by scott allen uses azure functions sample
 https://odetocode.com/blogs/scott/archive/2018/02/14/pdf-generation-in-azure-functions-v2.aspx
 https://github.com/rdvojmoc/DinkToPdf
 https://fizzylogic.nl/2017/08/03/how-to-generate-pdf-documents-in-asp-net-core/
