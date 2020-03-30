@@ -8,7 +8,7 @@ The above community free version will print upto 5 pages max.
 Sample - It can also send back bytes but the below sample is saving to file on disk
  HtmlToPdf converter = new HtmlToPdf();
        //     PdfDocument doc = converter.ConvertHtmlString("<h1>Roni<h1>");
-       //     doc.Save(@"C:\Test\html\html.pdf");
+       //    <!-- doc.Save(@"C:\Test\html\html.pdf"); -->
        //     doc.Close();
 Identity specification set to false - Used when you want to turn off identity for integer columns
 https://stackoverflow.com/questions/14829911/identity-specification-set-to-false
