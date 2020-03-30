@@ -3,6 +3,13 @@ The below by scott allen uses azure functions sample
 https://odetocode.com/blogs/scott/archive/2018/02/14/pdf-generation-in-azure-functions-v2.aspx
 https://github.com/rdvojmoc/DinkToPdf
 https://fizzylogic.nl/2017/08/03/how-to-generate-pdf-documents-in-asp-net-core/
+Also can use the library Select.HtmlToPdf.NetCore
+The above community free version will print upto 5 pages max.
+Sample - It can also send back bytes but the below sample is saving to file on disk
+ HtmlToPdf converter = new HtmlToPdf();
+            PdfDocument doc = converter.ConvertHtmlString("<h1>Roni<h1>");
+            doc.Save(@"C:\Test\html\html.pdf");
+            doc.Close();
 Identity specification set to false - Used when you want to turn off identity for integer columns
 https://stackoverflow.com/questions/14829911/identity-specification-set-to-false
 angular forms
