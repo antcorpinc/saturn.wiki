@@ -1,3 +1,5 @@
+Azure Sql Tutorial
+https://docs.microsoft.com/en-in/learn/modules/provision-azure-sql-db/3-create-your-database
 Html To pdf generator in .net core
 The below by scott allen uses azure functions sample
 https://odetocode.com/blogs/scott/archive/2018/02/14/pdf-generation-in-azure-functions-v2.aspx
