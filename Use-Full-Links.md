@@ -1,3 +1,5 @@
+5 ways to set the URLs for an ASP.NET Core app
+https://andrewlock.net/5-ways-to-set-the-urls-for-an-aspnetcore-app/
 Check Certificate Expiry Date in .NET Core
 https://www.stevefenton.co.uk/2020/04/check-certificate-expiry-date-in-net-core/?utm_source=twitter&utm_medium=feed&utm_campaign=blog
 Azure Sql Tutorial
