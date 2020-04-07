@@ -1,3 +1,6 @@
+How to pass list of values as Sql Param with FromSql in Entity framework core
+https://stackoverflow.com/questions/61076208/how-to-pass-list-of-values-as-sql-param-with-fromsql-in-entity-framework-core
+
 5 ways to set the URLs for an ASP.NET Core app
 https://andrewlock.net/5-ways-to-set-the-urls-for-an-aspnetcore-app/
 Check Certificate Expiry Date in .NET Core
