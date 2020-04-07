@@ -1,3 +1,5 @@
+Check Certificate Expiry Date in .NET Core
+https://www.stevefenton.co.uk/2020/04/check-certificate-expiry-date-in-net-core/?utm_source=twitter&utm_medium=feed&utm_campaign=blog
 Azure Sql Tutorial
 https://docs.microsoft.com/en-in/learn/modules/provision-azure-sql-db/3-create-your-database
 Html To pdf generator in .net core
