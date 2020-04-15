@@ -1,3 +1,5 @@
+Adding alternate angular theme
+https://medium.com/wineofbits/how-to-change-angular-material-theme-in-just-5-minutes-d8719d1f026
 BBC graphs and charts color reference
 https://bbc.github.io/rcookbook/#how_to_create_bbc_style_graphics
 How to pass list of values as Sql Param with FromSql in Entity framework core
