@@ -1,3 +1,5 @@
+BBC graphs and charts color reference
+https://bbc.github.io/rcookbook/#how_to_create_bbc_style_graphics
 How to pass list of values as Sql Param with FromSql in Entity framework core
 https://stackoverflow.com/questions/61076208/how-to-pass-list-of-values-as-sql-param-with-fromsql-in-entity-framework-core
 
