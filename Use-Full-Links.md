@@ -1,3 +1,5 @@
+Change tracker in Entity Framework
+https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Core-Part-2
 Adding alternate angular theme
 https://medium.com/wineofbits/how-to-change-angular-material-theme-in-just-5-minutes-d8719d1f026
 BBC graphs and charts color reference
