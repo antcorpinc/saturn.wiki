@@ -1,3 +1,5 @@
+SEO best practices and requirements for modern sites 
+https://www.youtube.com/watch?v=JlP5rBynK3E
 Change tracker in Entity Framework
 https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Core-Part-2
 Adding alternate angular theme
