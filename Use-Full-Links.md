@@ -1,5 +1,7 @@
 SEO best practices and requirements for modern sites 
 https://www.youtube.com/watch?v=JlP5rBynK3E
+https://www.youtube.com/watch?v=oXt-d2qG2po
+https://blog.nrwl.io/be-one-with-the-crawler-pt-1-40734d95d4af
 Change tracker in Entity Framework
 https://channel9.msdn.com/Shows/Visual-Studio-Toolbox/Entity-Framework-Core-Part-2
 Adding alternate angular theme
