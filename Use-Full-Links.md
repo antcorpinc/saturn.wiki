@@ -1,3 +1,5 @@
+BOts and .net core
+https://channel9.msdn.com/Shows/On-NET/BBQ-Bots-and-NET-Core?WT.mc_id=channel9-twitter-cda
 SEO best practices and requirements for modern sites 
 https://www.youtube.com/watch?v=JlP5rBynK3E
 https://www.youtube.com/watch?v=oXt-d2qG2po
