@@ -1,3 +1,5 @@
+Angular 2020
+https://damienbod.com/2020/05/13/getting-started-with-angular-development-2020/
 BOts and .net core
 https://channel9.msdn.com/Shows/On-NET/BBQ-Bots-and-NET-Core?WT.mc_id=channel9-twitter-cda
 SEO best practices and requirements for modern sites 
