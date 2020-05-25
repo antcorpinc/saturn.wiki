@@ -1,3 +1,5 @@
+Serilog to Aws Elastic Search
+https://medium.com/emrekizildas/centralized-logging-in-net-core-using-aws-elasticsearch-service-fe3de843085e
 Angular 2020
 https://damienbod.com/2020/05/13/getting-started-with-angular-development-2020/
 BOts and .net core
