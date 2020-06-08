@@ -1,3 +1,5 @@
+Serilog to kenesis 
+https://github.com/serilog/serilog-sinks-amazonkinesis/blob/master/sample/AmazonKinesisSample/Program.cs
 Angular useful links - DAn Wahlin
 https://flipboard.com/@dwahlin/the-angular-magazine-f66o0fd8z?from=share
 Serilog to Aws Elastic Search
