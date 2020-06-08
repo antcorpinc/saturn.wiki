@@ -1,3 +1,5 @@
+Angular useful links - DAn Wahlin
+https://flipboard.com/@dwahlin/the-angular-magazine-f66o0fd8z?from=share
 Serilog to Aws Elastic Search
 https://medium.com/emrekizildas/centralized-logging-in-net-core-using-aws-elasticsearch-service-fe3de843085e
 Angular 2020
