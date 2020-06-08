@@ -1,3 +1,5 @@
+image library in .net 
+https://www.nuget.org/packages/SixLabors.ImageSharp/1.0.0-rc0002
 Serilog to kenesis 
 https://github.com/serilog/serilog-sinks-amazonkinesis/blob/master/sample/AmazonKinesisSample/Program.cs
 Angular useful links - DAn Wahlin
