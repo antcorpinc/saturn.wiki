@@ -1,3 +1,6 @@
+118n
+Angular Vienna, I18N and translations using Angular's dependency injection, January 2020
+https://www.youtube.com/watch?v=2pntJ0yzV1Y
 image library in .net 
 https://www.nuget.org/packages/SixLabors.ImageSharp/1.0.0-rc0002
 Serilog to kenesis 
