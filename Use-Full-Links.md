@@ -1,3 +1,5 @@
+Azure static web apps - John Papa
+https://johnpapa.net/static-web-apps-first-look/
 118n
 Angular Vienna, I18N and translations using Angular's dependency injection, January 2020
 https://www.youtube.com/watch?v=2pntJ0yzV1Y
