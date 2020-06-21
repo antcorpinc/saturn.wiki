@@ -1,5 +1,7 @@
 Jet Brains .Net courses
 https://pages.jetbrains.com/dotnet-days-2020/twitter
+.Net core with aws workshop
+https://dotnet-app-modernization.workshop.aws/
 Building a Video Chat App with ASP.NET Core 3.1, Angular 9, and Twilio
 https://www.twilio.com/blog/video-chat-app-asp-net-core-3-1-angular-9-twilio
 Azure static web apps - John Papa
