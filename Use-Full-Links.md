@@ -1,3 +1,5 @@
+angular internationalization
+https://phrase.com/blog/posts/angular-9-tutorial-on-i18n/
 Jet Brains .Net courses
 https://pages.jetbrains.com/dotnet-days-2020/twitter
 .Net core with aws workshop
