@@ -1,3 +1,6 @@
+Performance in Angular Apps
+https://www.youtube.com/watch?time_continue=6&v=xT6vKn7ePhc&feature=emb_logo
+
 angular internationalization
 https://phrase.com/blog/posts/angular-9-tutorial-on-i18n/
 Jet Brains .Net courses
