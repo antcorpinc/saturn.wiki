@@ -1,3 +1,9 @@
+Using serilog in lambda function
+https://www.youtube.com/watch?v=UfPGdYbtDTg&t=1278s 
+time 22:50
+In console 
+http://johnlabtest.blogspot.com/2019/03/net-core-console-app-using-serilog-to.html
+
 Performance in Angular Apps
 https://www.youtube.com/watch?time_continue=6&v=xT6vKn7ePhc&feature=emb_logo
 
