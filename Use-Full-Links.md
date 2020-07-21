@@ -1,3 +1,5 @@
+TypeScript tutorial
+https://fettblog.eu/advanced-typescript-guide/
 Using serilog in lambda function
 https://www.youtube.com/watch?v=UfPGdYbtDTg&t=1278s 
 time 22:50
