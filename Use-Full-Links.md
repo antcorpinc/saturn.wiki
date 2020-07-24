@@ -1,3 +1,5 @@
+How to get the RGB in hex of an image
+https://imagecolorpicker.com/en/
 TypeScript tutorial
 https://fettblog.eu/advanced-typescript-guide/
 Using serilog in lambda function
