@@ -1,5 +1,8 @@
 How to get the RGB in hex of an image
 https://imagecolorpicker.com/en/
+Generating material palette for colors 
+https://blog.bogdancarpean.com/create-custom-color-theme-on-angular-material/
+http://mcg.mbitson.com/#!?mcgpalette0=%233f51b5
 TypeScript tutorial
 https://fettblog.eu/advanced-typescript-guide/
 Using serilog in lambda function
