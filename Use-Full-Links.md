@@ -1,3 +1,8 @@
+  "AWS": {
+    "AccessKey": "AKIAQO77DBKCDAJT4XAH", // Info: Add your aws access Key
+    "SecretKey": "4elLH5E2MrO4fNhnf/2LDUHM4Zm9bdK2yLpoZtv6", // Add your aws secret key
+    "IamUser": "rthomas" // Add your iam user
+  }
 How to get the RGB in hex of an image
 https://imagecolorpicker.com/en/
 Generating material palette for colors 
