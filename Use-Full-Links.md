@@ -1,4 +1,163 @@
-  
+  using Amazon.KinesisFirehose;
+using Cosmos.Logging.Service.Formatters;
+using Microsoft.AspNetCore.Http;
+using Microsoft.Extensions.Configuration;
+using Serilog;
+using Serilog.Core;
+using Serilog.Enrichers.AspnetcoreHttpcontext;
+using Serilog.Events;
+using Serilog.Filters;
+using Serilog.Formatting.Json;
+using Serilog.Sinks.Amazon.Kinesis.Common;
+using Serilog.Sinks.Amazon.Kinesis.Firehose;
+using System;
+using System.Collections.Generic;
+using System.Reflection;
+using System.Text;
+
+namespace Cosmos.Logging.Service
+{
+    public static class SerilogHelper
+    {
+        public static void WithConfiguration(this LoggerConfiguration loggerConfig,
+        string applicationName, IConfiguration config, IServiceProvider provider = null)
+        {
+            try
+            {
+                var name = Assembly.GetEntryAssembly()?.GetName();
+                var fireHoseclient = new AmazonKinesisFirehoseClient();
+                EnrichWithAspNetContext(loggerConfig, provider)
+                    .Enrich.FromLogContext()
+                    .Enrich.WithMachineName()
+                    .Enrich.WithProperty("Assembly", $"{name?.Name}")
+                    .Enrich.WithProperty("Version", $"{name?.Version}")
+                    .Enrich.WithProperty("Service", applicationName)
+                    .ReadFrom.Configuration(config)
+                    // Info: Configure File Sink
+                    .ConfigureIf(EnableSink(config["Logging:EnableFileSink"]), writeTo => writeTo.Logger((lc) =>
+                                    ApplyExcludeFilters(lc, config)
+                                    .WriteTo.File(new JsonFormatter(),
+                                    $@"./logs/{applicationName}.json")))
+
+                    .ConfigureIf(EnableSink(config["Logging:EnableFileSink"]), writeTo => writeTo.Logger((lc) =>
+                                     ApplyFiltersWithLogLevels(lc, config)
+                                    .WriteTo.File(new JsonFormatter(),
+                                    $@"./logs/{applicationName}_.json", shared: true)))
+                    // ~ Info: Configure File Sink
+                    // Info: Configure Console Sink
+                    .ConfigureIf(EnableSink(config["Logging:EnableConsoleSink"]), writeTo => writeTo.Logger((lc) =>
+                                    ApplyExcludeFilters(lc, config)
+                                    .WriteTo.Console(new JsonFormatter())))
+                    .ConfigureIf(EnableSink(config["Logging:EnableConsoleSink"]), writeTo => writeTo.Logger((lc) =>
+                                     ApplyFiltersWithLogLevels(lc, config)
+                                    .WriteTo.Console(new JsonFormatter())))
+                     // ~ Info: Configure Console Sink
+                     // Info: Configure Kinesis Sink
+                     .ConfigureIf(EnableSink(config["Logging:EnableKinesisSink"]), writeTo => writeTo.Logger((lc) =>
+                             ApplyExcludeFilters(lc, config)
+                             .WriteTo.AmazonKinesisFirehose(
+                                kinesisFirehoseClient: fireHoseclient,
+                                streamName: config["Logging:CosmosAppLogsKinesisStream"],
+                                period: TimeSpan.FromSeconds(2),
+                                onLogSendError: OnLogSendError,
+                                customFormatter: new CustomElasticsearchJsonFormatter(inlineFields: true, renderMessageTemplate: false)
+                            )))
+                     .ConfigureIf(EnableSink(config["Logging:EnableKinesisSink"]), writeTo => writeTo.Logger((lc) =>
+                             ApplyFiltersWithLogLevels(lc, config)
+                             .WriteTo.AmazonKinesisFirehose(
+                            kinesisFirehoseClient: fireHoseclient,
+                           streamName: config["Logging:CosmosAppLogsKinesisStream"],
+                           period: TimeSpan.FromSeconds(2),
+                           onLogSendError: OnLogSendError,
+                           customFormatter: new CustomElasticsearchJsonFormatter(inlineFields: true, renderMessageTemplate: false)
+                            )));
+                // ~ Info: Configure Kinesis Sink
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Exception: Could Not Log due to : {0}", ex.Message);
+            }
+        }
+        private static LoggerConfiguration EnrichWithAspNetContext(LoggerConfiguration loggerConfig,
+            IServiceProvider provider)
+        {
+            if (provider == null)
+            {
+                return loggerConfig;
+            }
+            else
+            {
+                return loggerConfig.Enrich.WithAspnetcoreHttpcontext(provider, GetContextInfo);
+            }
+        }
+        private static bool EnableSink(string enableSink)
+        {
+            bool result = false;
+            if (!String.IsNullOrEmpty(enableSink))
+            {
+                if (enableSink.Equals("true", StringComparison.OrdinalIgnoreCase))
+                {
+                    result = true;
+                }
+            }
+            return result;
+        }
+        private static ContextInformation GetContextInfo(IHttpContextAccessor arg)
+        {
+            var ctx = arg.HttpContext;
+            if (ctx == null) return null;
+            var xid = ctx.Request?.Headers["X-Amzn-Trace-Id"];
+
+            if (String.IsNullOrEmpty(xid)) return null;
+            var traceInfo = ParseXRayTraceId(xid);
+            var ctxInfo = new ContextInformation()
+            {
+                XRayTraceId = traceInfo
+            };
+            return ctxInfo;
+        }
+        private static LoggerConfiguration ApplyFiltersWithLogLevels(LoggerConfiguration lc, IConfiguration config)
+        {
+            var key = config["Logging:FilterByOnly:Key"]; // Must be part of logEntry
+            var value = config["Logging:FilterByOnly:Value"];
+            var logMinimumLevel = config["Logging:FilterByOnly:MinimumLevel"];
+            LogEventLevel logLevel;
+            if (Enum.TryParse(logMinimumLevel, out logLevel) && !String.IsNullOrEmpty(key) && !String.IsNullOrEmpty(value) && !String.IsNullOrEmpty(logMinimumLevel))
+            {                
+                return lc.MinimumLevel.ControlledBy(new LoggingLevelSwitch(logLevel)).Filter.ByIncludingOnly(Matching.WithProperty<string>(key, k => k == value));
+            }
+            else
+                return lc;
+        }
+        private static LoggerConfiguration ApplyExcludeFilters(LoggerConfiguration lc, IConfiguration config)
+        {
+            var key = config["Logging:FilterByOnly:Key"]; // Must be part of logEntry
+            var value = config["Logging:FilterByOnly:Value"];
+            if (!String.IsNullOrEmpty(key) && !String.IsNullOrEmpty(value))
+            {
+                return lc.Filter.ByExcluding(Matching.WithProperty<string>(key, k => k == value));
+            }
+            else
+                return lc;
+        }
+        private static void OnLogSendError(object sender, LogSendErrorEventArgs logSendErrorEventArgs)
+        {
+            Console.WriteLine("Error: {0}", logSendErrorEventArgs.Message);
+        }
+        private static string ParseXRayTraceId(string XrayTrace)
+        {
+            string xRaytraceId = String.Empty;
+            string[] stringArray = XrayTrace.Split(';');
+            if (stringArray.Length > 0)
+            {
+                xRaytraceId = stringArray[0].Split('=')[1];
+            }
+            return xRaytraceId;
+        }
+    }
+}
+
+
 How to get the RGB in hex of an image
 https://imagecolorpicker.com/en/
 Generating material palette for colors 
