@@ -1,3 +1,16 @@
+   private static LoggerConfiguration AddEnrichers(LoggerConfiguration loggerConfig, IServiceProvider provider, string applicationName)
+        {
+            var env = Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT");
+            var name = Assembly.GetEntryAssembly()?.GetName();
+            return provider == null ? loggerConfig : loggerConfig.Enrich.WithAspnetcoreHttpcontext(provider, GetContextInfo)
+                .Enrich.FromLogContext()
+                .Enrich.WithMachineName()
+                .Enrich.WithProperty("Environment", env)
+                .Enrich.WithProperty("Assembly", $"{name?.Name}")
+                .Enrich.WithProperty("Version", $"{name?.Version}")
+                .Enrich.WithProperty("Service", applicationName);
+
+        }
 Messaging /Inbox/Read notification Etc
 https://getstream.io
 
