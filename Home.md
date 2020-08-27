@@ -1,4 +1,19 @@
- 
+  private static  AssumeRoleAWSCredentials  AssumeRoleToLoggingSAndboxAccount()
+        {
+            using (var stsClient = new AmazonSecurityTokenServiceClient())
+            {
+                // with this call we get temporary credentials for the IAM account
+                // var getSessionTokenResponse =  await Task.Run(async () => await stsClient.GetSessionTokenAsync());
+                var getSessionTokenResponse =  Task.Run(async () => await stsClient.GetSessionTokenAsync()).Result;
+                var assumeRoleCredentials = new AssumeRoleAWSCredentials(
+                    getSessionTokenResponse.Credentials, // = credentials in IAM account
+                                                         //creds,
+                    $"arn:aws:iam::397306551733:role/DCSTeamCybage-Administrator", // = role you want to assume
+                    "test-session");
+                return assumeRoleCredentials;
+
+            }
+        }
 Messaging /Inbox/Read notification Etc
 https://getstream.io
 
