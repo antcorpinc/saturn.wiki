@@ -1,3 +1,5 @@
+NUllable Reference Types in C#
+https://www.youtube.com/watch?v=NDweaZZZcbc&feature=youtu.be
 .Net to .Net core porting assistant
 https://aws.amazon.com/blogs/opensource/open-sourcing-the-porting-assistant-for-net/
 Lambda --> ElasticSearch
