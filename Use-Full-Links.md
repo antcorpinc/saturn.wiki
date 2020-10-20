@@ -1,3 +1,5 @@
+.Net to .Net core porting assistant
+https://aws.amazon.com/blogs/opensource/open-sourcing-the-porting-assistant-for-net/
 Lambda --> ElasticSearch
 https://docs.aws.amazon.com/elasticsearch-service/latest/developerguide/es-aws-integrations.html#es-aws-integrations-s3-lambda-es
 https://github.com/aws-samples/amazon-elasticsearch-lambda-samples/blob/master/src/s3_lambda_es.js
