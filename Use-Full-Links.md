@@ -1,3 +1,13 @@
+Angular Videos jawache
+https://codecraft.tv/courses/angular/dependency-injection-and-providers/overview/
+github for above
+https://github.com/codecraft-tv/angular-course
+Wrapping 3rd party libraries in angular
+https://hackernoon.com/angular-providers-how-to-inject-3rd-party-library-af4a78722864
+and the github at
+https://github.com/kobvel/ng-providers-common/tree/3rd-party-lib-injection
+
+
 NUllable Reference Types in C#
 https://www.youtube.com/watch?v=NDweaZZZcbc&feature=youtu.be
 .Net to .Net core porting assistant
