@@ -1,3 +1,5 @@
+Cached Repository Pattern
+https://ardalis.com/introducing-the-cachedrepository-pattern/?utm_sq=givanfalwl
 Angular Videos jawache
 https://codecraft.tv/courses/angular/dependency-injection-and-providers/overview/
 github for above
