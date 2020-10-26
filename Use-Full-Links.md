@@ -1,3 +1,5 @@
+Walmart - Building The Next-Generation E-Commerce Platform For 10X Growth
+https://medium.com/walmartglobaltech/building-a-next-generation-e-commerce-platform-for-10x-growth-b677ea35de89
 Cached Repository Pattern
 https://ardalis.com/introducing-the-cachedrepository-pattern/?utm_sq=givanfalwl
 Angular Videos jawache
