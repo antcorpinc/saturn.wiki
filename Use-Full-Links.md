@@ -1,3 +1,7 @@
+Nested Mat Tab Bar
+https://stackoverflow.com/questions/53194896/nested-angular-material-tabs
+https://stackblitz.com/edit/mat-tabs-nested-n77qed?file=app%2Ftab-group-async-example.html
+
 Walmart - Building The Next-Generation E-Commerce Platform For 10X Growth
 https://medium.com/walmartglobaltech/building-a-next-generation-e-commerce-platform-for-10x-growth-b677ea35de89
 Cached Repository Pattern
