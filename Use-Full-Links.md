@@ -1,3 +1,6 @@
+Creating Dynamic Components in Angular
+http://wildermuth.com/2021/03/09/Dynamically-Creating-Components-in-Angular
+
 Nested Mat Tab Bar
 https://stackoverflow.com/questions/53194896/nested-angular-material-tabs
 https://stackblitz.com/edit/mat-tabs-nested-n77qed?file=app%2Ftab-group-async-example.html
