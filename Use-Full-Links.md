@@ -1,5 +1,7 @@
 Angular Material Sample
 https://github.com/bampakoa/angular-heroes
+https://github.com/twerske/toast-demo
+
 Creating Dynamic Components in Angular
 http://wildermuth.com/2021/03/09/Dynamically-Creating-Components-in-Angular
 
